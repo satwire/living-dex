@@ -1,0 +1,6025 @@
+{
+    "game": "omega-ruby",
+    "name": "Omega Ruby and Alpha Sapphire",
+    "versions": ["omega-ruby", "alpha-sapphire"],
+    "dex": "Hoenn",
+    "generation": 6,
+    "home": 3,
+    "box": {
+        "columns": 6,
+        "rows": 5
+    },
+    "pokemon": [
+        {
+            "no": 1,
+            "nationalNo": 252,
+            "slug": "treecko",
+            "name": "Treecko",
+            "types": ["grass"],
+            "abilities": ["Overgrow"],
+            "hiddenAbility": "Unburden",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 101",
+                    "how": "Starter from Professor Birch's bag"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 2,
+            "nationalNo": 253,
+            "slug": "grovyle",
+            "name": "Grovyle",
+            "types": ["grass"],
+            "abilities": ["Overgrow"],
+            "hiddenAbility": "Unburden",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Treecko at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 3,
+            "nationalNo": 254,
+            "slug": "sceptile",
+            "name": "Sceptile",
+            "types": ["grass"],
+            "abilities": ["Overgrow"],
+            "hiddenAbility": "Unburden",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Grovyle at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 4,
+            "nationalNo": 255,
+            "slug": "torchic",
+            "name": "Torchic",
+            "types": ["fire"],
+            "abilities": ["Blaze"],
+            "hiddenAbility": "Speed Boost",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 101",
+                    "how": "Starter from Professor Birch's bag"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 5,
+            "nationalNo": 256,
+            "slug": "combusken",
+            "name": "Combusken",
+            "types": ["fire", "fighting"],
+            "abilities": ["Blaze"],
+            "hiddenAbility": "Speed Boost",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Torchic at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 6,
+            "nationalNo": 257,
+            "slug": "blaziken",
+            "name": "Blaziken",
+            "types": ["fire", "fighting"],
+            "abilities": ["Blaze"],
+            "hiddenAbility": "Speed Boost",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Combusken at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 7,
+            "nationalNo": 258,
+            "slug": "mudkip",
+            "name": "Mudkip",
+            "types": ["water"],
+            "abilities": ["Torrent"],
+            "hiddenAbility": "Damp",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 101",
+                    "how": "Starter from Professor Birch's bag"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 8,
+            "nationalNo": 259,
+            "slug": "marshtomp",
+            "name": "Marshtomp",
+            "types": ["water", "ground"],
+            "abilities": ["Torrent"],
+            "hiddenAbility": "Damp",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Mudkip at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 9,
+            "nationalNo": 260,
+            "slug": "swampert",
+            "name": "Swampert",
+            "types": ["water", "ground"],
+            "abilities": ["Torrent"],
+            "hiddenAbility": "Damp",
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Marshtomp at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 10,
+            "nationalNo": 261,
+            "slug": "poochyena",
+            "name": "Poochyena",
+            "types": ["dark"],
+            "abilities": ["Run Away", "Quick Feet"],
+            "hiddenAbility": "Rattled",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 103",
+                    "how": ""
+                },
+                {
+                    "where": "Route 101",
+                    "how": ""
+                },
+                {
+                    "where": "Route 102",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 11,
+            "nationalNo": 262,
+            "slug": "mightyena",
+            "name": "Mightyena",
+            "types": ["dark"],
+            "abilities": ["Intimidate", "Quick Feet"],
+            "hiddenAbility": "Moxie",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Poochyena at level 18",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 12,
+            "nationalNo": 263,
+            "slug": "zigzagoon",
+            "name": "Zigzagoon",
+            "types": ["normal"],
+            "abilities": ["Pickup", "Gluttony"],
+            "hiddenAbility": "Quick Feet",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 101",
+                    "how": ""
+                },
+                {
+                    "where": "Route 103",
+                    "how": ""
+                },
+                {
+                    "where": "Route 104",
+                    "how": ""
+                },
+                {
+                    "where": "Route 102",
+                    "how": ""
+                },
+                {
+                    "where": "Route 116",
+                    "how": ""
+                },
+                {
+                    "where": "Route 117",
+                    "how": ""
+                },
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                },
+                {
+                    "where": "Route 110",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 13,
+            "nationalNo": 264,
+            "slug": "linoone",
+            "name": "Linoone",
+            "types": ["normal"],
+            "abilities": ["Pickup", "Gluttony"],
+            "hiddenAbility": "Quick Feet",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Zigzagoon at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 118",
+                    "how": ""
+                },
+                {
+                    "where": "Route 119",
+                    "how": ""
+                },
+                {
+                    "where": "Route 120",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": ""
+                },
+                {
+                    "where": "Route 123",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 14,
+            "nationalNo": 265,
+            "slug": "wurmple",
+            "name": "Wurmple",
+            "types": ["bug"],
+            "abilities": ["Shield Dust"],
+            "hiddenAbility": "Run Away",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 101",
+                    "how": ""
+                },
+                {
+                    "where": "Route 104",
+                    "how": ""
+                },
+                {
+                    "where": "Route 102",
+                    "how": ""
+                },
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 15,
+            "nationalNo": 266,
+            "slug": "silcoon",
+            "name": "Silcoon",
+            "types": ["bug"],
+            "abilities": ["Shed Skin"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Wurmple at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 16,
+            "nationalNo": 267,
+            "slug": "beautifly",
+            "name": "Beautifly",
+            "types": ["bug", "flying"],
+            "abilities": ["Swarm"],
+            "hiddenAbility": "Rivalry",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Silcoon at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 17,
+            "nationalNo": 268,
+            "slug": "cascoon",
+            "name": "Cascoon",
+            "types": ["bug"],
+            "abilities": ["Shed Skin"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Wurmple at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 18,
+            "nationalNo": 269,
+            "slug": "dustox",
+            "name": "Dustox",
+            "types": ["bug", "poison"],
+            "abilities": ["Shield Dust"],
+            "hiddenAbility": "Compound Eyes",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Cascoon at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 19,
+            "nationalNo": 270,
+            "slug": "lotad",
+            "name": "Lotad",
+            "types": ["water", "grass"],
+            "abilities": ["Swift Swim", "Rain Dish"],
+            "hiddenAbility": "Own Tempo",
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": ""
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 20,
+            "nationalNo": 271,
+            "slug": "lombre",
+            "name": "Lombre",
+            "types": ["water", "grass"],
+            "abilities": ["Swift Swim", "Rain Dish"],
+            "hiddenAbility": "Own Tempo",
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": "Evolve Lotad at level 14",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 114",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 21,
+            "nationalNo": 272,
+            "slug": "ludicolo",
+            "name": "Ludicolo",
+            "types": ["water", "grass"],
+            "abilities": ["Swift Swim", "Rain Dish"],
+            "hiddenAbility": "Own Tempo",
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": "Evolve Lombre with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 22,
+            "nationalNo": 273,
+            "slug": "seedot",
+            "name": "Seedot",
+            "types": ["grass"],
+            "abilities": ["Chlorophyll", "Early Bird"],
+            "hiddenAbility": "Pickpocket",
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": ""
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 23,
+            "nationalNo": 274,
+            "slug": "nuzleaf",
+            "name": "Nuzleaf",
+            "types": ["grass", "dark"],
+            "abilities": ["Chlorophyll", "Early Bird"],
+            "hiddenAbility": "Pickpocket",
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": "Evolve Seedot at level 14",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 114",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 24,
+            "nationalNo": 275,
+            "slug": "shiftry",
+            "name": "Shiftry",
+            "types": ["grass", "dark"],
+            "abilities": ["Chlorophyll", "Early Bird"],
+            "hiddenAbility": "Pickpocket",
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": "Evolve Nuzleaf with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 25,
+            "nationalNo": 276,
+            "slug": "taillow",
+            "name": "Taillow",
+            "types": ["normal", "flying"],
+            "abilities": ["Guts"],
+            "hiddenAbility": "Scrappy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 115",
+                    "how": ""
+                },
+                {
+                    "where": "Route 104",
+                    "how": ""
+                },
+                {
+                    "where": "Route 116",
+                    "how": ""
+                },
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 26,
+            "nationalNo": 277,
+            "slug": "swellow",
+            "name": "Swellow",
+            "types": ["normal", "flying"],
+            "abilities": ["Guts"],
+            "hiddenAbility": "Scrappy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Taillow at level 22",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 27,
+            "nationalNo": 278,
+            "slug": "wingull",
+            "name": "Wingull",
+            "types": ["water", "flying"],
+            "abilities": ["Keen Eye"],
+            "hiddenAbility": "Rain Dish",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 103",
+                    "how": ""
+                },
+                {
+                    "where": "Route 104",
+                    "how": ""
+                },
+                {
+                    "where": "Route 118",
+                    "how": ""
+                },
+                {
+                    "where": "Route 110",
+                    "how": ""
+                },
+                {
+                    "where": "Route 115",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Sea Mauville",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 105",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 106",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 107",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 108",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 109",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 122",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Dewford Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Lilycove City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Slateport City",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 28,
+            "nationalNo": 279,
+            "slug": "pelipper",
+            "name": "Pelipper",
+            "types": ["water", "flying"],
+            "abilities": ["Keen Eye"],
+            "hiddenAbility": "Rain Dish",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Wingull at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 118",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": ""
+                },
+                {
+                    "where": "Route 123",
+                    "how": ""
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 125",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 127",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Mossdeep City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Pacifidlog Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Battle Resort",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 103",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 104",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 105",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 106",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 107",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 108",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 109",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 110",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 115",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 122",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Dewford Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Lilycove City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Slateport City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Sea Mauville",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 29,
+            "nationalNo": 280,
+            "slug": "ralts",
+            "name": "Ralts",
+            "types": ["psychic", "fairy"],
+            "abilities": ["Synchronize", "Trace"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 30,
+            "nationalNo": 281,
+            "slug": "kirlia",
+            "name": "Kirlia",
+            "types": ["psychic", "fairy"],
+            "abilities": ["Synchronize", "Trace"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Ralts at level 20",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 31,
+            "nationalNo": 282,
+            "slug": "gardevoir",
+            "name": "Gardevoir",
+            "types": ["psychic", "fairy"],
+            "abilities": ["Synchronize", "Trace"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Kirlia at level 30",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 32,
+            "nationalNo": 475,
+            "slug": "gallade",
+            "name": "Gallade",
+            "types": ["psychic", "fighting"],
+            "abilities": ["Steadfast"],
+            "hiddenAbility": "Justified",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve a male Kirlia with a Dawn Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 33,
+            "nationalNo": 283,
+            "slug": "surskit",
+            "name": "Surskit",
+            "types": ["bug", "water"],
+            "abilities": ["Swift Swim"],
+            "hiddenAbility": "Rain Dish",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": ""
+                },
+                {
+                    "where": "Route 114",
+                    "how": ""
+                },
+                {
+                    "where": "Route 117",
+                    "how": ""
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 34,
+            "nationalNo": 284,
+            "slug": "masquerain",
+            "name": "Masquerain",
+            "types": ["bug", "flying"],
+            "abilities": ["Intimidate"],
+            "hiddenAbility": "Unnerve",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Surskit at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 117",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 35,
+            "nationalNo": 285,
+            "slug": "shroomish",
+            "name": "Shroomish",
+            "types": ["grass"],
+            "abilities": ["Effect Spore", "Poison Heal"],
+            "hiddenAbility": "Quick Feet",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 36,
+            "nationalNo": 286,
+            "slug": "breloom",
+            "name": "Breloom",
+            "types": ["grass", "fighting"],
+            "abilities": ["Effect Spore", "Poison Heal"],
+            "hiddenAbility": "Technician",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Shroomish at level 23",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 37,
+            "nationalNo": 287,
+            "slug": "slakoth",
+            "name": "Slakoth",
+            "types": ["normal"],
+            "abilities": ["Truant"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Petalburg Woods",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 38,
+            "nationalNo": 288,
+            "slug": "vigoroth",
+            "name": "Vigoroth",
+            "types": ["normal"],
+            "abilities": ["Vital Spirit"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Slakoth at level 18",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 39,
+            "nationalNo": 289,
+            "slug": "slaking",
+            "name": "Slaking",
+            "types": ["normal"],
+            "abilities": ["Truant"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Vigoroth at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 40,
+            "nationalNo": 63,
+            "slug": "abra",
+            "name": "Abra",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "hiddenAbility": "Magic Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 41,
+            "nationalNo": 64,
+            "slug": "kadabra",
+            "name": "Kadabra",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "hiddenAbility": "Magic Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Abra at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 42,
+            "nationalNo": 65,
+            "slug": "alakazam",
+            "name": "Alakazam",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "hiddenAbility": "Magic Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Kadabra by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 43,
+            "nationalNo": 290,
+            "slug": "nincada",
+            "name": "Nincada",
+            "types": ["bug", "ground"],
+            "abilities": ["Compound Eyes"],
+            "hiddenAbility": "Run Away",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 116",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 44,
+            "nationalNo": 291,
+            "slug": "ninjask",
+            "name": "Ninjask",
+            "types": ["bug", "flying"],
+            "abilities": ["Speed Boost"],
+            "hiddenAbility": "Infiltrator",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Nincada at level 20",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 45,
+            "nationalNo": 292,
+            "slug": "shedinja",
+            "name": "Shedinja",
+            "types": ["bug", "ghost"],
+            "abilities": ["Wonder Guard"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Nincada with a free slot in the party",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 46,
+            "nationalNo": 293,
+            "slug": "whismur",
+            "name": "Whismur",
+            "types": ["normal"],
+            "abilities": ["Soundproof"],
+            "hiddenAbility": "Rattled",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rusturf Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Route 116",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 47,
+            "nationalNo": 294,
+            "slug": "loudred",
+            "name": "Loudred",
+            "types": ["normal"],
+            "abilities": ["Soundproof"],
+            "hiddenAbility": "Scrappy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Whismur at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 48,
+            "nationalNo": 295,
+            "slug": "exploud",
+            "name": "Exploud",
+            "types": ["normal"],
+            "abilities": ["Soundproof"],
+            "hiddenAbility": "Scrappy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Loudred at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 49,
+            "nationalNo": 296,
+            "slug": "makuhita",
+            "name": "Makuhita",
+            "types": ["fighting"],
+            "abilities": ["Thick Fat", "Guts"],
+            "hiddenAbility": "Sheer Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 50,
+            "nationalNo": 297,
+            "slug": "hariyama",
+            "name": "Hariyama",
+            "types": ["fighting"],
+            "abilities": ["Thick Fat", "Guts"],
+            "hiddenAbility": "Sheer Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Makuhita at level 24",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 51,
+            "nationalNo": 118,
+            "slug": "goldeen",
+            "name": "Goldeen",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Water Veil"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 117",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Meteor Falls",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Scorched Slab",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Fishing with the Old Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 52,
+            "nationalNo": 119,
+            "slug": "seaking",
+            "name": "Seaking",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Water Veil"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Goldeen at level 33",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 53,
+            "nationalNo": 129,
+            "slug": "magikarp",
+            "name": "Magikarp",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "hiddenAbility": "Rattled",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 104",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Sootopolis City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 102",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 103",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 105",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 106",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 107",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 108",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 109",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 110",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 115",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 117",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 118",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 122",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 125",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 127",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Battle Resort",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Dewford Town",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Lilycove City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Meteor Falls",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Mossdeep City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Pacifidlog Town",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Scorched Slab",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Sea Mauville",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Slateport City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Team Magma Hideout",
+                    "how": "Fishing with the Old Rod (Omega Ruby only)"
+                },
+                {
+                    "where": "Team Aqua Hideout",
+                    "how": "Fishing with the Old Rod (Alpha Sapphire only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 54,
+            "nationalNo": 130,
+            "slug": "gyarados",
+            "name": "Gyarados",
+            "types": ["water", "flying"],
+            "abilities": ["Intimidate"],
+            "hiddenAbility": "Moxie",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Magikarp at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sootopolis City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 55,
+            "nationalNo": 298,
+            "slug": "azurill",
+            "name": "Azurill",
+            "types": ["normal", "fairy"],
+            "abilities": ["Thick Fat", "Huge Power"],
+            "hiddenAbility": "Sap Sipper",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Marill holding Sea Incense"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 56,
+            "nationalNo": 183,
+            "slug": "marill",
+            "name": "Marill",
+            "types": ["water", "fairy"],
+            "abilities": ["Thick Fat", "Huge Power"],
+            "hiddenAbility": "Sap Sipper",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Azurill by leveling it up with high friendship",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 117",
+                    "how": ""
+                },
+                {
+                    "where": "Route 102",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 57,
+            "nationalNo": 184,
+            "slug": "azumarill",
+            "name": "Azumarill",
+            "types": ["water", "fairy"],
+            "abilities": ["Thick Fat", "Huge Power"],
+            "hiddenAbility": "Sap Sipper",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Marill at level 18",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 120",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 102",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 117",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 58,
+            "nationalNo": 74,
+            "slug": "geodude",
+            "name": "Geodude",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "hiddenAbility": "Sand Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Route 111",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Rusturf Tunnel",
+                    "how": "Breaking rocks with Rock Smash"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 59,
+            "nationalNo": 75,
+            "slug": "graveler",
+            "name": "Graveler",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "hiddenAbility": "Sand Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Geodude at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Lilycove City",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Breaking rocks with Rock Smash"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 60,
+            "nationalNo": 76,
+            "slug": "golem",
+            "name": "Golem",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "hiddenAbility": "Sand Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Graveler by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 61,
+            "nationalNo": 299,
+            "slug": "nosepass",
+            "name": "Nosepass",
+            "types": ["rock"],
+            "abilities": ["Sturdy", "Magnet Pull"],
+            "hiddenAbility": "Sand Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Granite Cave",
+                    "how": "Breaking rocks with Rock Smash"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 62,
+            "nationalNo": 476,
+            "slug": "probopass",
+            "name": "Probopass",
+            "types": ["rock", "steel"],
+            "abilities": ["Sturdy", "Magnet Pull"],
+            "hiddenAbility": "Sand Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Nosepass by leveling it up in New Mauville",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 63,
+            "nationalNo": 300,
+            "slug": "skitty",
+            "name": "Skitty",
+            "types": ["normal"],
+            "abilities": ["Cute Charm", "Normalize"],
+            "hiddenAbility": "Wonder Skin",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 116",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 64,
+            "nationalNo": 301,
+            "slug": "delcatty",
+            "name": "Delcatty",
+            "types": ["normal"],
+            "abilities": ["Cute Charm", "Normalize"],
+            "hiddenAbility": "Wonder Skin",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Skitty with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 65,
+            "nationalNo": 41,
+            "slug": "zubat",
+            "name": "Zubat",
+            "types": ["poison", "flying"],
+            "abilities": ["Inner Focus"],
+            "hiddenAbility": "Infiltrator",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Meteor Falls",
+                    "how": ""
+                },
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Cave of Origin",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Scorched Slab",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 66,
+            "nationalNo": 42,
+            "slug": "golbat",
+            "name": "Golbat",
+            "types": ["poison", "flying"],
+            "abilities": ["Inner Focus"],
+            "hiddenAbility": "Infiltrator",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Zubat at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Scorched Slab",
+                    "how": ""
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": ""
+                },
+                {
+                    "where": "Meteor Falls",
+                    "how": ""
+                },
+                {
+                    "where": "Cave of Origin",
+                    "how": ""
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Sky Pillar",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 67,
+            "nationalNo": 169,
+            "slug": "crobat",
+            "name": "Crobat",
+            "types": ["poison", "flying"],
+            "abilities": ["Inner Focus"],
+            "hiddenAbility": "Infiltrator",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Golbat by leveling it up with high friendship",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 68,
+            "nationalNo": 72,
+            "slug": "tentacool",
+            "name": "Tentacool",
+            "types": ["water", "poison"],
+            "abilities": ["Clear Body", "Liquid Ooze"],
+            "hiddenAbility": "Rain Dish",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sea Mauville",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 103",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 105",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 106",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 107",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 108",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 109",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 110",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 115",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 118",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 122",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Dewford Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Lilycove City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Slateport City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 125",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 127",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Mossdeep City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Pacifidlog Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Battle Resort",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Fishing with the Old Rod"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Team Magma Hideout",
+                    "how": "Surfing (Omega Ruby only)"
+                },
+                {
+                    "where": "Team Aqua Hideout",
+                    "how": "Surfing (Alpha Sapphire only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 69,
+            "nationalNo": 73,
+            "slug": "tentacruel",
+            "name": "Tentacruel",
+            "types": ["water", "poison"],
+            "abilities": ["Clear Body", "Liquid Ooze"],
+            "hiddenAbility": "Rain Dish",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Tentacool at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Battle Resort",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 125",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 127",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Mossdeep City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Pacifidlog Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 70,
+            "nationalNo": 302,
+            "slug": "sableye",
+            "name": "Sableye",
+            "types": ["dark", "ghost"],
+            "abilities": ["Keen Eye", "Stall"],
+            "hiddenAbility": "Prankster",
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cave of Origin",
+                    "how": ""
+                },
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Sky Pillar",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 71,
+            "nationalNo": 303,
+            "slug": "mawile",
+            "name": "Mawile",
+            "types": ["steel", "fairy"],
+            "abilities": ["Hyper Cutter", "Intimidate"],
+            "hiddenAbility": "Sheer Force",
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cave of Origin",
+                    "how": ""
+                },
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Sky Pillar",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 72,
+            "nationalNo": 304,
+            "slug": "aron",
+            "name": "Aron",
+            "types": ["steel", "rock"],
+            "abilities": ["Sturdy", "Rock Head"],
+            "hiddenAbility": "Heavy Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Granite Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 73,
+            "nationalNo": 305,
+            "slug": "lairon",
+            "name": "Lairon",
+            "types": ["steel", "rock"],
+            "abilities": ["Sturdy", "Rock Head"],
+            "hiddenAbility": "Heavy Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Aron at level 32",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 74,
+            "nationalNo": 306,
+            "slug": "aggron",
+            "name": "Aggron",
+            "types": ["steel", "rock"],
+            "abilities": ["Sturdy", "Rock Head"],
+            "hiddenAbility": "Heavy Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Lairon at level 42",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 75,
+            "nationalNo": 66,
+            "slug": "machop",
+            "name": "Machop",
+            "types": ["fighting"],
+            "abilities": ["Guts", "No Guard"],
+            "hiddenAbility": "Steadfast",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 112",
+                    "how": ""
+                },
+                {
+                    "where": "Jagged Pass",
+                    "how": ""
+                },
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 76,
+            "nationalNo": 67,
+            "slug": "machoke",
+            "name": "Machoke",
+            "types": ["fighting"],
+            "abilities": ["Guts", "No Guard"],
+            "hiddenAbility": "Steadfast",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Machop at level 28",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 77,
+            "nationalNo": 68,
+            "slug": "machamp",
+            "name": "Machamp",
+            "types": ["fighting"],
+            "abilities": ["Guts", "No Guard"],
+            "hiddenAbility": "Steadfast",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Machoke by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 78,
+            "nationalNo": 307,
+            "slug": "meditite",
+            "name": "Meditite",
+            "types": ["fighting", "psychic"],
+            "abilities": ["Pure Power"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 79,
+            "nationalNo": 308,
+            "slug": "medicham",
+            "name": "Medicham",
+            "types": ["fighting", "psychic"],
+            "abilities": ["Pure Power"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Meditite at level 37",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 80,
+            "nationalNo": 309,
+            "slug": "electrike",
+            "name": "Electrike",
+            "types": ["electric"],
+            "abilities": ["Static", "Lightning Rod"],
+            "hiddenAbility": "Minus",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 110",
+                    "how": ""
+                },
+                {
+                    "where": "Route 118",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 81,
+            "nationalNo": 310,
+            "slug": "manectric",
+            "name": "Manectric",
+            "types": ["electric"],
+            "abilities": ["Static", "Lightning Rod"],
+            "hiddenAbility": "Minus",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Electrike at level 26",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 82,
+            "nationalNo": 311,
+            "slug": "plusle",
+            "name": "Plusle",
+            "types": ["electric"],
+            "abilities": ["Plus"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 110",
+                    "how": "Horde Encounter (Omega Ruby), Walking (Alpha Sapphire)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 83,
+            "nationalNo": 312,
+            "slug": "minun",
+            "name": "Minun",
+            "types": ["electric"],
+            "abilities": ["Minus"],
+            "hiddenAbility": "Volt Absorb",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 110",
+                    "how": "Walking (Omega Ruby), Horde Encounter (Alpha Sapphire)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 84,
+            "nationalNo": 81,
+            "slug": "magnemite",
+            "name": "Magnemite",
+            "types": ["electric", "steel"],
+            "abilities": ["Magnet Pull", "Sturdy"],
+            "hiddenAbility": "Analytic",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "New Mauville",
+                    "how": ""
+                },
+                {
+                    "where": "Route 110",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 85,
+            "nationalNo": 82,
+            "slug": "magneton",
+            "name": "Magneton",
+            "types": ["electric", "steel"],
+            "abilities": ["Magnet Pull", "Sturdy"],
+            "hiddenAbility": "Analytic",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Magnemite at level 30",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 86,
+            "nationalNo": 462,
+            "slug": "magnezone",
+            "name": "Magnezone",
+            "types": ["electric", "steel"],
+            "abilities": ["Magnet Pull", "Sturdy"],
+            "hiddenAbility": "Analytic",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Magneton by leveling it up in New Mauville",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 87,
+            "nationalNo": 100,
+            "slug": "voltorb",
+            "name": "Voltorb",
+            "types": ["electric"],
+            "abilities": ["Soundproof", "Static"],
+            "hiddenAbility": "Aftermath",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "New Mauville",
+                    "how": ""
+                },
+                {
+                    "where": "Route 110",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 88,
+            "nationalNo": 101,
+            "slug": "electrode",
+            "name": "Electrode",
+            "types": ["electric"],
+            "abilities": ["Soundproof", "Static"],
+            "hiddenAbility": "Aftermath",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Voltorb at level 30",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 89,
+            "nationalNo": 313,
+            "slug": "volbeat",
+            "name": "Volbeat",
+            "types": ["bug"],
+            "abilities": ["Illuminate", "Swarm"],
+            "hiddenAbility": "Prankster",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 117",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 90,
+            "nationalNo": 314,
+            "slug": "illumise",
+            "name": "Illumise",
+            "types": ["bug"],
+            "abilities": ["Oblivious", "Tinted Lens"],
+            "hiddenAbility": "Prankster",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 117",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 91,
+            "nationalNo": 43,
+            "slug": "oddish",
+            "name": "Oddish",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "hiddenAbility": "Run Away",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 110",
+                    "how": ""
+                },
+                {
+                    "where": "Route 117",
+                    "how": ""
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Horde Encounter"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 92,
+            "nationalNo": 44,
+            "slug": "gloom",
+            "name": "Gloom",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "hiddenAbility": "Stench",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Oddish at level 21",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 119",
+                    "how": ""
+                },
+                {
+                    "where": "Route 120",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": ""
+                },
+                {
+                    "where": "Route 123",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 93,
+            "nationalNo": 45,
+            "slug": "vileplume",
+            "name": "Vileplume",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "hiddenAbility": "Effect Spore",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Gloom with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 94,
+            "nationalNo": 182,
+            "slug": "bellossom",
+            "name": "Bellossom",
+            "types": ["grass"],
+            "abilities": ["Chlorophyll"],
+            "hiddenAbility": "Healer",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Gloom with a Sun Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 95,
+            "nationalNo": 84,
+            "slug": "doduo",
+            "name": "Doduo",
+            "types": ["normal", "flying"],
+            "abilities": ["Run Away", "Early Bird"],
+            "hiddenAbility": "Tangled Feet",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 96,
+            "nationalNo": 85,
+            "slug": "dodrio",
+            "name": "Dodrio",
+            "types": ["normal", "flying"],
+            "abilities": ["Run Away", "Early Bird"],
+            "hiddenAbility": "Tangled Feet",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Doduo at level 31",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 97,
+            "nationalNo": 406,
+            "slug": "budew",
+            "name": "Budew",
+            "types": ["grass", "poison"],
+            "abilities": ["Natural Cure", "Poison Point"],
+            "hiddenAbility": "Leaf Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Roselia holding Rose Incense"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 98,
+            "nationalNo": 315,
+            "slug": "roselia",
+            "name": "Roselia",
+            "types": ["grass", "poison"],
+            "abilities": ["Natural Cure", "Poison Point"],
+            "hiddenAbility": "Leaf Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Budew by leveling it up with high friendship during the day",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 117",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 99,
+            "nationalNo": 407,
+            "slug": "roserade",
+            "name": "Roserade",
+            "types": ["grass", "poison"],
+            "abilities": ["Natural Cure", "Poison Point"],
+            "hiddenAbility": "Technician",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Roselia with a Shiny Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 100,
+            "nationalNo": 316,
+            "slug": "gulpin",
+            "name": "Gulpin",
+            "types": ["poison"],
+            "abilities": ["Liquid Ooze", "Sticky Hold"],
+            "hiddenAbility": "Gluttony",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 110",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 101,
+            "nationalNo": 317,
+            "slug": "swalot",
+            "name": "Swalot",
+            "types": ["poison"],
+            "abilities": ["Liquid Ooze", "Sticky Hold"],
+            "hiddenAbility": "Gluttony",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Gulpin at level 26",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 102,
+            "nationalNo": 318,
+            "slug": "carvanha",
+            "name": "Carvanha",
+            "types": ["water", "dark"],
+            "abilities": ["Rough Skin"],
+            "hiddenAbility": "Speed Boost",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 118",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 119",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 103,
+            "nationalNo": 319,
+            "slug": "sharpedo",
+            "name": "Sharpedo",
+            "types": ["water", "dark"],
+            "abilities": ["Rough Skin"],
+            "hiddenAbility": "Speed Boost",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Carvanha at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 119",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 118",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 104,
+            "nationalNo": 320,
+            "slug": "wailmer",
+            "name": "Wailmer",
+            "types": ["water"],
+            "abilities": ["Water Veil", "Oblivious"],
+            "hiddenAbility": "Pressure",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 103",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 105",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 106",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 107",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 108",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 109",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 110",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 115",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 122",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 125",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 127",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Dewford Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Mossdeep City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pacifidlog Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Sea Mauville",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Seafloor Cavern",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Shoal Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Slateport City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Lilycove City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Team Magma Hideout",
+                    "how": "Fishing with the Super Rod (Omega Ruby only)"
+                },
+                {
+                    "where": "Team Aqua Hideout",
+                    "how": "Fishing with the Super Rod (Alpha Sapphire only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 105,
+            "nationalNo": 321,
+            "slug": "wailord",
+            "name": "Wailord",
+            "types": ["water"],
+            "abilities": ["Water Veil", "Oblivious"],
+            "hiddenAbility": "Pressure",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Wailmer at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 106,
+            "nationalNo": 322,
+            "slug": "numel",
+            "name": "Numel",
+            "types": ["fire", "ground"],
+            "abilities": ["Oblivious", "Simple"],
+            "hiddenAbility": "Own Tempo",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 112",
+                    "how": ""
+                },
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                },
+                {
+                    "where": "Jagged Pass",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 107,
+            "nationalNo": 323,
+            "slug": "camerupt",
+            "name": "Camerupt",
+            "types": ["fire", "ground"],
+            "abilities": ["Magma Armor", "Solid Rock"],
+            "hiddenAbility": "Anger Point",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Numel at level 33",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 108,
+            "nationalNo": 218,
+            "slug": "slugma",
+            "name": "Slugma",
+            "types": ["fire"],
+            "abilities": ["Magma Armor", "Flame Body"],
+            "hiddenAbility": "Weak Armor",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 109,
+            "nationalNo": 219,
+            "slug": "magcargo",
+            "name": "Magcargo",
+            "types": ["fire", "rock"],
+            "abilities": ["Magma Armor", "Flame Body"],
+            "hiddenAbility": "Weak Armor",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Slugma at level 38",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 110,
+            "nationalNo": 324,
+            "slug": "torkoal",
+            "name": "Torkoal",
+            "types": ["fire"],
+            "abilities": ["White Smoke"],
+            "hiddenAbility": "Shell Armor",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 111,
+            "nationalNo": 88,
+            "slug": "grimer",
+            "name": "Grimer",
+            "types": ["poison"],
+            "abilities": ["Stench", "Sticky Hold"],
+            "hiddenAbility": "Poison Touch",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 112,
+            "nationalNo": 89,
+            "slug": "muk",
+            "name": "Muk",
+            "types": ["poison"],
+            "abilities": ["Stench", "Sticky Hold"],
+            "hiddenAbility": "Poison Touch",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Grimer at level 38",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 113,
+            "nationalNo": 109,
+            "slug": "koffing",
+            "name": "Koffing",
+            "types": ["poison"],
+            "abilities": ["Levitate"],
+            "hiddenAbility": "Stench",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fiery Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 114,
+            "nationalNo": 110,
+            "slug": "weezing",
+            "name": "Weezing",
+            "types": ["poison"],
+            "abilities": ["Levitate"],
+            "hiddenAbility": "Stench",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Koffing at level 35",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 115,
+            "nationalNo": 325,
+            "slug": "spoink",
+            "name": "Spoink",
+            "types": ["psychic"],
+            "abilities": ["Thick Fat", "Own Tempo"],
+            "hiddenAbility": "Gluttony",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Jagged Pass",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 116,
+            "nationalNo": 326,
+            "slug": "grumpig",
+            "name": "Grumpig",
+            "types": ["psychic"],
+            "abilities": ["Thick Fat", "Own Tempo"],
+            "hiddenAbility": "Gluttony",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Spoink at level 32",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 117,
+            "nationalNo": 27,
+            "slug": "sandshrew",
+            "name": "Sandshrew",
+            "types": ["ground"],
+            "abilities": ["Sand Veil"],
+            "hiddenAbility": "Sand Rush",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": ""
+                },
+                {
+                    "where": "Route 113",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 118,
+            "nationalNo": 28,
+            "slug": "sandslash",
+            "name": "Sandslash",
+            "types": ["ground"],
+            "abilities": ["Sand Veil"],
+            "hiddenAbility": "Sand Rush",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Sandshrew at level 22",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 119,
+            "nationalNo": 327,
+            "slug": "spinda",
+            "name": "Spinda",
+            "types": ["normal"],
+            "abilities": ["Own Tempo", "Tangled Feet"],
+            "hiddenAbility": "Contrary",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 113",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 120,
+            "nationalNo": 227,
+            "slug": "skarmory",
+            "name": "Skarmory",
+            "types": ["steel", "flying"],
+            "abilities": ["Keen Eye", "Sturdy"],
+            "hiddenAbility": "Weak Armor",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 113",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 121,
+            "nationalNo": 328,
+            "slug": "trapinch",
+            "name": "Trapinch",
+            "types": ["ground"],
+            "abilities": ["Hyper Cutter", "Arena Trap"],
+            "hiddenAbility": "Sheer Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 122,
+            "nationalNo": 329,
+            "slug": "vibrava",
+            "name": "Vibrava",
+            "types": ["ground", "dragon"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Trapinch at level 35",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 123,
+            "nationalNo": 330,
+            "slug": "flygon",
+            "name": "Flygon",
+            "types": ["ground", "dragon"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Vibrava at level 45",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 124,
+            "nationalNo": 331,
+            "slug": "cacnea",
+            "name": "Cacnea",
+            "types": ["grass"],
+            "abilities": ["Sand Veil"],
+            "hiddenAbility": "Water Absorb",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 125,
+            "nationalNo": 332,
+            "slug": "cacturne",
+            "name": "Cacturne",
+            "types": ["grass", "dark"],
+            "abilities": ["Sand Veil"],
+            "hiddenAbility": "Water Absorb",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Cacnea at level 32",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 126,
+            "nationalNo": 333,
+            "slug": "swablu",
+            "name": "Swablu",
+            "types": ["normal", "flying"],
+            "abilities": ["Natural Cure"],
+            "hiddenAbility": "Cloud Nine",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 114",
+                    "how": ""
+                },
+                {
+                    "where": "Route 115",
+                    "how": ""
+                },
+                {
+                    "where": "Sky Pillar",
+                    "how": "Horde Encounter"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 127,
+            "nationalNo": 334,
+            "slug": "altaria",
+            "name": "Altaria",
+            "types": ["dragon", "flying"],
+            "abilities": ["Natural Cure"],
+            "hiddenAbility": "Cloud Nine",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Swablu at level 35",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 128,
+            "nationalNo": 335,
+            "slug": "zangoose",
+            "name": "Zangoose",
+            "types": ["normal"],
+            "abilities": ["Immunity"],
+            "hiddenAbility": "Toxic Boost",
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 114",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 129,
+            "nationalNo": 336,
+            "slug": "seviper",
+            "name": "Seviper",
+            "types": ["poison"],
+            "abilities": ["Shed Skin"],
+            "hiddenAbility": "Infiltrator",
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 114",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 130,
+            "nationalNo": 337,
+            "slug": "lunatone",
+            "name": "Lunatone",
+            "types": ["rock", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Meteor Falls",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 131,
+            "nationalNo": 338,
+            "slug": "solrock",
+            "name": "Solrock",
+            "types": ["rock", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Meteor Falls",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 132,
+            "nationalNo": 339,
+            "slug": "barboach",
+            "name": "Barboach",
+            "types": ["water", "ground"],
+            "abilities": ["Oblivious", "Anticipation"],
+            "hiddenAbility": "Hydration",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 114",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 120",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Meteor Falls",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Scorched Slab",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 133,
+            "nationalNo": 340,
+            "slug": "whiscash",
+            "name": "Whiscash",
+            "types": ["water", "ground"],
+            "abilities": ["Oblivious", "Anticipation"],
+            "hiddenAbility": "Hydration",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Barboach at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Meteor Falls",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 134,
+            "nationalNo": 341,
+            "slug": "corphish",
+            "name": "Corphish",
+            "types": ["water"],
+            "abilities": ["Hyper Cutter", "Shell Armor"],
+            "hiddenAbility": "Adaptability",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 102",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Petalburg City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 117",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 135,
+            "nationalNo": 342,
+            "slug": "crawdaunt",
+            "name": "Crawdaunt",
+            "types": ["water", "dark"],
+            "abilities": ["Hyper Cutter", "Shell Armor"],
+            "hiddenAbility": "Adaptability",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Corphish at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 117",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 123",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 136,
+            "nationalNo": 343,
+            "slug": "baltoy",
+            "name": "Baltoy",
+            "types": ["ground", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 137,
+            "nationalNo": 344,
+            "slug": "claydol",
+            "name": "Claydol",
+            "types": ["ground", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Baltoy at level 36",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sky Pillar",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 138,
+            "nationalNo": 345,
+            "slug": "lileep",
+            "name": "Lileep",
+            "types": ["rock", "grass"],
+            "abilities": ["Suction Cups"],
+            "hiddenAbility": "Storm Drain",
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": "Root Fossil from the desert, revived in Rustboro City"
+                }
+            ],
+            "note": "Each game gives only one of the two fossils, so take the other in the second game."
+        },
+        {
+            "no": 139,
+            "nationalNo": 346,
+            "slug": "cradily",
+            "name": "Cradily",
+            "types": ["rock", "grass"],
+            "abilities": ["Suction Cups"],
+            "hiddenAbility": "Storm Drain",
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Lileep at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 140,
+            "nationalNo": 347,
+            "slug": "anorith",
+            "name": "Anorith",
+            "types": ["rock", "bug"],
+            "abilities": ["Battle Armor"],
+            "hiddenAbility": "Swift Swim",
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 111",
+                    "how": "Claw Fossil from the desert, revived in Rustboro City"
+                }
+            ],
+            "note": "Each game gives only one of the two fossils, so take the other in the second game."
+        },
+        {
+            "no": 141,
+            "nationalNo": 348,
+            "slug": "armaldo",
+            "name": "Armaldo",
+            "types": ["rock", "bug"],
+            "abilities": ["Battle Armor"],
+            "hiddenAbility": "Swift Swim",
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Anorith at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 142,
+            "nationalNo": 174,
+            "slug": "igglybuff",
+            "name": "Igglybuff",
+            "types": ["normal", "fairy"],
+            "abilities": ["Cute Charm", "Competitive"],
+            "hiddenAbility": "Friend Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Jigglypuff or Wigglytuff"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 143,
+            "nationalNo": 39,
+            "slug": "jigglypuff",
+            "name": "Jigglypuff",
+            "types": ["normal", "fairy"],
+            "abilities": ["Cute Charm", "Competitive"],
+            "hiddenAbility": "Friend Guard",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Igglybuff by leveling it up with high friendship",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 115",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 144,
+            "nationalNo": 40,
+            "slug": "wigglytuff",
+            "name": "Wigglytuff",
+            "types": ["normal", "fairy"],
+            "abilities": ["Cute Charm", "Competitive"],
+            "hiddenAbility": "Frisk",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Jigglypuff with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 145,
+            "nationalNo": 349,
+            "slug": "feebas",
+            "name": "Feebas",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Oblivious"],
+            "hiddenAbility": "Adaptability",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 119",
+                    "how": "Fishing with the Old Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 146,
+            "nationalNo": 350,
+            "slug": "milotic",
+            "name": "Milotic",
+            "types": ["water"],
+            "abilities": ["Marvel Scale", "Competitive"],
+            "hiddenAbility": "Cute Charm",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Feebas by leveling it up with high Beauty",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 147,
+            "nationalNo": 351,
+            "slug": "castform",
+            "name": "Castform",
+            "types": ["normal"],
+            "abilities": ["Forecast"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 119",
+                    "how": "Gift at the Weather Institute"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 148,
+            "nationalNo": 120,
+            "slug": "staryu",
+            "name": "Staryu",
+            "types": ["water"],
+            "abilities": ["Illuminate", "Natural Cure"],
+            "hiddenAbility": "Analytic",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Lilycove City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Team Magma Hideout",
+                    "how": "Fishing with the Super Rod (Omega Ruby only)"
+                },
+                {
+                    "where": "Team Aqua Hideout",
+                    "how": "Fishing with the Super Rod (Alpha Sapphire only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 149,
+            "nationalNo": 121,
+            "slug": "starmie",
+            "name": "Starmie",
+            "types": ["water", "psychic"],
+            "abilities": ["Illuminate", "Natural Cure"],
+            "hiddenAbility": "Analytic",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Staryu with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 150,
+            "nationalNo": 352,
+            "slug": "kecleon",
+            "name": "Kecleon",
+            "types": ["normal"],
+            "abilities": ["Color Change"],
+            "hiddenAbility": "Protean",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 118",
+                    "how": ""
+                },
+                {
+                    "where": "Route 119",
+                    "how": ""
+                },
+                {
+                    "where": "Route 120",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": ""
+                },
+                {
+                    "where": "Route 123",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 151,
+            "nationalNo": 353,
+            "slug": "shuppet",
+            "name": "Shuppet",
+            "types": ["ghost"],
+            "abilities": ["Insomnia", "Frisk"],
+            "hiddenAbility": "Cursed Body",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                },
+                {
+                    "where": "Route 121",
+                    "how": ""
+                },
+                {
+                    "where": "Route 123",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 152,
+            "nationalNo": 354,
+            "slug": "banette",
+            "name": "Banette",
+            "types": ["ghost"],
+            "abilities": ["Insomnia", "Frisk"],
+            "hiddenAbility": "Cursed Body",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Shuppet at level 37",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 153,
+            "nationalNo": 355,
+            "slug": "duskull",
+            "name": "Duskull",
+            "types": ["ghost"],
+            "abilities": ["Levitate"],
+            "hiddenAbility": "Frisk",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 154,
+            "nationalNo": 356,
+            "slug": "dusclops",
+            "name": "Dusclops",
+            "types": ["ghost"],
+            "abilities": ["Pressure"],
+            "hiddenAbility": "Frisk",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Duskull at level 37",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 155,
+            "nationalNo": 477,
+            "slug": "dusknoir",
+            "name": "Dusknoir",
+            "types": ["ghost"],
+            "abilities": ["Pressure"],
+            "hiddenAbility": "Frisk",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Dusclops by trading it while it holds a Reaper Cloth",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 156,
+            "nationalNo": 357,
+            "slug": "tropius",
+            "name": "Tropius",
+            "types": ["grass", "flying"],
+            "abilities": ["Chlorophyll", "Solar Power"],
+            "hiddenAbility": "Harvest",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 119",
+                    "how": ""
+                },
+                {
+                    "where": "Route 120",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 157,
+            "nationalNo": 433,
+            "slug": "chingling",
+            "name": "Chingling",
+            "types": ["psychic"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Chimecho holding Pure Incense"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 158,
+            "nationalNo": 358,
+            "slug": "chimecho",
+            "name": "Chimecho",
+            "types": ["psychic"],
+            "abilities": ["Levitate"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Chingling by leveling it up with high friendship at night",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 159,
+            "nationalNo": 359,
+            "slug": "absol",
+            "name": "Absol",
+            "types": ["dark"],
+            "abilities": ["Pressure", "Super Luck"],
+            "hiddenAbility": "Justified",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 120",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 160,
+            "nationalNo": 37,
+            "slug": "vulpix",
+            "name": "Vulpix",
+            "types": ["fire"],
+            "abilities": ["Flash Fire"],
+            "hiddenAbility": "Drought",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Pyre",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 161,
+            "nationalNo": 38,
+            "slug": "ninetales",
+            "name": "Ninetales",
+            "types": ["fire"],
+            "abilities": ["Flash Fire"],
+            "hiddenAbility": "Drought",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Vulpix with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 162,
+            "nationalNo": 172,
+            "slug": "pichu",
+            "name": "Pichu",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Pikachu or Raichu"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 163,
+            "nationalNo": 25,
+            "slug": "pikachu",
+            "name": "Pikachu",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Pichu by leveling it up with high friendship",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 164,
+            "nationalNo": 26,
+            "slug": "raichu",
+            "name": "Raichu",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "hiddenAbility": "Lightning Rod",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Pikachu with a Thunder Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 165,
+            "nationalNo": 54,
+            "slug": "psyduck",
+            "name": "Psyduck",
+            "types": ["water"],
+            "abilities": ["Damp", "Cloud Nine"],
+            "hiddenAbility": "Swift Swim",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 166,
+            "nationalNo": 55,
+            "slug": "golduck",
+            "name": "Golduck",
+            "types": ["water"],
+            "abilities": ["Damp", "Cloud Nine"],
+            "hiddenAbility": "Swift Swim",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Psyduck at level 33",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 167,
+            "nationalNo": 360,
+            "slug": "wynaut",
+            "name": "Wynaut",
+            "types": ["psychic"],
+            "abilities": ["Shadow Tag"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Lavaridge Town",
+                    "how": "Egg from the woman at the hot springs"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 168,
+            "nationalNo": 202,
+            "slug": "wobbuffet",
+            "name": "Wobbuffet",
+            "types": ["psychic"],
+            "abilities": ["Shadow Tag"],
+            "hiddenAbility": "Telepathy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Wynaut at level 15",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 169,
+            "nationalNo": 177,
+            "slug": "natu",
+            "name": "Natu",
+            "types": ["psychic", "flying"],
+            "abilities": ["Synchronize", "Early Bird"],
+            "hiddenAbility": "Magic Bounce",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Xatu"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 170,
+            "nationalNo": 178,
+            "slug": "xatu",
+            "name": "Xatu",
+            "types": ["psychic", "flying"],
+            "abilities": ["Synchronize", "Early Bird"],
+            "hiddenAbility": "Magic Bounce",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Natu at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 171,
+            "nationalNo": 203,
+            "slug": "girafarig",
+            "name": "Girafarig",
+            "types": ["normal", "psychic"],
+            "abilities": ["Inner Focus", "Early Bird"],
+            "hiddenAbility": "Sap Sipper",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 172,
+            "nationalNo": 231,
+            "slug": "phanpy",
+            "name": "Phanpy",
+            "types": ["ground"],
+            "abilities": ["Pickup"],
+            "hiddenAbility": "Sand Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Day Care",
+                    "how": "Breed Donphan"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 173,
+            "nationalNo": 232,
+            "slug": "donphan",
+            "name": "Donphan",
+            "types": ["ground"],
+            "abilities": ["Sturdy"],
+            "hiddenAbility": "Sand Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Phanpy at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 174,
+            "nationalNo": 127,
+            "slug": "pinsir",
+            "name": "Pinsir",
+            "types": ["bug"],
+            "abilities": ["Hyper Cutter", "Mold Breaker"],
+            "hiddenAbility": "Moxie",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 175,
+            "nationalNo": 214,
+            "slug": "heracross",
+            "name": "Heracross",
+            "types": ["bug", "fighting"],
+            "abilities": ["Swarm", "Guts"],
+            "hiddenAbility": "Moxie",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 176,
+            "nationalNo": 111,
+            "slug": "rhyhorn",
+            "name": "Rhyhorn",
+            "types": ["ground", "rock"],
+            "abilities": ["Lightning Rod", "Rock Head"],
+            "hiddenAbility": "Reckless",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 177,
+            "nationalNo": 112,
+            "slug": "rhydon",
+            "name": "Rhydon",
+            "types": ["ground", "rock"],
+            "abilities": ["Lightning Rod", "Rock Head"],
+            "hiddenAbility": "Reckless",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Rhyhorn at level 42",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 178,
+            "nationalNo": 464,
+            "slug": "rhyperior",
+            "name": "Rhyperior",
+            "types": ["ground", "rock"],
+            "abilities": ["Lightning Rod", "Solid Rock"],
+            "hiddenAbility": "Reckless",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Rhydon by trading it while it holds a Protector",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 179,
+            "nationalNo": 361,
+            "slug": "snorunt",
+            "name": "Snorunt",
+            "types": ["ice"],
+            "abilities": ["Inner Focus", "Ice Body"],
+            "hiddenAbility": "Moody",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Shoal Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 180,
+            "nationalNo": 362,
+            "slug": "glalie",
+            "name": "Glalie",
+            "types": ["ice"],
+            "abilities": ["Inner Focus", "Ice Body"],
+            "hiddenAbility": "Moody",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Snorunt at level 42",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 181,
+            "nationalNo": 478,
+            "slug": "froslass",
+            "name": "Froslass",
+            "types": ["ice", "ghost"],
+            "abilities": ["Snow Cloak"],
+            "hiddenAbility": "Cursed Body",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve a female Snorunt with a Dawn Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 182,
+            "nationalNo": 363,
+            "slug": "spheal",
+            "name": "Spheal",
+            "types": ["ice", "water"],
+            "abilities": ["Thick Fat", "Ice Body"],
+            "hiddenAbility": "Oblivious",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Shoal Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 183,
+            "nationalNo": 364,
+            "slug": "sealeo",
+            "name": "Sealeo",
+            "types": ["ice", "water"],
+            "abilities": ["Thick Fat", "Ice Body"],
+            "hiddenAbility": "Oblivious",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Spheal at level 32",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Shoal Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 184,
+            "nationalNo": 365,
+            "slug": "walrein",
+            "name": "Walrein",
+            "types": ["ice", "water"],
+            "abilities": ["Thick Fat", "Ice Body"],
+            "hiddenAbility": "Oblivious",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Sealeo at level 44",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 185,
+            "nationalNo": 366,
+            "slug": "clamperl",
+            "name": "Clamperl",
+            "types": ["water"],
+            "abilities": ["Shell Armor"],
+            "hiddenAbility": "Rattled",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 107",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Underwater seaweed, requires Dive"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 186,
+            "nationalNo": 367,
+            "slug": "huntail",
+            "name": "Huntail",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "hiddenAbility": "Water Veil",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Clamperl by trading it while it holds a Deep Sea Tooth",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 187,
+            "nationalNo": 368,
+            "slug": "gorebyss",
+            "name": "Gorebyss",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "hiddenAbility": "Hydration",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Clamperl by trading it while it holds a Deep Sea Scale",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 188,
+            "nationalNo": 369,
+            "slug": "relicanth",
+            "name": "Relicanth",
+            "types": ["water", "rock"],
+            "abilities": ["Swift Swim", "Rock Head"],
+            "hiddenAbility": "Sturdy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 107",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Underwater seaweed, requires Dive"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 189,
+            "nationalNo": 222,
+            "slug": "corsola",
+            "name": "Corsola",
+            "types": ["water", "rock"],
+            "abilities": ["Hustle", "Natural Cure"],
+            "hiddenAbility": "Regenerator",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 128",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 190,
+            "nationalNo": 170,
+            "slug": "chinchou",
+            "name": "Chinchou",
+            "types": ["water", "electric"],
+            "abilities": ["Volt Absorb", "Illuminate"],
+            "hiddenAbility": "Water Absorb",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 107",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Underwater seaweed, requires Dive"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 191,
+            "nationalNo": 171,
+            "slug": "lanturn",
+            "name": "Lanturn",
+            "types": ["water", "electric"],
+            "abilities": ["Volt Absorb", "Illuminate"],
+            "hiddenAbility": "Water Absorb",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Chinchou at level 27",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 107",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 124",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 126",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 128",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 129",
+                    "how": "Underwater seaweed, requires Dive"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Underwater seaweed, requires Dive"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 192,
+            "nationalNo": 370,
+            "slug": "luvdisc",
+            "name": "Luvdisc",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "hiddenAbility": "Hydration",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 128",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Ever Grande City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Victory Road",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 193,
+            "nationalNo": 116,
+            "slug": "horsea",
+            "name": "Horsea",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Sniper"],
+            "hiddenAbility": "Damp",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sealed Chamber",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 130",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 194,
+            "nationalNo": 117,
+            "slug": "seadra",
+            "name": "Seadra",
+            "types": ["water"],
+            "abilities": ["Poison Point", "Sniper"],
+            "hiddenAbility": "Damp",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Horsea at level 32",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 130",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 131",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 132",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 133",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 134",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 195,
+            "nationalNo": 230,
+            "slug": "kingdra",
+            "name": "Kingdra",
+            "types": ["water", "dragon"],
+            "abilities": ["Swift Swim", "Sniper"],
+            "hiddenAbility": "Damp",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Seadra by trading it while it holds a Dragon Scale",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 196,
+            "nationalNo": 371,
+            "slug": "bagon",
+            "name": "Bagon",
+            "types": ["dragon"],
+            "abilities": ["Rock Head"],
+            "hiddenAbility": "Sheer Force",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Meteor Falls",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 197,
+            "nationalNo": 372,
+            "slug": "shelgon",
+            "name": "Shelgon",
+            "types": ["dragon"],
+            "abilities": ["Rock Head"],
+            "hiddenAbility": "Overcoat",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Bagon at level 30",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 198,
+            "nationalNo": 373,
+            "slug": "salamence",
+            "name": "Salamence",
+            "types": ["dragon", "flying"],
+            "abilities": ["Intimidate"],
+            "hiddenAbility": "Moxie",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Shelgon at level 50",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 199,
+            "nationalNo": 374,
+            "slug": "beldum",
+            "name": "Beldum",
+            "types": ["steel", "psychic"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Light Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mossdeep City",
+                    "how": "Gift at Steven's house, after the Delta Episode"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 200,
+            "nationalNo": 375,
+            "slug": "metang",
+            "name": "Metang",
+            "types": ["steel", "psychic"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Light Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Beldum at level 20",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 201,
+            "nationalNo": 376,
+            "slug": "metagross",
+            "name": "Metagross",
+            "types": ["steel", "psychic"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Light Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": "Evolve Metang at level 45",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 202,
+            "nationalNo": 377,
+            "slug": "regirock",
+            "name": "Regirock",
+            "types": ["rock"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Sturdy",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Desert Ruins",
+                    "how": "After opening the Sealed Chamber with Relicanth and Wailord (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 203,
+            "nationalNo": 378,
+            "slug": "regice",
+            "name": "Regice",
+            "types": ["ice"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Ice Body",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Island Cave",
+                    "how": "After opening the Sealed Chamber with Relicanth and Wailord (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 204,
+            "nationalNo": 379,
+            "slug": "registeel",
+            "name": "Registeel",
+            "types": ["steel"],
+            "abilities": ["Clear Body"],
+            "hiddenAbility": "Light Metal",
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Ancient Tomb",
+                    "how": "After opening the Sealed Chamber with Relicanth and Wailord (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 205,
+            "nationalNo": 380,
+            "slug": "latias",
+            "name": "Latias",
+            "types": ["dragon", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Southern Island",
+                    "how": "Gift during the story"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 206,
+            "nationalNo": 381,
+            "slug": "latios",
+            "name": "Latios",
+            "types": ["dragon", "psychic"],
+            "abilities": ["Levitate"],
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Southern Island",
+                    "how": "Gift during the story"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 207,
+            "nationalNo": 382,
+            "slug": "kyogre",
+            "name": "Kyogre",
+            "types": ["water"],
+            "abilities": ["Drizzle"],
+            "source": "only",
+            "tradeFrom": ["alpha-sapphire"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cave of Origin",
+                    "how": "Only one"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 208,
+            "nationalNo": 383,
+            "slug": "groudon",
+            "name": "Groudon",
+            "types": ["ground"],
+            "abilities": ["Drought"],
+            "source": "only",
+            "tradeFrom": ["omega-ruby"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cave of Origin",
+                    "how": "Only one"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 209,
+            "nationalNo": 384,
+            "slug": "rayquaza",
+            "name": "Rayquaza",
+            "types": ["dragon", "flying"],
+            "abilities": ["Air Lock"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sky Pillar",
+                    "how": "During the Delta Episode (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 210,
+            "nationalNo": 385,
+            "slug": "jirachi",
+            "name": "Jirachi",
+            "types": ["steel", "psychic"],
+            "abilities": ["Serene Grace"],
+            "source": "event",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Nintendo events from 2014 to 2016",
+                    "how": "Given out in shops or online"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 211,
+            "nationalNo": 386,
+            "slug": "deoxys",
+            "name": "Deoxys",
+            "types": ["psychic"],
+            "abilities": ["Pressure"],
+            "source": "omega-ruby",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sky Pillar",
+                    "how": "During the Delta Episode (only one)"
+                }
+            ],
+            "note": null
+        }
+    ],
+    "extraBoxes": [
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 296,
+                    "slug": "makuhita",
+                    "name": "Makuhita",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Rustboro City",
+                            "how": "Trade a Slakoth for Makit"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 300,
+                    "slug": "skitty",
+                    "name": "Skitty",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Normalize"],
+                    "hiddenAbility": "Wonder Skin",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fortree City",
+                            "how": "Trade a Spinda for Skitit"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 222,
+                    "slug": "corsola",
+                    "name": "Corsola",
+                    "types": ["water", "rock"],
+                    "abilities": ["Hustle", "Natural Cure"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pacifidlog Town",
+                            "how": "Trade a Bellossom for Coroso"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "In-game gifts",
+            "pokemon": [
+                {
+                    "no": 1011,
+                    "nationalNo": 152,
+                    "slug": "chikorita",
+                    "name": "Chikorita",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1012,
+                    "nationalNo": 155,
+                    "slug": "cyndaquil",
+                    "name": "Cyndaquil",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Flash Fire",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 158,
+                    "slug": "totodile",
+                    "name": "Totodile",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 495,
+                    "slug": "snivy",
+                    "name": "Snivy",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Contrary",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 498,
+                    "slug": "tepig",
+                    "name": "Tepig",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Thick Fat",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1016,
+                    "nationalNo": 501,
+                    "slug": "oshawott",
+                    "name": "Oshawott",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 387,
+                    "slug": "turtwig",
+                    "name": "Turtwig",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 390,
+                    "slug": "chimchar",
+                    "name": "Chimchar",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1019,
+                    "nationalNo": 393,
+                    "slug": "piplup",
+                    "name": "Piplup",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Defiant",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1020,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["fairy"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lavaridge Town",
+                            "how": "Egg from the woman at the hot springs, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1021,
+                    "nationalNo": 25,
+                    "slug": "pikachu-cosplay",
+                    "name": "Pikachu",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Gift after a first contest"
+                        }
+                    ],
+                    "note": "Cosplay Pikachu cannot evolve or breed."
+                }
+            ]
+        },
+        {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1031,
+                    "nationalNo": 250,
+                    "slug": "ho-oh",
+                    "name": "Ho-Oh",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "On the deck, requires the Clear Bell (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1032,
+                    "nationalNo": 249,
+                    "slug": "lugia",
+                    "name": "Lugia",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Multiscale",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "Underwater, requires the Tidal Bell (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1033,
+                    "nationalNo": 243,
+                    "slug": "raikou",
+                    "name": "Raikou",
+                    "types": ["electric"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Volt Absorb",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 0 to 19 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1034,
+                    "nationalNo": 244,
+                    "slug": "entei",
+                    "name": "Entei",
+                    "types": ["fire"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Flash Fire",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 20 to 39 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 245,
+                    "slug": "suicune",
+                    "name": "Suicune",
+                    "types": ["water"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 40 to 59 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "Locked storage room, requires an Odd Keystone (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 480,
+                    "slug": "uxie",
+                    "name": "Uxie",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "20:00 to 20:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 481,
+                    "slug": "mesprit",
+                    "name": "Mesprit",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "4:00 to 19:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1039,
+                    "nationalNo": 482,
+                    "slug": "azelf",
+                    "name": "Azelf",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "21:00 to 3:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 484,
+                    "slug": "palkia",
+                    "name": "Palkia",
+                    "types": ["water", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 483,
+                    "slug": "dialga",
+                    "name": "Dialga",
+                    "types": ["steel", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 487,
+                    "slug": "giratina",
+                    "name": "Giratina",
+                    "types": ["ghost", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Dialga and Palkia in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Scorched Slab",
+                            "how": "After Groudon or Kyogre (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Island Cave",
+                            "how": "During the day, requires the three golems in the party, with a nickname and an icy item for Regice (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Crescent Isle",
+                            "how": "Mirage spot of the day (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 638,
+                    "slug": "cobalion",
+                    "name": "Cobalion",
+                    "types": ["steel", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Sundays, Wednesdays, and Fridays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1047,
+                    "nationalNo": 639,
+                    "slug": "terrakion",
+                    "name": "Terrakion",
+                    "types": ["rock", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Tuesdays and Saturdays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 640,
+                    "slug": "virizion",
+                    "name": "Virizion",
+                    "types": ["grass", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Mondays and Thursdays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 641,
+                    "slug": "tornadus",
+                    "name": "Tornadus",
+                    "types": ["flying"],
+                    "abilities": ["Prankster"],
+                    "hiddenAbility": "Defiant",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Castform in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 642,
+                    "slug": "thundurus",
+                    "name": "Thundurus",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Prankster"],
+                    "hiddenAbility": "Defiant",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Castform in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1051,
+                    "nationalNo": 645,
+                    "slug": "landorus",
+                    "name": "Landorus",
+                    "types": ["ground", "flying"],
+                    "abilities": ["Sand Force"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Tornadus and Thundurus in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1052,
+                    "nationalNo": 643,
+                    "slug": "reshiram",
+                    "name": "Reshiram",
+                    "types": ["dragon", "fire"],
+                    "abilities": ["Turboblaze"],
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fabled Cave",
+                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1053,
+                    "nationalNo": 644,
+                    "slug": "zekrom",
+                    "name": "Zekrom",
+                    "types": ["dragon", "electric"],
+                    "abilities": ["Teravolt"],
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fabled Cave",
+                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1054,
+                    "nationalNo": 646,
+                    "slug": "kyurem",
+                    "name": "Kyurem",
+                    "types": ["dragon", "ice"],
+                    "abilities": ["Pressure"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Gnarled Den",
+                            "how": "Requires Reshiram and Zekrom in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        }
+    ]
+}

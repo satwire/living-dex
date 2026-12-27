@@ -1,0 +1,3561 @@
+{
+    "game": "yellow",
+    "name": "Yellow",
+    "dex": "Kanto",
+    "generation": 1,
+    "box": {
+        "columns": 5,
+        "rows": 4
+    },
+    "pokemon": [
+        {
+            "no": 1,
+            "nationalNo": 1,
+            "slug": "bulbasaur",
+            "name": "Bulbasaur",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean City",
+                    "how": "Gift, once Pikachu is happy enough"
+                }
+            ],
+            "note": "The line needs 3, and there is only one here. It is a starter choice in Red and Blue, so the other two take their own saves."
+        },
+        {
+            "no": 2,
+            "nationalNo": 2,
+            "slug": "ivysaur",
+            "name": "Ivysaur",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Bulbasaur at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 3,
+            "nationalNo": 3,
+            "slug": "venusaur",
+            "name": "Venusaur",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Ivysaur at level 32",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 4,
+            "nationalNo": 4,
+            "slug": "charmander",
+            "name": "Charmander",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": "Gift from a trainer past Nugget Bridge"
+                }
+            ],
+            "note": "The line needs 3, and there is only one here. It is a starter choice in Red and Blue, so the other two take their own saves."
+        },
+        {
+            "no": 5,
+            "nationalNo": 5,
+            "slug": "charmeleon",
+            "name": "Charmeleon",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Charmander at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 6,
+            "nationalNo": 6,
+            "slug": "charizard",
+            "name": "Charizard",
+            "types": ["fire", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Charmeleon at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 7,
+            "nationalNo": 7,
+            "slug": "squirtle",
+            "name": "Squirtle",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Vermilion City",
+                    "how": "Gift from Officer Jenny, after the Thunder Badge"
+                }
+            ],
+            "note": "The line needs 3, and there is only one here. It is a starter choice in Red and Blue, so the other two take their own saves."
+        },
+        {
+            "no": 8,
+            "nationalNo": 8,
+            "slug": "wartortle",
+            "name": "Wartortle",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Squirtle at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 9,
+            "nationalNo": 9,
+            "slug": "blastoise",
+            "name": "Blastoise",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Wartortle at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 10,
+            "nationalNo": 10,
+            "slug": "caterpie",
+            "name": "Caterpie",
+            "types": ["bug"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 11,
+            "nationalNo": 11,
+            "slug": "metapod",
+            "name": "Metapod",
+            "types": ["bug"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Caterpie at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 12,
+            "nationalNo": 12,
+            "slug": "butterfree",
+            "name": "Butterfree",
+            "types": ["bug", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Metapod at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 13,
+            "nationalNo": 13,
+            "slug": "weedle",
+            "name": "Weedle",
+            "types": ["bug", "poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 14,
+            "nationalNo": 14,
+            "slug": "kakuna",
+            "name": "Kakuna",
+            "types": ["bug", "poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": "Evolve Weedle at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 15,
+            "nationalNo": 15,
+            "slug": "beedrill",
+            "name": "Beedrill",
+            "types": ["bug", "poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": "Evolve Kakuna at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 16,
+            "nationalNo": 16,
+            "slug": "pidgey",
+            "name": "Pidgey",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 1",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 21",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 17,
+            "nationalNo": 17,
+            "slug": "pidgeotto",
+            "name": "Pidgeotto",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Pidgey at level 18",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 21",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 18,
+            "nationalNo": 18,
+            "slug": "pidgeot",
+            "name": "Pidgeot",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Pidgeotto at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 19,
+            "nationalNo": 19,
+            "slug": "rattata",
+            "name": "Rattata",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 1",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Route 21",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 20,
+            "nationalNo": 20,
+            "slug": "raticate",
+            "name": "Raticate",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Rattata at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Route 21",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 21,
+            "nationalNo": 21,
+            "slug": "spearow",
+            "name": "Spearow",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 22,
+            "nationalNo": 22,
+            "slug": "fearow",
+            "name": "Fearow",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Spearow at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 23,
+            "nationalNo": 23,
+            "slug": "ekans",
+            "name": "Ekans",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 24,
+            "nationalNo": 24,
+            "slug": "arbok",
+            "name": "Arbok",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red"],
+            "evolution": "Evolve Ekans at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 25,
+            "nationalNo": 25,
+            "slug": "pikachu",
+            "name": "Pikachu",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pallet Town",
+                    "how": "Starter from Professor Oak"
+                }
+            ],
+            "note": "It refuses the Thunder Stone, so Raichu has to come from Red or Blue."
+        },
+        {
+            "no": 26,
+            "nationalNo": 26,
+            "slug": "raichu",
+            "name": "Raichu",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": "Evolve Pikachu with a Thunder Stone",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": "Pikachu is wild in Viridian Forest in Red and Blue."
+        },
+        {
+            "no": 27,
+            "nationalNo": 27,
+            "slug": "sandshrew",
+            "name": "Sandshrew",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 28,
+            "nationalNo": 28,
+            "slug": "sandslash",
+            "name": "Sandslash",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Sandshrew at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 29,
+            "nationalNo": 29,
+            "slug": "nidoran-f",
+            "name": "Nidoran♀",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 30,
+            "nationalNo": 30,
+            "slug": "nidorina",
+            "name": "Nidorina",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidoran♀ at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 31,
+            "nationalNo": 31,
+            "slug": "nidoqueen",
+            "name": "Nidoqueen",
+            "types": ["poison", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidorina with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 32,
+            "nationalNo": 32,
+            "slug": "nidoran-m",
+            "name": "Nidoran♂",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 33,
+            "nationalNo": 33,
+            "slug": "nidorino",
+            "name": "Nidorino",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidoran♂ at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 34,
+            "nationalNo": 34,
+            "slug": "nidoking",
+            "name": "Nidoking",
+            "types": ["poison", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidorino with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 35,
+            "nationalNo": 35,
+            "slug": "clefairy",
+            "name": "Clefairy",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 36,
+            "nationalNo": 36,
+            "slug": "clefable",
+            "name": "Clefable",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Clefairy with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 37,
+            "nationalNo": 37,
+            "slug": "vulpix",
+            "name": "Vulpix",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Celadon City",
+                    "how": "Game Corner prize for 1,000 coins"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 38,
+            "nationalNo": 38,
+            "slug": "ninetales",
+            "name": "Ninetales",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Vulpix with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 39,
+            "nationalNo": 39,
+            "slug": "jigglypuff",
+            "name": "Jigglypuff",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 40,
+            "nationalNo": 40,
+            "slug": "wigglytuff",
+            "name": "Wigglytuff",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Jigglypuff with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 41,
+            "nationalNo": 41,
+            "slug": "zubat",
+            "name": "Zubat",
+            "types": ["poison", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 42,
+            "nationalNo": 42,
+            "slug": "golbat",
+            "name": "Golbat",
+            "types": ["poison", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Zubat at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 43,
+            "nationalNo": 43,
+            "slug": "oddish",
+            "name": "Oddish",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 44,
+            "nationalNo": 44,
+            "slug": "gloom",
+            "name": "Gloom",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Oddish at level 21",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 45,
+            "nationalNo": 45,
+            "slug": "vileplume",
+            "name": "Vileplume",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Gloom with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 46,
+            "nationalNo": 46,
+            "slug": "paras",
+            "name": "Paras",
+            "types": ["bug", "grass"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 47,
+            "nationalNo": 47,
+            "slug": "parasect",
+            "name": "Parasect",
+            "types": ["bug", "grass"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Paras at level 24",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 48,
+            "nationalNo": 48,
+            "slug": "venonat",
+            "name": "Venonat",
+            "types": ["bug", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 49,
+            "nationalNo": 49,
+            "slug": "venomoth",
+            "name": "Venomoth",
+            "types": ["bug", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Venonat at level 31",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 50,
+            "nationalNo": 50,
+            "slug": "diglett",
+            "name": "Diglett",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Diglett's Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 51,
+            "nationalNo": 51,
+            "slug": "dugtrio",
+            "name": "Dugtrio",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Diglett at level 26",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Diglett's Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 52,
+            "nationalNo": 52,
+            "slug": "meowth",
+            "name": "Meowth",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["blue"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 53,
+            "nationalNo": 53,
+            "slug": "persian",
+            "name": "Persian",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["blue"],
+            "evolution": "Evolve Meowth at level 28",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 54,
+            "nationalNo": 54,
+            "slug": "psyduck",
+            "name": "Psyduck",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 6",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 55,
+            "nationalNo": 55,
+            "slug": "golduck",
+            "name": "Golduck",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Psyduck at level 33",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 6",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 56,
+            "nationalNo": 56,
+            "slug": "mankey",
+            "name": "Mankey",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 57,
+            "nationalNo": 57,
+            "slug": "primeape",
+            "name": "Primeape",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Mankey at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 58,
+            "nationalNo": 58,
+            "slug": "growlithe",
+            "name": "Growlithe",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 59,
+            "nationalNo": 59,
+            "slug": "arcanine",
+            "name": "Arcanine",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Growlithe with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 60,
+            "nationalNo": 60,
+            "slug": "poliwag",
+            "name": "Poliwag",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Any water",
+                    "how": "Fishing with the Good Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 61,
+            "nationalNo": 61,
+            "slug": "poliwhirl",
+            "name": "Poliwhirl",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Poliwag at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 22",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 62,
+            "nationalNo": 62,
+            "slug": "poliwrath",
+            "name": "Poliwrath",
+            "types": ["water", "fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Poliwhirl with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 63,
+            "nationalNo": 63,
+            "slug": "abra",
+            "name": "Abra",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 64,
+            "nationalNo": 64,
+            "slug": "kadabra",
+            "name": "Kadabra",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Abra at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 8",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 65,
+            "nationalNo": 65,
+            "slug": "alakazam",
+            "name": "Alakazam",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Kadabra by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 66,
+            "nationalNo": 66,
+            "slug": "machop",
+            "name": "Machop",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 67,
+            "nationalNo": 67,
+            "slug": "machoke",
+            "name": "Machoke",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Machop at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 68,
+            "nationalNo": 68,
+            "slug": "machamp",
+            "name": "Machamp",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Machoke by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 69,
+            "nationalNo": 69,
+            "slug": "bellsprout",
+            "name": "Bellsprout",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 70,
+            "nationalNo": 70,
+            "slug": "weepinbell",
+            "name": "Weepinbell",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Bellsprout at level 21",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 71,
+            "nationalNo": 71,
+            "slug": "victreebel",
+            "name": "Victreebel",
+            "types": ["grass", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Weepinbell with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 72,
+            "nationalNo": 72,
+            "slug": "tentacool",
+            "name": "Tentacool",
+            "types": ["water", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 17",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 18",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 73,
+            "nationalNo": 73,
+            "slug": "tentacruel",
+            "name": "Tentacruel",
+            "types": ["water", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Tentacool at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 74,
+            "nationalNo": 74,
+            "slug": "geodude",
+            "name": "Geodude",
+            "types": ["rock", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 75,
+            "nationalNo": 75,
+            "slug": "graveler",
+            "name": "Graveler",
+            "types": ["rock", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Geodude at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 76,
+            "nationalNo": 76,
+            "slug": "golem",
+            "name": "Golem",
+            "types": ["rock", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Graveler by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 77,
+            "nationalNo": 77,
+            "slug": "ponyta",
+            "name": "Ponyta",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 17",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 78,
+            "nationalNo": 78,
+            "slug": "rapidash",
+            "name": "Rapidash",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Ponyta at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 79,
+            "nationalNo": 79,
+            "slug": "slowpoke",
+            "name": "Slowpoke",
+            "types": ["water", "psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 80,
+            "nationalNo": 80,
+            "slug": "slowbro",
+            "name": "Slowbro",
+            "types": ["water", "psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Slowpoke at level 37",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 81,
+            "nationalNo": 81,
+            "slug": "magnemite",
+            "name": "Magnemite",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 82,
+            "nationalNo": 82,
+            "slug": "magneton",
+            "name": "Magneton",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Magnemite at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 83,
+            "nationalNo": 83,
+            "slug": "farfetchd",
+            "name": "Farfetch’d",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 84,
+            "nationalNo": 84,
+            "slug": "doduo",
+            "name": "Doduo",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 85,
+            "nationalNo": 85,
+            "slug": "dodrio",
+            "name": "Dodrio",
+            "types": ["normal", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Doduo at level 31",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 17",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 86,
+            "nationalNo": 86,
+            "slug": "seel",
+            "name": "Seel",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 87,
+            "nationalNo": 87,
+            "slug": "dewgong",
+            "name": "Dewgong",
+            "types": ["water", "ice"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Seel at level 34",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 88,
+            "nationalNo": 88,
+            "slug": "grimer",
+            "name": "Grimer",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 89,
+            "nationalNo": 89,
+            "slug": "muk",
+            "name": "Muk",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Grimer at level 38",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 90,
+            "nationalNo": 90,
+            "slug": "shellder",
+            "name": "Shellder",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 18",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 17",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 91,
+            "nationalNo": 91,
+            "slug": "cloyster",
+            "name": "Cloyster",
+            "types": ["water", "ice"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Shellder with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 92,
+            "nationalNo": 92,
+            "slug": "gastly",
+            "name": "Gastly",
+            "types": ["ghost", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 93,
+            "nationalNo": 93,
+            "slug": "haunter",
+            "name": "Haunter",
+            "types": ["ghost", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Gastly at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 94,
+            "nationalNo": 94,
+            "slug": "gengar",
+            "name": "Gengar",
+            "types": ["ghost", "poison"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Haunter by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 95,
+            "nationalNo": 95,
+            "slug": "onix",
+            "name": "Onix",
+            "types": ["rock", "ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 96,
+            "nationalNo": 96,
+            "slug": "drowzee",
+            "name": "Drowzee",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 11",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 97,
+            "nationalNo": 97,
+            "slug": "hypno",
+            "name": "Hypno",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Drowzee at level 26",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 98,
+            "nationalNo": 98,
+            "slug": "krabby",
+            "name": "Krabby",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 99,
+            "nationalNo": 99,
+            "slug": "kingler",
+            "name": "Kingler",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Krabby at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 100,
+            "nationalNo": 100,
+            "slug": "voltorb",
+            "name": "Voltorb",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 101,
+            "nationalNo": 101,
+            "slug": "electrode",
+            "name": "Electrode",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Voltorb at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": "Disguised as an item"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 102,
+            "nationalNo": 102,
+            "slug": "exeggcute",
+            "name": "Exeggcute",
+            "types": ["grass", "psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 103,
+            "nationalNo": 103,
+            "slug": "exeggutor",
+            "name": "Exeggutor",
+            "types": ["grass", "psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Exeggcute with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 104,
+            "nationalNo": 104,
+            "slug": "cubone",
+            "name": "Cubone",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 105,
+            "nationalNo": 105,
+            "slug": "marowak",
+            "name": "Marowak",
+            "types": ["ground"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Cubone at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 106,
+            "nationalNo": 106,
+            "slug": "hitmonlee",
+            "name": "Hitmonlee",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift from the Fighting Dojo, after beating everyone there"
+                }
+            ],
+            "note": "If Hitmonchan is picked, trade for this one from Red or Blue."
+        },
+        {
+            "no": 107,
+            "nationalNo": 107,
+            "slug": "hitmonchan",
+            "name": "Hitmonchan",
+            "types": ["fighting"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift from the Fighting Dojo, after beating everyone there"
+                }
+            ],
+            "note": "If Hitmonlee is picked, trade for this one from Red or Blue."
+        },
+        {
+            "no": 108,
+            "nationalNo": 108,
+            "slug": "lickitung",
+            "name": "Lickitung",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 109,
+            "nationalNo": 109,
+            "slug": "koffing",
+            "name": "Koffing",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 110,
+            "nationalNo": 110,
+            "slug": "weezing",
+            "name": "Weezing",
+            "types": ["poison"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": "Evolve Koffing at level 35",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 111,
+            "nationalNo": 111,
+            "slug": "rhyhorn",
+            "name": "Rhyhorn",
+            "types": ["ground", "rock"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 112,
+            "nationalNo": 112,
+            "slug": "rhydon",
+            "name": "Rhydon",
+            "types": ["ground", "rock"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Rhyhorn at level 42",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 113,
+            "nationalNo": 113,
+            "slug": "chansey",
+            "name": "Chansey",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 114,
+            "nationalNo": 114,
+            "slug": "tangela",
+            "name": "Tangela",
+            "types": ["grass"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 115,
+            "nationalNo": 115,
+            "slug": "kangaskhan",
+            "name": "Kangaskhan",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 116,
+            "nationalNo": 116,
+            "slug": "horsea",
+            "name": "Horsea",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 117,
+            "nationalNo": 117,
+            "slug": "seadra",
+            "name": "Seadra",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Horsea at level 32",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 118,
+            "nationalNo": 118,
+            "slug": "goldeen",
+            "name": "Goldeen",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Any water",
+                    "how": "Fishing with the Good Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 119,
+            "nationalNo": 119,
+            "slug": "seaking",
+            "name": "Seaking",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Goldeen at level 33",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 120,
+            "nationalNo": 120,
+            "slug": "staryu",
+            "name": "Staryu",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 121,
+            "nationalNo": 121,
+            "slug": "starmie",
+            "name": "Starmie",
+            "types": ["water", "psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Staryu with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 122,
+            "nationalNo": 122,
+            "slug": "mr-mime",
+            "name": "Mr. Mime",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 2",
+                    "how": "Trade a Clefairy for Miles"
+                }
+            ],
+            "note": "There is only one. For a second, trade an Abra for Marcel on Route 2 in Red or Blue."
+        },
+        {
+            "no": 123,
+            "nationalNo": 123,
+            "slug": "scyther",
+            "name": "Scyther",
+            "types": ["bug", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 124,
+            "nationalNo": 124,
+            "slug": "jynx",
+            "name": "Jynx",
+            "types": ["ice", "psychic"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red", "blue"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean City",
+                    "how": "Trade a Poliwhirl there for Lola"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 125,
+            "nationalNo": 125,
+            "slug": "electabuzz",
+            "name": "Electabuzz",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["red"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 126,
+            "nationalNo": 126,
+            "slug": "magmar",
+            "name": "Magmar",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "trade",
+            "tradeFrom": ["blue"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 127,
+            "nationalNo": 127,
+            "slug": "pinsir",
+            "name": "Pinsir",
+            "types": ["bug"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 128,
+            "nationalNo": 128,
+            "slug": "tauros",
+            "name": "Tauros",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 129,
+            "nationalNo": 129,
+            "slug": "magikarp",
+            "name": "Magikarp",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Any water",
+                    "how": "Fishing with the Old Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 130,
+            "nationalNo": 130,
+            "slug": "gyarados",
+            "name": "Gyarados",
+            "types": ["water", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Magikarp at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fuchsia City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 131,
+            "nationalNo": 131,
+            "slug": "lapras",
+            "name": "Lapras",
+            "types": ["water", "ice"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift on the 7th floor of Silph Co."
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 132,
+            "nationalNo": 132,
+            "slug": "ditto",
+            "name": "Ditto",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 133,
+            "nationalNo": 133,
+            "slug": "eevee",
+            "name": "Eevee",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Celadon City",
+                    "how": "Gift on the roof of Celadon Mansion"
+                }
+            ],
+            "note": "The family needs 4, and each game has only one. The other three take their own saves."
+        },
+        {
+            "no": 134,
+            "nationalNo": 134,
+            "slug": "vaporeon",
+            "name": "Vaporeon",
+            "types": ["water"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 135,
+            "nationalNo": 135,
+            "slug": "jolteon",
+            "name": "Jolteon",
+            "types": ["electric"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Thunder Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 136,
+            "nationalNo": 136,
+            "slug": "flareon",
+            "name": "Flareon",
+            "types": ["fire"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 137,
+            "nationalNo": 137,
+            "slug": "porygon",
+            "name": "Porygon",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Celadon City",
+                    "how": "Game Corner prize for 9,999 coins"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 138,
+            "nationalNo": 138,
+            "slug": "omanyte",
+            "name": "Omanyte",
+            "types": ["rock", "water"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": "Helix Fossil, revived on Cinnabar Island"
+                }
+            ],
+            "note": "A save has only one fossil to choose, and Omanyte and Omastar need one each."
+        },
+        {
+            "no": 139,
+            "nationalNo": 139,
+            "slug": "omastar",
+            "name": "Omastar",
+            "types": ["rock", "water"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Omanyte at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 140,
+            "nationalNo": 140,
+            "slug": "kabuto",
+            "name": "Kabuto",
+            "types": ["rock", "water"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": "Dome Fossil, revived on Cinnabar Island"
+                }
+            ],
+            "note": "A save has only one fossil to choose, and Kabuto and Kabutops need one each."
+        },
+        {
+            "no": 141,
+            "nationalNo": 141,
+            "slug": "kabutops",
+            "name": "Kabutops",
+            "types": ["rock", "water"],
+            "abilities": [],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Kabuto at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 142,
+            "nationalNo": 142,
+            "slug": "aerodactyl",
+            "name": "Aerodactyl",
+            "types": ["rock", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pewter City",
+                    "how": "Old Amber from the museum, revived on Cinnabar Island"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 143,
+            "nationalNo": 143,
+            "slug": "snorlax",
+            "name": "Snorlax",
+            "types": ["normal"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Asleep, requires the Poké Flute"
+                },
+                {
+                    "where": "Route 16",
+                    "how": "Asleep, requires the Poké Flute"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 144,
+            "nationalNo": 144,
+            "slug": "articuno",
+            "name": "Articuno",
+            "types": ["ice", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Only one"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 145,
+            "nationalNo": 145,
+            "slug": "zapdos",
+            "name": "Zapdos",
+            "types": ["electric", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": "Only one"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 146,
+            "nationalNo": 146,
+            "slug": "moltres",
+            "name": "Moltres",
+            "types": ["fire", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Victory Road",
+                    "how": "Only one"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 147,
+            "nationalNo": 147,
+            "slug": "dratini",
+            "name": "Dratini",
+            "types": ["dragon"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 148,
+            "nationalNo": 148,
+            "slug": "dragonair",
+            "name": "Dragonair",
+            "types": ["dragon"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Dratini at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 149,
+            "nationalNo": 149,
+            "slug": "dragonite",
+            "name": "Dragonite",
+            "types": ["dragon", "flying"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": "Evolve Dragonair at level 55",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 150,
+            "nationalNo": 150,
+            "slug": "mewtwo",
+            "name": "Mewtwo",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "yellow",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": "At the bottom, after the Hall of Fame (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 151,
+            "nationalNo": 151,
+            "slug": "mew",
+            "name": "Mew",
+            "types": ["psychic"],
+            "abilities": [],
+            "source": "event",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Nintendo events in 1999",
+                    "how": "Such as the Pokémon League tour in the US"
+                }
+            ],
+            "note": null
+        }
+    ],
+    "extraBoxes": [
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 68,
+                    "slug": "machamp",
+                    "name": "Machamp",
+                    "types": ["fighting"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 5",
+                            "how": "Trade a Cubone for Ricky, in the Underground Path entrance"
+                        }
+                    ],
+                    "note": "Ricky is a Machoke that evolves as soon as it is traded."
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 122,
+                    "slug": "mr-mime",
+                    "name": "Mr. Mime",
+                    "types": ["psychic"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Trade a Clefairy for Miles"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 51,
+                    "slug": "dugtrio",
+                    "name": "Dugtrio",
+                    "types": ["ground"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "Trade a Lickitung for Gurio, upstairs in the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 47,
+                    "slug": "parasect",
+                    "name": "Parasect",
+                    "types": ["bug", "grass"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 18",
+                            "how": "Trade a Tangela for Spike, upstairs in the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 112,
+                    "slug": "rhydon",
+                    "name": "Rhydon",
+                    "types": ["ground", "rock"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Golduck for Buffy, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 87,
+                    "slug": "dewgong",
+                    "name": "Dewgong",
+                    "types": ["water", "ice"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Growlithe for Cezanne, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 89,
+                    "slug": "muk",
+                    "name": "Muk",
+                    "types": ["poison"],
+                    "abilities": [],
+                    "source": "yellow",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Kangaskhan for Sticky, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        }
+    ]
+}

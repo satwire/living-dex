@@ -1,0 +1,98 @@
+[
+  {
+    "game": "yellow",
+    "name": "Yellow",
+    "dex": "Kanto",
+    "generation": 1,
+    "pokemon": 151,
+    "extras": 7
+  },
+  {
+    "game": "crystal",
+    "name": "Crystal",
+    "dex": "Johto",
+    "generation": 2,
+    "pokemon": 234,
+    "extras": 8
+  },
+  {
+    "game": "emerald",
+    "name": "Emerald",
+    "dex": "Hoenn",
+    "generation": 3,
+    "pokemon": 202,
+    "extras": 11
+  },
+  {
+    "game": "firered",
+    "name": "FireRed and LeafGreen",
+    "dex": "Kanto",
+    "generation": 3,
+    "pokemon": 151,
+    "extras": 18
+  },
+  {
+    "game": "platinum",
+    "name": "Platinum",
+    "dex": "Sinnoh",
+    "generation": 4,
+    "pokemon": 210,
+    "extras": 16
+  },
+  {
+    "game": "heartgold",
+    "name": "HeartGold and SoulSilver",
+    "dex": "Johto",
+    "generation": 4,
+    "pokemon": 256,
+    "extras": 23
+  },
+  {
+    "game": "black",
+    "name": "Black and White",
+    "dex": "Unova",
+    "generation": 5,
+    "pokemon": 156,
+    "extras": 8
+  },
+  {
+    "game": "black-2",
+    "name": "Black 2 and White 2",
+    "dex": "Unova",
+    "generation": 5,
+    "pokemon": 301,
+    "extras": 40
+  },
+  {
+    "game": "x",
+    "name": "X and Y",
+    "dex": "Kalos",
+    "generation": 6,
+    "pokemon": 457,
+    "extras": 9
+  },
+  {
+    "game": "omega-ruby",
+    "name": "Omega Ruby and Alpha Sapphire",
+    "dex": "Hoenn",
+    "generation": 6,
+    "pokemon": 211,
+    "extras": 38
+  },
+  {
+    "game": "sun",
+    "name": "Sun and Moon",
+    "dex": "Alola",
+    "generation": 7,
+    "pokemon": 302,
+    "extras": 35
+  },
+  {
+    "game": "ultra-sun",
+    "name": "Ultra Sun and Ultra Moon",
+    "dex": "Alola",
+    "generation": 7,
+    "pokemon": 403,
+    "extras": 93
+  }
+]

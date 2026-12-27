@@ -1,0 +1,6 @@
+# Private or generated files of the main branch
+.cache/
+.env
+.vscode/
+backups/
+node_modules/
