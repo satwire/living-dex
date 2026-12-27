@@ -1,0 +1,5232 @@
+{
+    "game": "firered",
+    "name": "FireRed and LeafGreen",
+    "versions": ["firered", "leafgreen"],
+    "dex": "Kanto",
+    "generation": 3,
+    "home": 1,
+    "box": {
+        "columns": 6,
+        "rows": 5
+    },
+    "pokemon": [
+        {
+            "no": 1,
+            "nationalNo": 1,
+            "slug": "bulbasaur",
+            "name": "Bulbasaur",
+            "types": ["grass", "poison"],
+            "abilities": ["Overgrow"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pallet Town",
+                    "how": "Starter from Professor Oak"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 2,
+            "nationalNo": 2,
+            "slug": "ivysaur",
+            "name": "Ivysaur",
+            "types": ["grass", "poison"],
+            "abilities": ["Overgrow"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Bulbasaur at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 3,
+            "nationalNo": 3,
+            "slug": "venusaur",
+            "name": "Venusaur",
+            "types": ["grass", "poison"],
+            "abilities": ["Overgrow"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Ivysaur at level 32",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 4,
+            "nationalNo": 4,
+            "slug": "charmander",
+            "name": "Charmander",
+            "types": ["fire"],
+            "abilities": ["Blaze"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pallet Town",
+                    "how": "Starter from Professor Oak"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 5,
+            "nationalNo": 5,
+            "slug": "charmeleon",
+            "name": "Charmeleon",
+            "types": ["fire"],
+            "abilities": ["Blaze"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Charmander at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 6,
+            "nationalNo": 6,
+            "slug": "charizard",
+            "name": "Charizard",
+            "types": ["fire", "flying"],
+            "abilities": ["Blaze"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Charmeleon at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 7,
+            "nationalNo": 7,
+            "slug": "squirtle",
+            "name": "Squirtle",
+            "types": ["water"],
+            "abilities": ["Torrent"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pallet Town",
+                    "how": "Starter from Professor Oak"
+                }
+            ],
+            "note": "Each game gives one of the three. The third takes another save, then breed."
+        },
+        {
+            "no": 8,
+            "nationalNo": 8,
+            "slug": "wartortle",
+            "name": "Wartortle",
+            "types": ["water"],
+            "abilities": ["Torrent"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Squirtle at level 16",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 9,
+            "nationalNo": 9,
+            "slug": "blastoise",
+            "name": "Blastoise",
+            "types": ["water"],
+            "abilities": ["Torrent"],
+            "source": "starter",
+            "tradeFrom": [],
+            "evolution": "Evolve Wartortle at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 10,
+            "nationalNo": 10,
+            "slug": "caterpie",
+            "name": "Caterpie",
+            "types": ["bug"],
+            "abilities": ["Shield Dust"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Pattern Bush",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 11,
+            "nationalNo": 11,
+            "slug": "metapod",
+            "name": "Metapod",
+            "types": ["bug"],
+            "abilities": ["Shed Skin"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Caterpie at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Pattern Bush",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 12,
+            "nationalNo": 12,
+            "slug": "butterfree",
+            "name": "Butterfree",
+            "types": ["bug", "flying"],
+            "abilities": ["Compound Eyes"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Metapod at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 13,
+            "nationalNo": 13,
+            "slug": "weedle",
+            "name": "Weedle",
+            "types": ["bug", "poison"],
+            "abilities": ["Shield Dust"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Pattern Bush",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 14,
+            "nationalNo": 14,
+            "slug": "kakuna",
+            "name": "Kakuna",
+            "types": ["bug", "poison"],
+            "abilities": ["Shed Skin"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Weedle at level 7",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Pattern Bush",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 15,
+            "nationalNo": 15,
+            "slug": "beedrill",
+            "name": "Beedrill",
+            "types": ["bug", "poison"],
+            "abilities": ["Swarm"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Kakuna at level 10",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 16,
+            "nationalNo": 16,
+            "slug": "pidgey",
+            "name": "Pidgey",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 1",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 17,
+            "nationalNo": 17,
+            "slug": "pidgeotto",
+            "name": "Pidgeotto",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Pidgey at level 18",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 18,
+            "nationalNo": 18,
+            "slug": "pidgeot",
+            "name": "Pidgeot",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Pidgeotto at level 36",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 19,
+            "nationalNo": 19,
+            "slug": "rattata",
+            "name": "Rattata",
+            "types": ["normal"],
+            "abilities": ["Run Away", "Guts"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 1",
+                    "how": ""
+                },
+                {
+                    "where": "Route 2",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 20,
+            "nationalNo": 20,
+            "slug": "raticate",
+            "name": "Raticate",
+            "types": ["normal"],
+            "abilities": ["Run Away", "Guts"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Rattata at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 21,
+            "nationalNo": 21,
+            "slug": "spearow",
+            "name": "Spearow",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 22,
+            "nationalNo": 22,
+            "slug": "fearow",
+            "name": "Fearow",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Spearow at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 23,
+            "nationalNo": 23,
+            "slug": "ekans",
+            "name": "Ekans",
+            "types": ["poison"],
+            "abilities": ["Intimidate", "Shed Skin"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 24,
+            "nationalNo": 24,
+            "slug": "arbok",
+            "name": "Arbok",
+            "types": ["poison"],
+            "abilities": ["Intimidate", "Shed Skin"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Ekans at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 23",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 25,
+            "nationalNo": 25,
+            "slug": "pikachu",
+            "name": "Pikachu",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 26,
+            "nationalNo": 26,
+            "slug": "raichu",
+            "name": "Raichu",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Pikachu with a Thunder Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 27,
+            "nationalNo": 27,
+            "slug": "sandshrew",
+            "name": "Sandshrew",
+            "types": ["ground"],
+            "abilities": ["Sand Veil"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 9",
+                    "how": ""
+                },
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 28,
+            "nationalNo": 28,
+            "slug": "sandslash",
+            "name": "Sandslash",
+            "types": ["ground"],
+            "abilities": ["Sand Veil"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Sandshrew at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 23",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 29,
+            "nationalNo": 29,
+            "slug": "nidoran-f",
+            "name": "Nidoran♀",
+            "types": ["poison"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 3",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 30,
+            "nationalNo": 30,
+            "slug": "nidorina",
+            "name": "Nidorina",
+            "types": ["poison"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidoran♀ at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 31,
+            "nationalNo": 31,
+            "slug": "nidoqueen",
+            "name": "Nidoqueen",
+            "types": ["poison", "ground"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidorina with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 32,
+            "nationalNo": 32,
+            "slug": "nidoran-m",
+            "name": "Nidoran♂",
+            "types": ["poison"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Route 3",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 33,
+            "nationalNo": 33,
+            "slug": "nidorino",
+            "name": "Nidorino",
+            "types": ["poison"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidoran♂ at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 34,
+            "nationalNo": 34,
+            "slug": "nidoking",
+            "name": "Nidoking",
+            "types": ["poison", "ground"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Nidorino with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 35,
+            "nationalNo": 35,
+            "slug": "clefairy",
+            "name": "Clefairy",
+            "types": ["normal"],
+            "abilities": ["Cute Charm"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 36,
+            "nationalNo": 36,
+            "slug": "clefable",
+            "name": "Clefable",
+            "types": ["normal"],
+            "abilities": ["Cute Charm"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Clefairy with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 37,
+            "nationalNo": 37,
+            "slug": "vulpix",
+            "name": "Vulpix",
+            "types": ["fire"],
+            "abilities": ["Flash Fire"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 38,
+            "nationalNo": 38,
+            "slug": "ninetales",
+            "name": "Ninetales",
+            "types": ["fire"],
+            "abilities": ["Flash Fire"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Vulpix with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 39,
+            "nationalNo": 39,
+            "slug": "jigglypuff",
+            "name": "Jigglypuff",
+            "types": ["normal"],
+            "abilities": ["Cute Charm"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 3",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 40,
+            "nationalNo": 40,
+            "slug": "wigglytuff",
+            "name": "Wigglytuff",
+            "types": ["normal"],
+            "abilities": ["Cute Charm"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Jigglypuff with a Moon Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 41,
+            "nationalNo": 41,
+            "slug": "zubat",
+            "name": "Zubat",
+            "types": ["poison", "flying"],
+            "abilities": ["Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Lost Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Altering Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 42,
+            "nationalNo": 42,
+            "slug": "golbat",
+            "name": "Golbat",
+            "types": ["poison", "flying"],
+            "abilities": ["Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Zubat at level 22",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Lost Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 43,
+            "nationalNo": 43,
+            "slug": "oddish",
+            "name": "Oddish",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 44,
+            "nationalNo": 44,
+            "slug": "gloom",
+            "name": "Gloom",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Oddish at level 21",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 45,
+            "nationalNo": 45,
+            "slug": "vileplume",
+            "name": "Vileplume",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Gloom with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 46,
+            "nationalNo": 46,
+            "slug": "paras",
+            "name": "Paras",
+            "types": ["bug", "grass"],
+            "abilities": ["Effect Spore"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 47,
+            "nationalNo": 47,
+            "slug": "parasect",
+            "name": "Parasect",
+            "types": ["bug", "grass"],
+            "abilities": ["Effect Spore"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Paras at level 24",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 48,
+            "nationalNo": 48,
+            "slug": "venonat",
+            "name": "Venonat",
+            "types": ["bug", "poison"],
+            "abilities": ["Compound Eyes"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 49,
+            "nationalNo": 49,
+            "slug": "venomoth",
+            "name": "Venomoth",
+            "types": ["bug", "poison"],
+            "abilities": ["Shield Dust"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Venonat at level 31",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 50,
+            "nationalNo": 50,
+            "slug": "diglett",
+            "name": "Diglett",
+            "types": ["ground"],
+            "abilities": ["Sand Veil", "Arena Trap"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Diglett's Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 51,
+            "nationalNo": 51,
+            "slug": "dugtrio",
+            "name": "Dugtrio",
+            "types": ["ground"],
+            "abilities": ["Sand Veil", "Arena Trap"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Diglett at level 26",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Diglett's Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 52,
+            "nationalNo": 52,
+            "slug": "meowth",
+            "name": "Meowth",
+            "types": ["normal"],
+            "abilities": ["Pickup"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 53,
+            "nationalNo": 53,
+            "slug": "persian",
+            "name": "Persian",
+            "types": ["normal"],
+            "abilities": ["Limber"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Meowth at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 54,
+            "nationalNo": 54,
+            "slug": "psyduck",
+            "name": "Psyduck",
+            "types": ["water"],
+            "abilities": ["Damp", "Cloud Nine"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Celadon City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Fuchsia City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 55,
+            "nationalNo": 55,
+            "slug": "golduck",
+            "name": "Golduck",
+            "types": ["water"],
+            "abilities": ["Damp", "Cloud Nine"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Psyduck at level 33",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 56,
+            "nationalNo": 56,
+            "slug": "mankey",
+            "name": "Mankey",
+            "types": ["fighting"],
+            "abilities": ["Vital Spirit"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 22",
+                    "how": ""
+                },
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Route 3",
+                    "how": ""
+                },
+                {
+                    "where": "Route 4",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 57,
+            "nationalNo": 57,
+            "slug": "primeape",
+            "name": "Primeape",
+            "types": ["fighting"],
+            "abilities": ["Vital Spirit"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Mankey at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                },
+                {
+                    "where": "Route 23",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 58,
+            "nationalNo": 58,
+            "slug": "growlithe",
+            "name": "Growlithe",
+            "types": ["fire"],
+            "abilities": ["Intimidate", "Flash Fire"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 8",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 59,
+            "nationalNo": 59,
+            "slug": "arcanine",
+            "name": "Arcanine",
+            "types": ["fire"],
+            "abilities": ["Intimidate", "Flash Fire"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Growlithe with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 60,
+            "nationalNo": 60,
+            "slug": "poliwag",
+            "name": "Poliwag",
+            "types": ["water"],
+            "abilities": ["Water Absorb", "Damp"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Fuchsia City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Fishing with the Good Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 61,
+            "nationalNo": 61,
+            "slug": "poliwhirl",
+            "name": "Poliwhirl",
+            "types": ["water"],
+            "abilities": ["Water Absorb", "Damp"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Poliwag at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Viridian City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 62,
+            "nationalNo": 62,
+            "slug": "poliwrath",
+            "name": "Poliwrath",
+            "types": ["water", "fighting"],
+            "abilities": ["Water Absorb", "Damp"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Poliwhirl with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 63,
+            "nationalNo": 63,
+            "slug": "abra",
+            "name": "Abra",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 64,
+            "nationalNo": 64,
+            "slug": "kadabra",
+            "name": "Kadabra",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Abra at level 16",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 65,
+            "nationalNo": 65,
+            "slug": "alakazam",
+            "name": "Alakazam",
+            "types": ["psychic"],
+            "abilities": ["Synchronize", "Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Kadabra by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 66,
+            "nationalNo": 66,
+            "slug": "machop",
+            "name": "Machop",
+            "types": ["fighting"],
+            "abilities": ["Guts"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 67,
+            "nationalNo": 67,
+            "slug": "machoke",
+            "name": "Machoke",
+            "types": ["fighting"],
+            "abilities": ["Guts"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Machop at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 68,
+            "nationalNo": 68,
+            "slug": "machamp",
+            "name": "Machamp",
+            "types": ["fighting"],
+            "abilities": ["Guts"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Machoke by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 69,
+            "nationalNo": 69,
+            "slug": "bellsprout",
+            "name": "Bellsprout",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Route 5",
+                    "how": ""
+                },
+                {
+                    "where": "Route 6",
+                    "how": ""
+                },
+                {
+                    "where": "Route 7",
+                    "how": ""
+                },
+                {
+                    "where": "Route 24",
+                    "how": ""
+                },
+                {
+                    "where": "Route 25",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 70,
+            "nationalNo": 70,
+            "slug": "weepinbell",
+            "name": "Weepinbell",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Bellsprout at level 21",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 12",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 71,
+            "nationalNo": 71,
+            "slug": "victreebel",
+            "name": "Victreebel",
+            "types": ["grass", "poison"],
+            "abilities": ["Chlorophyll"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Weepinbell with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 72,
+            "nationalNo": 72,
+            "slug": "tentacool",
+            "name": "Tentacool",
+            "types": ["water", "poison"],
+            "abilities": ["Clear Body", "Liquid Ooze"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 73,
+            "nationalNo": 73,
+            "slug": "tentacruel",
+            "name": "Tentacruel",
+            "types": ["water", "poison"],
+            "abilities": ["Clear Body", "Liquid Ooze"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Tentacool at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Kindle Road",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 74,
+            "nationalNo": 74,
+            "slug": "geodude",
+            "name": "Geodude",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": ""
+                },
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Breaking rocks with Rock Smash"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 75,
+            "nationalNo": 75,
+            "slug": "graveler",
+            "name": "Graveler",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Geodude at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rock Tunnel",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Mt. Ember",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Breaking rocks with Rock Smash"
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": "Breaking rocks with Rock Smash"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 76,
+            "nationalNo": 76,
+            "slug": "golem",
+            "name": "Golem",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Graveler by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 77,
+            "nationalNo": 77,
+            "slug": "ponyta",
+            "name": "Ponyta",
+            "types": ["fire"],
+            "abilities": ["Run Away", "Flash Fire"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 78,
+            "nationalNo": 78,
+            "slug": "rapidash",
+            "name": "Rapidash",
+            "types": ["fire"],
+            "abilities": ["Run Away", "Flash Fire"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Ponyta at level 40",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 79,
+            "nationalNo": 79,
+            "slug": "slowpoke",
+            "name": "Slowpoke",
+            "types": ["water", "psychic"],
+            "abilities": ["Oblivious", "Own Tempo"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": ""
+                },
+                {
+                    "where": "Viridian City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Celadon City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Fuchsia City",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": ""
+                },
+                {
+                    "where": "Water Path",
+                    "how": ""
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": ""
+                },
+                {
+                    "where": "Canyon Entrance",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 80,
+            "nationalNo": 80,
+            "slug": "slowbro",
+            "name": "Slowbro",
+            "types": ["water", "psychic"],
+            "abilities": ["Oblivious", "Own Tempo"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Slowpoke at level 37",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": ""
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Surfing"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 81,
+            "nationalNo": 81,
+            "slug": "magnemite",
+            "name": "Magnemite",
+            "types": ["electric", "steel"],
+            "abilities": ["Magnet Pull", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 82,
+            "nationalNo": 82,
+            "slug": "magneton",
+            "name": "Magneton",
+            "types": ["electric", "steel"],
+            "abilities": ["Magnet Pull", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Magnemite at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 83,
+            "nationalNo": 83,
+            "slug": "farfetchd",
+            "name": "Farfetch’d",
+            "types": ["normal", "flying"],
+            "abilities": ["Keen Eye", "Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Vermilion City",
+                    "how": "Trade a Spearow"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 84,
+            "nationalNo": 84,
+            "slug": "doduo",
+            "name": "Doduo",
+            "types": ["normal", "flying"],
+            "abilities": ["Run Away", "Early Bird"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 16",
+                    "how": ""
+                },
+                {
+                    "where": "Route 17",
+                    "how": ""
+                },
+                {
+                    "where": "Route 18",
+                    "how": ""
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 85,
+            "nationalNo": 85,
+            "slug": "dodrio",
+            "name": "Dodrio",
+            "types": ["normal", "flying"],
+            "abilities": ["Run Away", "Early Bird"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Doduo at level 31",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 86,
+            "nationalNo": 86,
+            "slug": "seel",
+            "name": "Seel",
+            "types": ["water"],
+            "abilities": ["Thick Fat"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 87,
+            "nationalNo": 87,
+            "slug": "dewgong",
+            "name": "Dewgong",
+            "types": ["water", "ice"],
+            "abilities": ["Thick Fat"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Seel at level 34",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": ""
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 88,
+            "nationalNo": 88,
+            "slug": "grimer",
+            "name": "Grimer",
+            "types": ["poison"],
+            "abilities": ["Stench", "Sticky Hold"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Celadon City",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 89,
+            "nationalNo": 89,
+            "slug": "muk",
+            "name": "Muk",
+            "types": ["poison"],
+            "abilities": ["Stench", "Sticky Hold"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Grimer at level 38",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": "LeafGreen only"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 90,
+            "nationalNo": 90,
+            "slug": "shellder",
+            "name": "Shellder",
+            "types": ["water"],
+            "abilities": ["Shell Armor"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 91,
+            "nationalNo": 91,
+            "slug": "cloyster",
+            "name": "Cloyster",
+            "types": ["water", "ice"],
+            "abilities": ["Shell Armor"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": "Evolve Shellder with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 92,
+            "nationalNo": 92,
+            "slug": "gastly",
+            "name": "Gastly",
+            "types": ["ghost", "poison"],
+            "abilities": ["Levitate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                },
+                {
+                    "where": "Lost Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 93,
+            "nationalNo": 93,
+            "slug": "haunter",
+            "name": "Haunter",
+            "types": ["ghost", "poison"],
+            "abilities": ["Levitate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Gastly at level 25",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                },
+                {
+                    "where": "Lost Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 94,
+            "nationalNo": 94,
+            "slug": "gengar",
+            "name": "Gengar",
+            "types": ["ghost", "poison"],
+            "abilities": ["Levitate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Haunter by trading it",
+            "tradeEvolution": true,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 95,
+            "nationalNo": 95,
+            "slug": "onix",
+            "name": "Onix",
+            "types": ["rock", "ground"],
+            "abilities": ["Rock Head", "Sturdy"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Rock Tunnel",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 96,
+            "nationalNo": 96,
+            "slug": "drowzee",
+            "name": "Drowzee",
+            "types": ["psychic"],
+            "abilities": ["Insomnia"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 11",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 97,
+            "nationalNo": 97,
+            "slug": "hypno",
+            "name": "Hypno",
+            "types": ["psychic"],
+            "abilities": ["Insomnia"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Drowzee at level 26",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 98,
+            "nationalNo": 98,
+            "slug": "krabby",
+            "name": "Krabby",
+            "types": ["water"],
+            "abilities": ["Hyper Cutter", "Shell Armor"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Good Rod (LeafGreen only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 99,
+            "nationalNo": 99,
+            "slug": "kingler",
+            "name": "Kingler",
+            "types": ["water"],
+            "abilities": ["Hyper Cutter", "Shell Armor"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Krabby at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod (LeafGreen only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 100,
+            "nationalNo": 100,
+            "slug": "voltorb",
+            "name": "Voltorb",
+            "types": ["electric"],
+            "abilities": ["Soundproof", "Static"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 10",
+                    "how": ""
+                },
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 101,
+            "nationalNo": 101,
+            "slug": "electrode",
+            "name": "Electrode",
+            "types": ["electric"],
+            "abilities": ["Soundproof", "Static"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Voltorb at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": "Disguised as an item"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 102,
+            "nationalNo": 102,
+            "slug": "exeggcute",
+            "name": "Exeggcute",
+            "types": ["grass", "psychic"],
+            "abilities": ["Chlorophyll"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 103,
+            "nationalNo": 103,
+            "slug": "exeggutor",
+            "name": "Exeggutor",
+            "types": ["grass", "psychic"],
+            "abilities": ["Chlorophyll"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Exeggcute with a Leaf Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 104,
+            "nationalNo": 104,
+            "slug": "cubone",
+            "name": "Cubone",
+            "types": ["ground"],
+            "abilities": ["Rock Head", "Lightning Rod"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Tower",
+                    "how": ""
+                },
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 105,
+            "nationalNo": 105,
+            "slug": "marowak",
+            "name": "Marowak",
+            "types": ["ground"],
+            "abilities": ["Rock Head", "Lightning Rod"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Cubone at level 28",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Sevault Canyon",
+                    "how": ""
+                },
+                {
+                    "where": "Victory Road",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 106,
+            "nationalNo": 106,
+            "slug": "hitmonlee",
+            "name": "Hitmonlee",
+            "types": ["fighting"],
+            "abilities": ["Limber"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift from the Fighting Dojo, after beating everyone there"
+                }
+            ],
+            "note": "Each game gives only one of the two, so take the other in the second game."
+        },
+        {
+            "no": 107,
+            "nationalNo": 107,
+            "slug": "hitmonchan",
+            "name": "Hitmonchan",
+            "types": ["fighting"],
+            "abilities": ["Keen Eye"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift from the Fighting Dojo, after beating everyone there"
+                }
+            ],
+            "note": "Each game gives only one of the two, so take the other in the second game."
+        },
+        {
+            "no": 108,
+            "nationalNo": 108,
+            "slug": "lickitung",
+            "name": "Lickitung",
+            "types": ["normal"],
+            "abilities": ["Own Tempo", "Oblivious"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 18",
+                    "how": "Trade a Golduck (FireRed), Trade a Slowbro (LeafGreen)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 109,
+            "nationalNo": 109,
+            "slug": "koffing",
+            "name": "Koffing",
+            "types": ["poison"],
+            "abilities": ["Levitate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Celadon City",
+                    "how": "Surfing"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 110,
+            "nationalNo": 110,
+            "slug": "weezing",
+            "name": "Weezing",
+            "types": ["poison"],
+            "abilities": ["Levitate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Koffing at level 35",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pokémon Mansion",
+                    "how": "FireRed only"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 111,
+            "nationalNo": 111,
+            "slug": "rhyhorn",
+            "name": "Rhyhorn",
+            "types": ["ground", "rock"],
+            "abilities": ["Lightning Rod", "Rock Head"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 112,
+            "nationalNo": 112,
+            "slug": "rhydon",
+            "name": "Rhydon",
+            "types": ["ground", "rock"],
+            "abilities": ["Lightning Rod", "Rock Head"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Rhyhorn at level 42",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 113,
+            "nationalNo": 113,
+            "slug": "chansey",
+            "name": "Chansey",
+            "types": ["normal"],
+            "abilities": ["Natural Cure", "Serene Grace"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 114,
+            "nationalNo": 114,
+            "slug": "tangela",
+            "name": "Tangela",
+            "types": ["grass"],
+            "abilities": ["Chlorophyll"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 21",
+                    "how": ""
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 115,
+            "nationalNo": 115,
+            "slug": "kangaskhan",
+            "name": "Kangaskhan",
+            "types": ["normal"],
+            "abilities": ["Early Bird"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 116,
+            "nationalNo": 116,
+            "slug": "horsea",
+            "name": "Horsea",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Good Rod (FireRed only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 117,
+            "nationalNo": 117,
+            "slug": "seadra",
+            "name": "Seadra",
+            "types": ["water"],
+            "abilities": ["Poison Point"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Horsea at level 32",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod (FireRed only)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 118,
+            "nationalNo": 118,
+            "slug": "goldeen",
+            "name": "Goldeen",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Water Veil"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fuchsia City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Viridian City",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": "Fishing with the Good Rod"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Fishing with the Good Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 119,
+            "nationalNo": 119,
+            "slug": "seaking",
+            "name": "Seaking",
+            "types": ["water"],
+            "abilities": ["Swift Swim", "Water Veil"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Goldeen at level 33",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Fuchsia City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 120,
+            "nationalNo": 120,
+            "slug": "staryu",
+            "name": "Staryu",
+            "types": ["water"],
+            "abilities": ["Illuminate", "Natural Cure"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 121,
+            "nationalNo": 121,
+            "slug": "starmie",
+            "name": "Starmie",
+            "types": ["water", "psychic"],
+            "abilities": ["Illuminate", "Natural Cure"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": "Evolve Staryu with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 122,
+            "nationalNo": 122,
+            "slug": "mr-mime",
+            "name": "Mr. Mime",
+            "types": ["psychic"],
+            "abilities": ["Soundproof"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 2",
+                    "how": "Trade an Abra"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 123,
+            "nationalNo": 123,
+            "slug": "scyther",
+            "name": "Scyther",
+            "types": ["bug", "flying"],
+            "abilities": ["Swarm"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 124,
+            "nationalNo": 124,
+            "slug": "jynx",
+            "name": "Jynx",
+            "types": ["ice", "psychic"],
+            "abilities": ["Oblivious"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean City",
+                    "how": "Trade a Poliwhirl"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 125,
+            "nationalNo": 125,
+            "slug": "electabuzz",
+            "name": "Electabuzz",
+            "types": ["electric"],
+            "abilities": ["Static"],
+            "source": "only",
+            "tradeFrom": ["firered"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 126,
+            "nationalNo": 126,
+            "slug": "magmar",
+            "name": "Magmar",
+            "types": ["fire"],
+            "abilities": ["Flame Body"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Ember",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 127,
+            "nationalNo": 127,
+            "slug": "pinsir",
+            "name": "Pinsir",
+            "types": ["bug"],
+            "abilities": ["Hyper Cutter"],
+            "source": "only",
+            "tradeFrom": ["leafgreen"],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 128,
+            "nationalNo": 128,
+            "slug": "tauros",
+            "name": "Tauros",
+            "types": ["normal"],
+            "abilities": ["Intimidate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 129,
+            "nationalNo": 129,
+            "slug": "magikarp",
+            "name": "Magikarp",
+            "types": ["water"],
+            "abilities": ["Swift Swim"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Any water",
+                    "how": "Fishing with the Old Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 130,
+            "nationalNo": 130,
+            "slug": "gyarados",
+            "name": "Gyarados",
+            "types": ["water", "flying"],
+            "abilities": ["Intimidate"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Magikarp at level 20",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 12",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 19",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 20",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cinnabar Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Viridian City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Vermilion City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Fuchsia City",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Pallet Town",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 4",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 6",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 10",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 11",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 13",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 21",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 22",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 24",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 25",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "S.S. Anne",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Berry Forest",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Kindle Road",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Treasure Beach",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cape Brink",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Bond Bridge",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "One Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Route 23",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Icefall Cave",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Resort Gorgeous",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Water Labyrinth",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Isle Meadow",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Memorial Pillar",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Outcast Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Green Path",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Water Path",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Ruin Valley",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Trainer Tower",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Tanoby Ruins",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Four Island",
+                    "how": "Fishing with the Super Rod"
+                },
+                {
+                    "where": "Five Island",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 131,
+            "nationalNo": 131,
+            "slug": "lapras",
+            "name": "Lapras",
+            "types": ["water", "ice"],
+            "abilities": ["Water Absorb", "Shell Armor"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Saffron City",
+                    "how": "Gift on the 7th floor of Silph Co."
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 132,
+            "nationalNo": 132,
+            "slug": "ditto",
+            "name": "Ditto",
+            "types": ["normal"],
+            "abilities": ["Limber"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 14",
+                    "how": ""
+                },
+                {
+                    "where": "Route 13",
+                    "how": ""
+                },
+                {
+                    "where": "Route 15",
+                    "how": ""
+                },
+                {
+                    "where": "Pokémon Mansion",
+                    "how": ""
+                },
+                {
+                    "where": "Cerulean Cave",
+                    "how": ""
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 133,
+            "nationalNo": 133,
+            "slug": "eevee",
+            "name": "Eevee",
+            "types": ["normal"],
+            "abilities": ["Run Away"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Celadon City",
+                    "how": "Gift on the roof of Celadon Mansion"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 134,
+            "nationalNo": 134,
+            "slug": "vaporeon",
+            "name": "Vaporeon",
+            "types": ["water"],
+            "abilities": ["Water Absorb"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Water Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 135,
+            "nationalNo": 135,
+            "slug": "jolteon",
+            "name": "Jolteon",
+            "types": ["electric"],
+            "abilities": ["Volt Absorb"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Thunder Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 136,
+            "nationalNo": 136,
+            "slug": "flareon",
+            "name": "Flareon",
+            "types": ["fire"],
+            "abilities": ["Flash Fire"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Eevee with a Fire Stone",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 137,
+            "nationalNo": 137,
+            "slug": "porygon",
+            "name": "Porygon",
+            "types": ["normal"],
+            "abilities": ["Trace"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Celadon City",
+                    "how": "Game Corner prize for 9,999 coins (FireRed), Game Corner prize for 6,500 coins (LeafGreen)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 138,
+            "nationalNo": 138,
+            "slug": "omanyte",
+            "name": "Omanyte",
+            "types": ["rock", "water"],
+            "abilities": ["Swift Swim", "Shell Armor"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": "Helix Fossil, revived on Cinnabar Island"
+                }
+            ],
+            "note": "Each game gives only one of the two fossils, so take the other in the second game."
+        },
+        {
+            "no": 139,
+            "nationalNo": 139,
+            "slug": "omastar",
+            "name": "Omastar",
+            "types": ["rock", "water"],
+            "abilities": ["Swift Swim", "Shell Armor"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Omanyte at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 140,
+            "nationalNo": 140,
+            "slug": "kabuto",
+            "name": "Kabuto",
+            "types": ["rock", "water"],
+            "abilities": ["Swift Swim", "Battle Armor"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Moon",
+                    "how": "Dome Fossil, revived on Cinnabar Island"
+                }
+            ],
+            "note": "Each game gives only one of the two fossils, so take the other in the second game."
+        },
+        {
+            "no": 141,
+            "nationalNo": 141,
+            "slug": "kabutops",
+            "name": "Kabutops",
+            "types": ["rock", "water"],
+            "abilities": ["Swift Swim", "Battle Armor"],
+            "source": "pick",
+            "tradeFrom": [],
+            "evolution": "Evolve Kabuto at level 40",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 142,
+            "nationalNo": 142,
+            "slug": "aerodactyl",
+            "name": "Aerodactyl",
+            "types": ["rock", "flying"],
+            "abilities": ["Rock Head", "Pressure"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Pewter City",
+                    "how": "Old Amber from the museum, revived on Cinnabar Island"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 143,
+            "nationalNo": 143,
+            "slug": "snorlax",
+            "name": "Snorlax",
+            "types": ["normal"],
+            "abilities": ["Immunity", "Thick Fat"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Route 12",
+                    "how": "Asleep, requires the Poké Flute"
+                },
+                {
+                    "where": "Route 16",
+                    "how": "Asleep, requires the Poké Flute"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 144,
+            "nationalNo": 144,
+            "slug": "articuno",
+            "name": "Articuno",
+            "types": ["ice", "flying"],
+            "abilities": ["Pressure"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Seafoam Islands",
+                    "how": "At the bottom (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 145,
+            "nationalNo": 145,
+            "slug": "zapdos",
+            "name": "Zapdos",
+            "types": ["electric", "flying"],
+            "abilities": ["Pressure"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Power Plant",
+                    "how": "At the end (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 146,
+            "nationalNo": 146,
+            "slug": "moltres",
+            "name": "Moltres",
+            "types": ["fire", "flying"],
+            "abilities": ["Pressure"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Mt. Ember",
+                    "how": "At the summit (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 147,
+            "nationalNo": 147,
+            "slug": "dratini",
+            "name": "Dratini",
+            "types": ["dragon"],
+            "abilities": ["Shed Skin"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 148,
+            "nationalNo": 148,
+            "slug": "dragonair",
+            "name": "Dragonair",
+            "types": ["dragon"],
+            "abilities": ["Shed Skin"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Dratini at level 30",
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Safari Zone",
+                    "how": "Fishing with the Super Rod"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 149,
+            "nationalNo": 149,
+            "slug": "dragonite",
+            "name": "Dragonite",
+            "types": ["dragon", "flying"],
+            "abilities": ["Inner Focus"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": "Evolve Dragonair at level 55",
+            "tradeEvolution": false,
+            "locations": [],
+            "note": null
+        },
+        {
+            "no": 150,
+            "nationalNo": 150,
+            "slug": "mewtwo",
+            "name": "Mewtwo",
+            "types": ["psychic"],
+            "abilities": ["Pressure"],
+            "source": "firered",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Cerulean Cave",
+                    "how": "At the bottom, after giving Celio the Ruby and Sapphire (only one)"
+                }
+            ],
+            "note": null
+        },
+        {
+            "no": 151,
+            "nationalNo": 151,
+            "slug": "mew",
+            "name": "Mew",
+            "types": ["psychic"],
+            "abilities": ["Synchronize"],
+            "source": "event",
+            "tradeFrom": [],
+            "evolution": null,
+            "tradeEvolution": false,
+            "locations": [
+                {
+                    "where": "Nintendo events in 2006",
+                    "how": "Such as the one at Toys \"R\" Us in the US"
+                }
+            ],
+            "note": null
+        }
+    ],
+    "extraBoxes": [
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 122,
+                    "slug": "mr-mime",
+                    "name": "Mr. Mime",
+                    "types": ["psychic"],
+                    "abilities": ["Soundproof"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Trade an Abra for Mimien"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 29,
+                    "slug": "nidoran-f",
+                    "name": "Nidoran♀",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point"],
+                    "source": "only",
+                    "tradeFrom": ["firered"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 5",
+                            "how": "Trade a Nidoran♂ for Ms. Nido, in the Underground Path entrance"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 32,
+                    "slug": "nidoran-m",
+                    "name": "Nidoran♂",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point"],
+                    "source": "only",
+                    "tradeFrom": ["leafgreen"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 5",
+                            "how": "Trade a Nidoran♀ for Mr. Nido, in the Underground Path entrance"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 124,
+                    "slug": "jynx",
+                    "name": "Jynx",
+                    "types": ["ice", "psychic"],
+                    "abilities": ["Oblivious"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cerulean City",
+                            "how": "Trade a Poliwhirl for Zynx"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 83,
+                    "slug": "farfetchd",
+                    "name": "Farfetch’d",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Inner Focus"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vermilion City",
+                            "how": "Trade a Spearow for Ch'ding"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 30,
+                    "slug": "nidorina",
+                    "name": "Nidorina",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point"],
+                    "source": "only",
+                    "tradeFrom": ["firered"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "Trade a Nidorino for Nina, upstairs in the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 33,
+                    "slug": "nidorino",
+                    "name": "Nidorino",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point"],
+                    "source": "only",
+                    "tradeFrom": ["leafgreen"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "Trade a Nidorina for Nino, upstairs in the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1008,
+                    "nationalNo": 108,
+                    "slug": "lickitung",
+                    "name": "Lickitung",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Oblivious"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 18",
+                            "how": "Trade a Golduck in FireRed or a Slowbro in LeafGreen for Marc, upstairs in the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1009,
+                    "nationalNo": 101,
+                    "slug": "electrode",
+                    "name": "Electrode",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Raichu for Esphere, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1010,
+                    "nationalNo": 114,
+                    "slug": "tangela",
+                    "name": "Tangela",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Venonat for Tangeny, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1011,
+                    "nationalNo": 86,
+                    "slug": "seel",
+                    "name": "Seel",
+                    "types": ["water"],
+                    "abilities": ["Thick Fat"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cinnabar Island",
+                            "how": "Trade a Ponyta for Seelor, in the Pokémon Lab"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1012,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["normal"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Water Labyrinth",
+                            "how": "Egg from the man there, requires a Pokémon at full friendship first in the party"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 243,
+                    "slug": "raikou",
+                    "name": "Raikou",
+                    "types": ["electric"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Squirtle. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 244,
+                    "slug": "entei",
+                    "name": "Entei",
+                    "types": ["fire"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Bulbasaur. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 245,
+                    "slug": "suicune",
+                    "name": "Suicune",
+                    "types": ["water"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Charmander. Each game has only one."
+                }
+            ]
+        },
+        {
+            "title": "Event-exclusive",
+            "pokemon": [
+                {
+                    "no": 1016,
+                    "nationalNo": 249,
+                    "slug": "lugia",
+                    "name": "Lugia",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 70,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Navel Rock",
+                            "how": "Requires the Mystic Ticket (only one)"
+                        }
+                    ],
+                    "note": "The Nintendo Switch version gives the ticket after the Hall of Fame."
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 250,
+                    "slug": "ho-oh",
+                    "name": "Ho-Oh",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 70,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Navel Rock",
+                            "how": "Requires the Mystic Ticket (only one)"
+                        }
+                    ],
+                    "note": "The Nintendo Switch version gives the ticket after the Hall of Fame."
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 386,
+                    "slug": "deoxys-attack",
+                    "name": "Deoxys",
+                    "types": ["psychic"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Birth Island",
+                            "how": "Requires the Aurora Ticket (only one)"
+                        }
+                    ],
+                    "note": "Every Deoxys has its Attack Forme in FireRed and its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame."
+                }
+            ]
+        }
+    ]
+}

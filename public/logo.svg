@@ -1,0 +1,35 @@
+<!-- LivingDex and the magnifying glass, drawn after the Pokémon Bank logo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -252 1709 340" width="1709" height="340">
+    <defs>
+        <g id="word" fill-rule="evenodd">
+            <path transform="translate(0)" d="M0 -223H59V-48H138V0H0Z" />
+            <path transform="translate(155)" d="M0 -161H59V0H0ZM-4 -206A33 32.5 0 1 1 62 -206A33 32.5 0 1 1 -4 -206Z" />
+            <path transform="translate(222)" d="M0 -161H64L83 -88Q87 -72 89 -56H90Q92 -72 96 -88L114 -161H176L121 0H56Z" />
+            <path transform="translate(406)" d="M0 -161H59V0H0ZM-4 -206A33 32.5 0 1 1 62 -206A33 32.5 0 1 1 -4 -206Z" />
+            <path transform="translate(484)" d="M-1 -161H50L53 -141C62 -156 80 -165 103 -165C143 -165 161 -139 161 -92V0H101V-88C101 -107 96 -117 80 -117C70 -117 63 -112 59 -103V0H0V-125Z" />
+            <path transform="translate(659)" d="M165 -161V-22C165 44 131 73 73 73C49 73 27 69 12 61L24 15C36 22 53 26 69 26C92 26 106 15 106 -10V-20C95 -7 79 0 61 0C24 0 0 -32 0 -79C0 -132 30 -165 67 -165C87 -165 101 -157 111 -142L114 -161ZM106 -92C106 -108 97 -118 85 -118C70 -118 60 -104 60 -81C60 -59 69 -46 84 -46C97 -46 106 -56 106 -72Z" />
+            <path transform="translate(843)" d="M0 -219Q34 -226 80 -226C158 -226 200 -186 200 -116C200 -38 153 3 70 3Q28 3 0 -2ZM59 -45Q66 -43 78 -43C116 -43 138 -68 138 -114C138 -157 117 -181 83 -181Q68 -181 59 -178Z" />
+            <path transform="translate(1053)" d="M166 -60H58C62 -45 79 -38 101 -38C119 -38 135 -41 149 -47L157 -9C140 0 118 4 94 4C34 4 0 -29 0 -79C0 -127 30 -165 88 -165C141 -165 167 -129 167 -84C167 -75 166 -66 166 -60ZM112 -98C112 -112 105 -128 86 -128C67 -128 59 -112 57 -98Z" />
+            <path transform="translate(1223)" d="M3 -161H72L82 -137Q87 -126 91 -114H92Q96 -126 101 -137L111 -161H177L125 -83L180 0H111L99 -26Q94 -37 89 -49H88Q84 -37 79 -26L68 0H0L55 -83Z" />
+        </g>
+    </defs>
+    <use href="#word" fill="#fff" stroke="#fff" stroke-width="21" />
+    <g fill="none" stroke="#fff" stroke-width="15">
+        <path transform="translate(659)" d="M25 7Q62 19 98 2" />
+        <path transform="translate(1053)" d="M76 -49H142" />
+    </g>
+    <use href="#word" fill="#3954a4" />
+    <rect x="1435.5" y="-244.5" width="256" height="256" rx="47" fill="#fff" />
+    <svg x="1446" y="-234" width="235" height="235" viewBox="0 0 48 48">
+        <rect width="48" height="48" rx="7.5" fill="#ef6d00" />
+        <path stroke="#fff" stroke-width="7.4" d="M31 31l11 11" />
+        <circle cx="20.4" cy="20.4" r="15" fill="none" stroke="#fff" stroke-width="2.8" />
+        <circle cx="20.4" cy="20.4" r="11.2" fill="#fff" />
+        <path fill="#e60010" d="M9.2 20.4a11.2 11.2 0 0 1 22.4 0z" />
+        <g fill="none" stroke="#4a4d4a" stroke-width="1.9">
+            <circle cx="20.4" cy="20.4" r="11.2" />
+            <path d="M9.2 20.4h22.4" />
+            <circle cx="20.4" cy="20.4" r="4.3" fill="#fff" />
+        </g>
+    </svg>
+</svg>

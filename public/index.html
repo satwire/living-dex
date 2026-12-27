@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Living Dex</title>
+        <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+        <link
+            rel="preload"
+            href="/fonts/m-plus-1p-latin-500-normal.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/style.css" />
+        <script type="module" src="/app.js"></script>
+    </head>
+    <body>
+        <header class="banner">
+            <div class="band">
+                <h1 id="title">Living Dex</h1>
+                <div
+                    class="gauge"
+                    id="progress"
+                    role="progressbar"
+                    aria-label="Living dex progress"
+                    aria-valuemin="0"
+                >
+                    <div></div>
+                </div>
+                <p id="total"></p>
+            </div>
+            <a
+                class="plate"
+                id="change-game"
+                href="/"
+                aria-label="Change game"
+                title="Change game"
+            >
+                <span class="game-icon"></span>
+                <span>Change game</span>
+            </a>
+            <button type="button" class="plate" id="toggle-view">
+                <span></span>
+            </button>
+        </header>
+
+        <main>
+            <div class="boxes" id="boxes"></div>
+
+            <section id="list-view" aria-label="List" hidden>
+                <div class="list-tools">
+                    <div
+                        class="filters"
+                        id="filters"
+                        role="group"
+                        aria-label="Show"
+                    ></div>
+                </div>
+                <ul class="list" id="list"></ul>
+            </section>
+
+            <aside class="info" id="info" aria-label="Selected Pokémon">
+                <div id="about"></div>
+                <button
+                    type="button"
+                    id="small-map"
+                    aria-label="Open the large map"
+                    title="Open the large map"
+                    hidden
+                ></button>
+                <button type="button" class="plate" id="show-map">
+                    Show on map
+                </button>
+            </aside>
+        </main>
+
+        <footer class="message">
+            <p id="message" role="status">Loading the boxes…</p>
+            <button type="button" id="undo" hidden>Undo</button>
+            <button
+                type="button"
+                id="colors"
+                aria-label="Show every Pokémon in color"
+                title="Show every Pokémon in color"
+            >
+                <img src="/sprites/cherish-ball.png" alt="" />
+            </button>
+            <button
+                type="button"
+                class="plate"
+                id="size"
+                aria-label="Draw the sprites at 1×"
+                title="Sprite size"
+            >
+                <span>1×</span>
+                <span>2×</span>
+            </button>
+            <button
+                type="button"
+                class="plate"
+                id="dim"
+                aria-label="Dim Pokémon from other generations"
+                title="Dim Pokémon from other generations"
+                hidden
+            >
+                <i></i>
+                <span>Dim other gens</span>
+            </button>
+        </footer>
+
+        <dialog id="map" aria-labelledby="map-title">
+            <div class="band"><h2 id="map-title"></h2></div>
+            <div class="map">
+                <p id="map-place"></p>
+                <div id="map-view"></div>
+                <div id="map-ways"></div>
+                <button type="button" class="plate" id="map-close" autofocus>
+                    Back
+                </button>
+            </div>
+        </dialog>
+    </body>
+</html>

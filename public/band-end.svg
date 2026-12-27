@@ -1,0 +1,5 @@
+<!-- Right end of a title band, from the 3DS screens: 16px squares that come apart. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 52" shape-rendering="crispEdges">
+    <path fill="#6d0a0a" d="M0 0h144v52H0zM144 0h16v16h-16zM144 36h16v16h-16zM162 18h16v16h-16zM180 0h16v16h-16zM180 36h16v16h-16zM198 18h16v16h-16z" />
+    <path fill="#83302e" d="M0 0h16v17H0zM32 0h16v17H32zM64 0h16v17H64zM96 0h16v17H96zM128 0h16v17h-16zM48 17h16v18H48zM80 17h16v18H80zM112 17h16v18h-16zM96 35h16v17H96zM128 35h16v17h-16zM144 18h16v16h-16zM162 0h16v16h-16zM162 36h16v16h-16zM180 18h16v16h-16z" />
+</svg>

@@ -1,0 +1,971 @@
+import assert from 'node:assert/strict';
+import { readFile, readdir } from 'node:fs/promises';
+import test from 'node:test';
+
+/** Dex of a game. */
+const load = async (game) =>
+  JSON.parse(
+    await readFile(new URL(`../data/${game}.json`, import.meta.url), 'utf8'),
+  );
+const platinum = await load('platinum');
+const emerald = await load('emerald');
+const crystal = await load('crystal');
+const yellow = await load('yellow');
+const fireRed = await load('firered');
+const heartGold = await load('heartgold');
+const black = await load('black');
+const x = await load('x');
+const sun = await load('sun');
+const black2 = await load('black-2');
+const omegaRuby = await load('omega-ruby');
+const ultraSun = await load('ultra-sun');
+
+/** Maps of a game. */
+const loadMaps = async (game) =>
+  (await import(`../public/maps/${game}.js`)).default;
+
+/** Names of the Pokémon with a source. */
+const named = (dex, source) =>
+  dex.pokemon.filter((p) => p.source === source).map((p) => p.name);
+/** Versions to trade with for each Pokémon that needs it. */
+const trades = (dex) =>
+  Object.fromEntries(
+    dex.pokemon
+      .filter((p) => p.source === 'trade')
+      .map((p) => [p.name, p.tradeFrom.join()]),
+  );
+
+test('Platinum: only the missing families need a trade, from the right version', () =>
+  assert.deepEqual(trades(platinum), {
+    Misdreavus: 'pearl',
+    Mismagius: 'pearl',
+    Murkrow: 'diamond',
+    Honchkrow: 'diamond',
+    Glameow: 'pearl',
+    Purugly: 'pearl',
+    Stunky: 'diamond',
+    Skuntank: 'diamond',
+  }));
+
+test('Emerald: only the missing families and Jirachi need a trade, from the right version', () =>
+  assert.deepEqual(trades(emerald), {
+    Surskit: 'ruby,sapphire',
+    Masquerain: 'ruby,sapphire',
+    Meditite: 'ruby,sapphire',
+    Medicham: 'ruby,sapphire',
+    Roselia: 'ruby,sapphire',
+    Zangoose: 'ruby',
+    Lunatone: 'sapphire',
+    Jirachi: 'ruby,sapphire',
+  }));
+
+test('Crystal: only the missing families need a trade, from the right version', () =>
+  assert.deepEqual(trades(crystal), {
+    Mareep: 'gold,silver',
+    Flaaffy: 'gold,silver',
+    Ampharos: 'gold,silver',
+    Girafarig: 'gold,silver',
+    Remoraid: 'gold,silver',
+    Octillery: 'gold,silver',
+    Mankey: 'gold',
+    Primeape: 'gold',
+    Vulpix: 'silver',
+    Ninetales: 'silver',
+  }));
+
+test('Yellow: only the missing families need a trade, from the right version', () =>
+  assert.deepEqual(trades(yellow), {
+    Weedle: 'red,blue',
+    Kakuna: 'red,blue',
+    Beedrill: 'red,blue',
+    Ekans: 'red',
+    Arbok: 'red',
+    // The starter Pikachu refuses the Thunder Stone
+    Raichu: 'red,blue',
+    Meowth: 'blue',
+    Persian: 'blue',
+    Koffing: 'red,blue',
+    Weezing: 'red,blue',
+    Jynx: 'red,blue',
+    Electabuzz: 'red',
+    Magmar: 'blue',
+  }));
+
+/** First of each family that only one game of the pair has. */
+const exclusives = (dex) =>
+  Object.fromEntries(
+    dex.versions.map((v) => [
+      v,
+      dex.pokemon
+        .filter((p) => p.source === 'only' && p.tradeFrom.join() === v)
+        .filter((p) => !p.evolution)
+        .map((p) => p.name),
+    ]),
+  );
+
+test('FireRed and LeafGreen: the ones that only one game has', () => {
+  assert.deepEqual(exclusives(fireRed), {
+    firered: [
+      'Ekans',
+      'Oddish',
+      'Psyduck',
+      'Growlithe',
+      'Shellder',
+      'Scyther',
+      'Electabuzz',
+    ],
+    leafgreen: [
+      'Sandshrew',
+      'Vulpix',
+      'Bellsprout',
+      'Slowpoke',
+      'Staryu',
+      'Magmar',
+      'Pinsir',
+    ],
+  });
+  assert.deepEqual(trades(fireRed), {});
+});
+
+test('HeartGold and SoulSilver: the ones that only one game has', () => {
+  assert.deepEqual(exclusives(heartGold), {
+    heartgold: [
+      'Spinarak',
+      'Growlithe',
+      'Mankey',
+      'Gligar',
+      'Phanpy',
+      'Mantine',
+      'Omanyte',
+    ],
+    soulsilver: [
+      'Ledyba',
+      'Vulpix',
+      'Meowth',
+      'Delibird',
+      'Teddiursa',
+      'Skarmory',
+      'Kabuto',
+    ],
+  });
+  assert.deepEqual(trades(heartGold), {});
+});
+
+test('Black and White: the ones that only one game has', () =>
+  assert.deepEqual(exclusives(black), {
+    // An in-game trade gives Cottonee and Petilil in the other game
+    black: ['Gothita', 'Vullaby', 'Tornadus', 'Reshiram'],
+    white: ['Solosis', 'Rufflet', 'Thundurus', 'Zekrom'],
+  }));
+
+test('X and Y: the ones that only one game has', () =>
+  assert.deepEqual(exclusives(x), {
+    x: [
+      'Swirlix',
+      'Clauncher',
+      'Staryu',
+      'Houndour',
+      'Sawk',
+      'Pinsir',
+      'Poochyena',
+      'Aron',
+      'Xerneas',
+    ],
+    y: [
+      'Spritzee',
+      'Skrelp',
+      'Shellder',
+      'Electrike',
+      'Throh',
+      'Heracross',
+      'Purrloin',
+      'Larvitar',
+      'Yveltal',
+    ],
+  }));
+
+test('Sun and Moon: the ones that only one game has', () => {
+  assert.deepEqual(exclusives(sun), {
+    sun: [
+      'Rufflet',
+      'Cottonee',
+      'Passimian',
+      'Cranidos',
+      'Tirtouga',
+      'Turtonator',
+      'Vulpix',
+      'Buzzwole',
+      'Kartana',
+    ],
+    moon: [
+      'Vullaby',
+      'Petilil',
+      'Oranguru',
+      'Shieldon',
+      'Archen',
+      'Drampa',
+      'Sandshrew',
+      'Pheromosa',
+      'Celesteela',
+    ],
+  });
+  // Both evolve from Cosmoem
+  assert.deepEqual(
+    ['Solgaleo', 'Lunala'].map(
+      (name) => sun.pokemon.find((p) => p.name === name).tradeFrom[0],
+    ),
+    ['sun', 'moon'],
+  );
+});
+
+test('Black 2 and White 2: the ones that only one game has', () => {
+  assert.deepEqual(exclusives(black2), {
+    'black-2': ['Magby', 'Buneary', 'Vullaby', 'Gothita', 'Spoink', 'Zekrom'],
+    'white-2': ['Elekid', 'Skitty', 'Rufflet', 'Solosis', 'Numel', 'Reshiram'],
+  });
+  // Neither game has the three from the sky
+  assert.deepEqual(trades(black2), {
+    Tornadus: 'black',
+    Thundurus: 'white',
+    Landorus: 'black,white',
+  });
+});
+
+test('Omega Ruby and Alpha Sapphire: the ones that only one game has', () =>
+  assert.deepEqual(exclusives(omegaRuby), {
+    'omega-ruby': [
+      'Seedot',
+      'Mawile',
+      'Zangoose',
+      'Solrock',
+      'Latios',
+      'Groudon',
+    ],
+    'alpha-sapphire': [
+      'Lotad',
+      'Sableye',
+      'Seviper',
+      'Lunatone',
+      'Latias',
+      'Kyogre',
+    ],
+  }));
+
+test('Ultra Sun and Ultra Moon: the ones that only one game has', () => {
+  assert.deepEqual(exclusives(ultraSun), {
+    'ultra-sun': [
+      'Rufflet',
+      'Cottonee',
+      'Passimian',
+      'Omanyte',
+      'Anorith',
+      'Cranidos',
+      'Tirtouga',
+      'Tyrunt',
+      'Turtonator',
+      'Houndour',
+      'Golett',
+      'Vulpix',
+      'Clauncher',
+      'Blacephalon',
+      'Buzzwole',
+      'Kartana',
+    ],
+    'ultra-moon': [
+      'Vullaby',
+      'Petilil',
+      'Oranguru',
+      'Kabuto',
+      'Lileep',
+      'Shieldon',
+      'Archen',
+      'Amaura',
+      'Electrike',
+      'Baltoy',
+      'Drampa',
+      'Sandshrew',
+      'Skrelp',
+      'Stakataka',
+      'Pheromosa',
+      'Celesteela',
+    ],
+  });
+  // What a fossil evolves into is in the same game
+  assert.deepEqual(
+    ['Rampardos', 'Aurorus', 'Solgaleo', 'Lunala'].map((name) =>
+      ultraSun.pokemon.find((p) => p.name === name).tradeFrom.join(),
+    ),
+    ['ultra-sun', 'ultra-moon', 'ultra-sun', 'ultra-moon'],
+  );
+});
+
+test('the special sources are the expected ones', () => {
+  assert.deepEqual(named(platinum, 'ranger'), ['Manaphy']);
+  assert.deepEqual(named(platinum, 'event'), []);
+  assert.deepEqual(named(emerald, 'pick'), ['Latias', 'Latios']);
+  assert.deepEqual(named(emerald, 'event'), ['Deoxys']);
+  assert.deepEqual(named(crystal, 'event'), ['Mew', 'Celebi']);
+  assert.deepEqual(named(yellow, 'event'), ['Mew']);
+  assert.deepEqual(named(fireRed, 'event'), ['Mew']);
+  assert.deepEqual(named(heartGold, 'event'), ['Mew', 'Celebi']);
+  assert.deepEqual(named(black, 'event'), [
+    'Victini',
+    'Zorua',
+    'Zoroark',
+    'Keldeo',
+    'Meloetta',
+    'Genesect',
+  ]);
+  assert.deepEqual(named(x, 'event'), ['Diancie', 'Hoopa', 'Volcanion']);
+  assert.deepEqual(named(x, 'choice'), ['Articuno', 'Zapdos', 'Moltres']);
+  assert.deepEqual(named(sun, 'event'), ['Magearna', 'Marshadow']);
+  // Zorua is a gift in Black 2 and Deoxys is in the story of Omega Ruby
+  assert.deepEqual(named(black2, 'event'), [
+    'Victini',
+    'Keldeo',
+    'Meloetta',
+    'Genesect',
+  ]);
+  assert.deepEqual(named(omegaRuby, 'event'), ['Jirachi']);
+  assert.deepEqual(named(ultraSun, 'event'), [
+    'Magearna',
+    'Marshadow',
+    'Zeraora',
+  ]);
+  assert.deepEqual(named(black2, 'pick'), [
+    'Tirtouga',
+    'Carracosta',
+    'Archen',
+    'Archeops',
+  ]);
+  assert.deepEqual(named(omegaRuby, 'pick'), [
+    'Lileep',
+    'Cradily',
+    'Anorith',
+    'Armaldo',
+  ]);
+  assert.deepEqual(named(yellow, 'pick'), [
+    'Hitmonlee',
+    'Hitmonchan',
+    'Omanyte',
+    'Omastar',
+    'Kabuto',
+    'Kabutops',
+  ]);
+  assert.deepEqual(
+    emerald.extraBoxes[1].pokemon
+      .filter((p) => p.kind === 'gift' && p.source === 'choice')
+      .map((p) => p.name),
+    ['Chikorita', 'Cyndaquil', 'Totodile'],
+  );
+});
+
+test('abilities are the ones from that generation', () => {
+  const of = (dex, name) => dex.pokemon.find((p) => p.name === name).abilities;
+  // Super Luck came in Gen 4
+  assert.deepEqual(of(emerald, 'Absol'), ['Pressure']);
+  assert.deepEqual(of(platinum, 'Absol'), ['Pressure', 'Super Luck']);
+  // Feebas gained Oblivious in Gen 5
+  assert.deepEqual(of(platinum, 'Feebas'), ['Swift Swim']);
+  for (const dex of [platinum, fireRed, emerald, heartGold])
+    for (const p of [dex, ...dex.extraBoxes].flatMap((b) => b.pokemon))
+      assert.ok([1, 2].includes(p.abilities.length), p.name);
+  // Gengar lost Levitate in Gen 7
+  assert.deepEqual(of(x, 'Gengar'), ['Levitate']);
+  assert.deepEqual(of(sun, 'Gengar'), ['Cursed Body']);
+  assert.equal(x.pokemon[0].hiddenAbility, 'Bulletproof');
+  for (const dex of [black, black2, x, omegaRuby, sun, ultraSun])
+    for (const p of dex.pokemon) {
+      assert.ok([1, 2].includes(p.abilities.length), p.name);
+      assert.ok(!p.abilities.includes(p.hiddenAbility), p.name);
+    }
+  // Abilities came in Gen 3
+  for (const dex of [yellow, crystal])
+    assert.ok(dex.pokemon.every((p) => p.abilities.length === 0));
+});
+
+test('evolutions are the ones from that generation', () => {
+  const of = (dex, name) => dex.pokemon.find((p) => p.name === name).evolution;
+  assert.equal(
+    of(crystal, 'Hitmonlee'),
+    'Evolve Tyrogue at level 20 with Attack higher than Defense',
+  );
+  assert.equal(
+    of(crystal, 'Slowking'),
+    "Evolve Slowpoke by trading it while it holds a King's Rock",
+  );
+  assert.equal(of(crystal, 'Magneton'), 'Evolve Magnemite at level 30');
+  // Omega Ruby has a place of its own
+  assert.equal(
+    of(x, 'Magnezone'),
+    'Evolve Magneton by leveling it up on Route 13',
+  );
+  assert.equal(
+    of(omegaRuby, 'Magnezone'),
+    'Evolve Magneton by leveling it up in New Mauville',
+  );
+});
+
+test('Crystal: follows the original Johto dex, from Chikorita to Celebi', () => {
+  const at = (no) => crystal.pokemon.find((p) => p.no === no)?.name;
+  assert.equal(crystal.pokemon[0].name, 'Chikorita');
+  assert.deepEqual([1, 10, 22, 100, 152, 219, 224, 238, 251].map(at), [
+    'Chikorita',
+    'Pidgey',
+    'Pikachu',
+    'Nidoking',
+    'Smoochum',
+    'Lapras',
+    'Aerodactyl',
+    'Raikou',
+    'Celebi',
+  ]);
+});
+
+test('FireRed and LeafGreen: numbers are the National ones', () =>
+  assert.ok(fireRed.pokemon.every((p) => p.no === p.nationalNo)));
+
+test('FireRed and LeafGreen: trades and starters differ between the two', () => {
+  const extra = (slug) =>
+    fireRed.extraBoxes.flatMap((b) => b.pokemon).find((p) => p.slug === slug);
+  for (const slug of ['nidoran-f', 'nidorina'])
+    assert.deepEqual(extra(slug).tradeFrom, ['firered'], slug);
+  for (const slug of ['nidoran-m', 'nidorino'])
+    assert.deepEqual(extra(slug).tradeFrom, ['leafgreen'], slug);
+  for (const [slug, starter] of [
+    ['raikou', 'Squirtle'],
+    ['entei', 'Bulbasaur'],
+    ['suicune', 'Charmander'],
+  ])
+    assert.ok(extra(slug).note.includes(`comes with ${starter}`), slug);
+  assert.ok(extra('deoxys-attack'));
+});
+
+test('HeartGold and SoulSilver: follows the updated Johto dex', () => {
+  const at = (no) => heartGold.pokemon.find((p) => p.no === no).name;
+  assert.deepEqual([1, 102, 124, 181, 183, 197, 256].map(at), [
+    'Chikorita',
+    'Yanmega',
+    'Ambipom',
+    'Lickilicky',
+    'Tangrowth',
+    'Mamoswine',
+    'Celebi',
+  ]);
+});
+
+test('HeartGold and SoulSilver: places have the names of these games', () => {
+  const places = (dex, name) =>
+    dex.pokemon.find((p) => p.name === name).locations.map((l) => l.where);
+  assert.ok(places(heartGold, 'Gastly').includes('Bell Tower'));
+  assert.ok(places(crystal, 'Gastly').includes('Tin Tower'));
+  assert.ok(places(heartGold, 'Onix').includes('Cliff Cave'));
+  // PokeAPI wrongly puts both in the Safari Zone
+  for (const name of ['Golem', 'Pidgeotto'])
+    assert.ok(!places(heartGold, name).includes('Safari Zone'), name);
+});
+
+test('HeartGold and SoulSilver: has the ones that look different', () => {
+  const slugs = heartGold.extraBoxes.flatMap((b) =>
+    b.pokemon.map((p) => p.slug),
+  );
+  for (const slug of ['gyarados-shiny', 'pichu-spiky-eared', 'giratina-origin'])
+    assert.ok(slugs.includes(slug), slug);
+});
+
+test('Yellow: follows the Kanto dex, with the types from before Steel', () => {
+  const at = (no) => yellow.pokemon.find((p) => p.no === no);
+  assert.deepEqual(
+    [1, 25, 81, 151].map((no) => at(no).name),
+    ['Bulbasaur', 'Pikachu', 'Magnemite', 'Mew'],
+  );
+  assert.ok(yellow.pokemon.every((p) => p.no === p.nationalNo));
+  assert.deepEqual(at(81).types, ['electric']);
+});
+
+test('Black and White: follows the Unova dex, from Victini at 0', () => {
+  assert.deepEqual(
+    [0, 1, 75, 155].map((i) => [
+      black.pokemon[i].name,
+      black.pokemon[i].number ?? black.pokemon[i].no,
+    ]),
+    [
+      ['Victini', 0],
+      ['Snivy', 1],
+      ['Garbodor', 75],
+      ['Genesect', 155],
+    ],
+  );
+});
+
+test('X and Y: follows the three Kalos dexes, each from its own number 1', () => {
+  const parts = Map.groupBy(x.pokemon, (p) => p.part);
+  assert.deepEqual(
+    [...parts].map(([part, list]) => [part, list.length]),
+    [
+      ['Central Kalos', 153],
+      ['Coastal Kalos', 153],
+      ['Mountain Kalos', 151],
+    ],
+  );
+  for (const list of parts.values())
+    assert.deepEqual(
+      list.map((p) => p.number ?? p.no),
+      list.map((_, i) => i + 1),
+    );
+  assert.deepEqual(
+    [...parts.values()].map((list) => list[0].name),
+    ['Chespin', 'Drifloon', 'Diglett'],
+  );
+});
+
+test('Sun and Moon: follows the Alola dex, in the forms of Alola', () => {
+  const at = (no) => sun.pokemon.find((p) => p.no === no);
+  assert.deepEqual(
+    [1, 15, 26, 302].map((no) => at(no).slug),
+    ['rowlet', 'rattata-alola', 'raichu-alola', 'marshadow'],
+  );
+  assert.deepEqual(at(15).types, ['dark', 'normal']);
+  assert.equal(at(25).slug, 'pikachu');
+});
+
+test('Black 2, Omega Ruby, and Ultra Sun: follow the updated dexes', () => {
+  const ends = (dex) =>
+    [dex.pokemon[0], dex.pokemon.at(-1)].map((p) => [p.slug, p.number ?? p.no]);
+  assert.deepEqual(ends(black2), [
+    ['victini', 0],
+    ['genesect', 300],
+  ]);
+  assert.deepEqual(ends(omegaRuby), [
+    ['treecko', 1],
+    ['deoxys', 211],
+  ]);
+  assert.deepEqual(ends(ultraSun), [
+    ['rowlet', 1],
+    ['zeraora', 403],
+  ]);
+  assert.equal(ultraSun.pokemon[14].slug, 'rattata-alola');
+});
+
+test('Omega Ruby: places come from its own table', () => {
+  const places = (name) =>
+    omegaRuby.pokemon.find((p) => p.name === name).locations;
+  assert.deepEqual(places('Skarmory'), [{ where: 'Route 113', how: '' }]);
+  assert.deepEqual(places('Relicanth')[0], {
+    where: 'Route 107',
+    how: 'Underwater seaweed, requires Dive',
+  });
+  // Each game has its own hideout
+  assert.deepEqual(
+    places('Staryu').map((l) => `${l.where}: ${l.how}`),
+    [
+      'Lilycove City: Fishing with the Super Rod',
+      'Team Magma Hideout: Fishing with the Super Rod (Omega Ruby only)',
+      'Team Aqua Hideout: Fishing with the Super Rod (Alpha Sapphire only)',
+    ],
+  );
+});
+
+test('Black 2: a place says so if the two games differ there', () =>
+  assert.deepEqual(
+    black2.pokemon.find((p) => p.name === 'Heracross').locations[0],
+    {
+      where: 'Lostlorn Forest',
+      how: 'Dark grass (Black 2), Hidden Grotto (White 2)',
+    },
+  ));
+
+test('Black 2 and Omega Ruby: have the ones that look different', () => {
+  const has = (dex, slug) =>
+    dex.extraBoxes.flatMap((b) => b.pokemon).some((p) => p.slug === slug);
+  for (const slug of ['haxorus-shiny', 'gible-shiny', 'dratini-shiny'])
+    assert.ok(has(black2, slug), slug);
+  assert.ok(has(omegaRuby, 'pikachu-cosplay'));
+});
+
+test('Crystal: has the Red Gyarados next to the ordinary one', () => {
+  const [red] = crystal.extraBoxes[1].pokemon;
+  assert.deepEqual(
+    [red.slug, red.level, red.locations[0].where],
+    ['gyarados-shiny', 30, 'Lake of Rage'],
+  );
+  assert.ok(crystal.pokemon.some((p) => p.slug === 'gyarados'));
+});
+
+test('Crystal: places in Johto come before the ones that open late', () => {
+  const first = (name) =>
+    crystal.pokemon.find((p) => p.name === name).locations[0];
+  assert.equal(first('Onix').where, 'Union Cave');
+  // The Super Rod is in Kanto
+  assert.deepEqual(first('Dratini'), {
+    where: "Dragon's Den",
+    how: 'Fishing with the Good Rod',
+  });
+});
+
+// Johto numbers of families that only Red, Blue, and Yellow have
+const RED_BLUE_YELLOW = [
+  220, 221, 222, 223, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236,
+  237, 249,
+];
+
+// Places that are not on a map
+const EVENTS =
+  /^(Nintendo (events|Wi-Fi Connection)|Club Nintendo|Pokémon Colosseum)/;
+const OFF_MAP = {
+  emerald: ['Birth Island', 'Faraway Island', 'Navel Rock'],
+  platinum: ['Underground'],
+  heartgold: ['Sinjoh Ruins'],
+  'black-2': ['Nature Preserve'],
+  'ultra-sun': [
+    'Ultra Crater',
+    'Ultra Deep Sea',
+    'Ultra Desert',
+    'Ultra Forest',
+    'Ultra Jungle',
+    'Ultra Megalopolis',
+    'Ultra Plant',
+    'Ultra Ruin',
+    'Ultra Space Wilds',
+  ],
+};
+/** Corners of each part of an outline. */
+const partsOf = (outline) =>
+  outline
+    .split('M')
+    .slice(1)
+    .map((part) => {
+      const numbers = part.match(/-?[\d.]+/g).map(Number);
+      if (!part.includes('a'))
+        return Array.from({ length: numbers.length / 2 }, (_, i) =>
+          numbers.slice(2 * i, 2 * i + 2),
+        );
+      const [x, y, radius] = numbers;
+      return Array.from({ length: 60 }, (_, i) => [
+        x + radius - radius * Math.cos((i * Math.PI) / 30),
+        y + radius * Math.sin((i * Math.PI) / 30),
+      ]);
+    });
+/** Whether a point is inside some closed lines. */
+const isIn = (parts, x, y) =>
+  parts
+    .flatMap((part) => part.map((corner, i) => [part.at(i - 1), corner]))
+    .filter(
+      ([[a, b], [c, d]]) =>
+        b > y !== d > y && x < a + ((y - b) / (d - b)) * (c - a),
+    ).length %
+    2 ===
+  1;
+/** Map pixels of a place. */
+function pixelsOf(parts) {
+  const corners = parts.flat();
+  const [left, top] = [0, 1].map((i) =>
+    Math.floor(Math.min(...corners.map((c) => c[i]))),
+  );
+  const [right, bottom] = [0, 1].map((i) =>
+    Math.ceil(Math.max(...corners.map((c) => c[i]))),
+  );
+  const pixels = [];
+  for (let y = top; y < bottom; y += 1)
+    for (let x = left; x < right; x += 1)
+      if (isIn(parts, x + 0.5, y + 0.5)) pixels.push(`${x},${y}`);
+  return pixels;
+}
+/** Places of all Pokémon in a game. */
+const wheres = (dex) =>
+  [...dex.pokemon, ...dex.extraBoxes.flatMap((b) => b.pokemon)].flatMap((p) =>
+    p.locations.map((l) => l.where),
+  );
+
+for (const file of await readdir(new URL('../data/', import.meta.url))) {
+  const game = file.replace('.json', '');
+  const dex = await load(game);
+  const maps = await loadMaps(game);
+
+  test(`${dex.name}: every place is on a map`, () => {
+    const off = OFF_MAP[game] ?? [];
+    for (const where of wheres(dex))
+      if (!EVENTS.test(where))
+        assert.equal(
+          maps.some((m) => m.places[where] || m.groups[where]),
+          !off.includes(where),
+          where,
+        );
+    for (const { places, groups } of maps)
+      for (const place of Object.values(groups).flat())
+        assert.ok(places[place], place);
+  });
+
+  test(`${dex.name}: places are inside the map and only touch`, () => {
+    for (const { places, inside, columns, rows } of maps) {
+      const taken = new Map();
+      for (const [place, outline] of Object.entries(places)) {
+        const parts = partsOf(outline);
+        for (const [x, y] of parts.flat()) {
+          assert.ok(x >= 0 && x <= columns * 8, place);
+          assert.ok(y >= 0 && y <= rows * 8, place);
+        }
+        const own = pixelsOf(parts);
+        assert.ok(own.length >= 32, place);
+        // Either all or none of it is inside another place
+        for (const pixel of own) {
+          assert.equal(taken.get(pixel), inside[place], place);
+          if (!inside[place]) taken.set(pixel, place);
+        }
+      }
+    }
+  });
+
+  test(`${dex.name}: pictures have the size of the map`, async () => {
+    for (const { picture, columns, rows } of maps) {
+      const url = new URL(`../public/${picture}`, import.meta.url);
+      const size = `viewBox="0 0 ${columns * 8} ${rows * 8}"`;
+      assert.ok((await readFile(url, 'utf8')).includes(size), picture);
+    }
+  });
+}
+
+for (const [game, dex] of Object.entries({ yellow, firered: fireRed }))
+  test(`${dex.name}: any water has every place to fish in`, async () => {
+    const water = (await loadMaps(game)).flatMap((m) => m.groups['Any water']);
+    for (const p of dex.pokemon)
+      for (const { where, how } of p.locations)
+        if (how.startsWith('Fishing') && where !== 'Any water')
+          assert.ok(water.includes(where), where);
+  });
+
+for (const game of ['crystal', 'heartgold'])
+  test(`${game}: only Route 27 is on both maps`, async () => {
+    const [johto, kanto] = (await loadMaps(game)).map((m) =>
+      Object.keys(m.places),
+    );
+    assert.deepEqual(
+      johto.filter((name) => kanto.includes(name)),
+      ['Route 27'],
+    );
+  });
+
+// Rules for every game
+const BOXES = ['In-game trades', 'In-game events', 'Event-exclusive'];
+for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
+  [platinum, 210, BOXES, 4, ['Abra', 'Chatot', 'Haunter', 'Magikarp']],
+  // The fourth trade is Meowth from outside the Hoenn dex
+  [emerald, 202, BOXES, 4, ['Seedot', 'Plusle', 'Horsea']],
+  // The Johto dex has every event except the Red Gyarados
+  [
+    crystal,
+    251,
+    BOXES.slice(0, 2),
+    7,
+    ['Onix', 'Machop', 'Voltorb', 'Dodrio', 'Magneton', 'Aerodactyl', 'Xatu'],
+    RED_BLUE_YELLOW,
+  ],
+  // The Kanto dex has every event
+  [
+    yellow,
+    151,
+    BOXES.slice(0, 1),
+    7,
+    ['Machamp', 'Mr. Mime', 'Dugtrio', 'Parasect', 'Rhydon', 'Dewgong', 'Muk'],
+  ],
+  [
+    fireRed,
+    151,
+    BOXES,
+    11,
+    [
+      'Mr. Mime',
+      'Nidoran♀',
+      'Nidoran♂',
+      'Jynx',
+      'Farfetch’d',
+      'Nidorina',
+      'Nidorino',
+      'Lickitung',
+      'Electrode',
+      'Tangela',
+      'Seel',
+    ],
+  ],
+  [
+    heartGold,
+    256,
+    BOXES,
+    10,
+    [
+      'Onix',
+      'Machop',
+      'Voltorb',
+      'Dodrio',
+      'Magneton',
+      'Xatu',
+      'Pikachu',
+      'Rhyhorn',
+      'Steelix',
+    ],
+  ],
+  [
+    black,
+    156,
+    BOXES.slice(0, 2),
+    7,
+    ['Petilil', 'Cottonee', 'Basculin', 'Emolga'],
+  ],
+  [
+    x,
+    457,
+    BOXES.slice(0, 1),
+    9,
+    [
+      'Farfetch’d',
+      'Steelix',
+      'Bisharp',
+      'Magikarp',
+      'Eevee',
+      'Ralts',
+      'Chespin',
+      'Fennekin',
+      'Froakie',
+    ],
+  ],
+  [
+    sun,
+    302,
+    ['In-game trades', 'Island Scan'],
+    7,
+    [
+      'Machop',
+      'Bounsweet',
+      'Poliwhirl',
+      'Happiny',
+      'Golem',
+      'Steenee',
+      'Talonflame',
+    ],
+  ],
+  [
+    black2,
+    301,
+    BOXES.slice(0, 2),
+    24,
+    ['Petilil', 'Cottonee', 'Gigalith', 'Tangrowth'],
+  ],
+  [
+    omegaRuby,
+    211,
+    ['In-game trades', 'In-game gifts', 'In-game events'],
+    3,
+    ['Makuhita', 'Skitty', 'Corsola'],
+  ],
+  [
+    ultraSun,
+    403,
+    [
+      'In-game trades',
+      'Island Scan',
+      'In-game events',
+      'Red and Blue Ultra Wormholes',
+      'Green and Yellow Ultra Wormholes',
+    ],
+    7,
+    [
+      'Hawlucha',
+      'Noibat',
+      'Barboach',
+      'Arbok',
+      'Trevenant',
+      'Shellos',
+      'Tauros',
+    ],
+  ],
+]) {
+  const extras = dex.extraBoxes.flatMap((b) => b.pokemon);
+
+  const size = last - leftOut.length;
+  test(`${dex.name}: has all ${size} dex entries, in order and with their own numbers`, () => {
+    assert.deepEqual(
+      dex.pokemon.map((p) => p.no),
+      Array.from({ length: last }, (_, i) => i + 1).filter(
+        (no) => !leftOut.includes(no),
+      ),
+    );
+    assert.equal(new Set(dex.pokemon.map((p) => p.slug)).size, size);
+  });
+
+  // Yellow only has Pikachu and two pairs also have the Kanto starters
+  const choices = { yellow: 0, heartgold: 18, x: 18 }[dex.game] ?? 9;
+  test(`${dex.name}: ${choices} Pokemon are marked as a starter choice`, () =>
+    assert.equal(named(dex, 'starter').length, choices));
+
+  test(`${dex.name}: ways to get it start with a capital`, () => {
+    for (const p of [...dex.pokemon, ...extras])
+      for (const { how } of p.locations)
+        assert.match(how, /^([A-Z\d]|$)/, p.name);
+  });
+
+  test(`${dex.name}: every Pokemon says how to get it`, () => {
+    for (const p of [...dex.pokemon, ...extras])
+      assert.ok(p.evolution || p.locations.length, p.name);
+  });
+
+  test(`${dex.name}: has no types or Pokemon from later games`, () => {
+    const last = [0, 151, 251, 386, 493, 649, 721, 809][dex.generation];
+    for (const p of [...dex.pokemon, ...extras]) {
+      assert.ok(p.types.length, p.name);
+      // Fairy came in Gen 6
+      assert.ok(dex.generation > 5 || !p.types.includes('fairy'), p.name);
+      assert.ok(p.nationalNo <= last, p.name);
+    }
+  });
+
+  test(`${dex.name}: the extra boxes fit, and their numbers never clash with the dex`, () => {
+    const room = dex.box.columns * dex.box.rows;
+    assert.ok(dex.extraBoxes.every((b) => b.pokemon.length <= room));
+    assert.ok(extras.every((p) => p.no > 1000));
+    assert.equal(new Set(extras.map((p) => p.no)).size, extras.length);
+  });
+
+  test(`${dex.name}: encounters are listed once, and only trades repeat a dex slot`, () => {
+    // Slugs tell shiny ones and forms apart
+    const inDex = new Set(dex.pokemon.map((p) => p.slug));
+    const repeats = extras.filter((p) => inDex.has(p.slug));
+    assert.equal(new Set(extras.map((p) => p.slug)).size, extras.length);
+    assert.deepEqual(
+      repeats.map((p) => p.name),
+      repeatedTrades,
+    );
+    assert.ok(repeats.every((p) => p.kind === 'trade'));
+    assert.equal(extras.filter((p) => p.kind === 'trade').length, tradeCount);
+  });
+
+  test(`${dex.name}: each extra box holds only its own kind`, () => {
+    assert.deepEqual(
+      dex.extraBoxes.map((b) => b.title),
+      titles,
+    );
+    for (const box of dex.extraBoxes)
+      for (const p of box.pokemon) {
+        const kind = [p.kind === 'trade', p.source === 'event'];
+        const expected = [BOXES[0], BOXES[2]].map((t) => t === box.title);
+        assert.deepEqual(kind, expected, p.name);
+        if (titles.includes('In-game gifts'))
+          assert.equal(p.kind === 'gift', box.title === 'In-game gifts');
+      }
+  });
+}
+
+test('every Pokemon and game has its picture', async () => {
+  const files = async (folder) =>
+    new Set(
+      await readdir(new URL(`../public/sprites/${folder}/`, import.meta.url)),
+    );
+  const [sprites, icons] = await Promise.all(['gen7', 'icons'].map(files));
+  const games = (await readdir(new URL('../data/', import.meta.url))).map(
+    (file) => file.replace('.json', ''),
+  );
+  for (const dex of await Promise.all(games.map(load))) {
+    assert.ok(icons.has(`${dex.game}.png`), dex.game);
+    for (const p of [dex, ...dex.extraBoxes].flatMap((box) => box.pokemon))
+      assert.ok(sprites.has(`${p.slug}.png`), p.slug);
+  }
+});

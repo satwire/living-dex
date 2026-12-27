@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Living Dex</title>
+        <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+        <link
+            rel="preload"
+            href="/fonts/m-plus-1p-latin-500-normal.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/style.css" />
+        <script type="module" src="/games.js"></script>
+    </head>
+    <body class="choose">
+        <main>
+            <form id="choose">
+                <img
+                    class="logo"
+                    src="/logo.svg"
+                    width="422"
+                    height="84"
+                    alt="LivingDex"
+                />
+                <div
+                    class="icons"
+                    id="games"
+                    role="radiogroup"
+                    aria-label="Game"
+                ></div>
+                <h1 class="band" id="name"></h1>
+                <ul class="panel" id="facts"></ul>
+                <p class="panel" id="message" role="status"></p>
+                <div class="choices">
+                    <button class="plate">Use this game</button>
+                    <a class="plate" id="back" hidden>Back</a>
+                </div>
+            </form>
+        </main>
+    </body>
+</html>

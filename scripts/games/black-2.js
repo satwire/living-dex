@@ -1,0 +1,337 @@
+const starter = {
+  locations: [{ where: 'Aspertia City', how: 'Starter from Bianca' }],
+  note: 'Each game gives one of the three. The third takes another save, then breed.',
+};
+const fossil = (name) => ({
+  source: 'pick',
+  locations: [
+    {
+      where: 'Nacrene City',
+      how: `${name} Fossil from Lenora in the museum, after the Hall of Fame`,
+    },
+  ],
+  note: 'Lenora gives only one of the two fossils, so take the other in the second game.',
+});
+const event = (where, how) => ({
+  source: 'event',
+  locations: [{ where, how }],
+});
+const online = event(
+  'Nintendo events in 2012 and 2013',
+  'Given out in shops or online',
+);
+const roaming = (game) => ({
+  source: 'trade',
+  tradeFrom: [game],
+  locations: [
+    {
+      where: 'Roaming Unova',
+      how: 'After the storm at the house on Route 7 (only one)',
+    },
+  ],
+  note: 'Pokémon Dream Radar can send one too.',
+});
+const tower = {
+  locations: [
+    {
+      where: 'Dragonspiral Tower',
+      how: "After beating N at N's Castle (only one)",
+    },
+  ],
+};
+
+const SPECIAL = {
+  snivy: starter,
+  tepig: starter,
+  oshawott: starter,
+  tirtouga: fossil('Cover'),
+  carracosta: { source: 'pick' },
+  archen: fossil('Plume'),
+  archeops: { source: 'pick' },
+  zorua: {
+    locations: [
+      { where: 'Driftveil City', how: "N's Zorua, a gift from Rood" },
+    ],
+  },
+  volcarona: {
+    locations: [
+      { where: 'Relic Castle', how: 'Static encounter, after the Quake Badge' },
+    ],
+  },
+  cobalion: { locations: [{ where: 'Route 13', how: 'Static encounter' }] },
+  virizion: { locations: [{ where: 'Route 11', how: 'Static encounter' }] },
+  terrakion: { locations: [{ where: 'Route 22', how: 'Static encounter' }] },
+  zekrom: { only: 'black-2', ...tower },
+  reshiram: { only: 'white-2', ...tower },
+  kyurem: {
+    locations: [
+      {
+        where: 'Giant Chasm',
+        how: 'After catching Zekrom in Black 2 or Reshiram in White 2 (only one)',
+      },
+    ],
+  },
+  tornadus: roaming('black'),
+  thundurus: roaming('white'),
+  landorus: {
+    source: 'trade',
+    tradeFrom: ['black', 'white'],
+    locations: [
+      {
+        where: 'Abundant Shrine',
+        how: 'Requires both Tornadus and Thundurus in the party (only one)',
+      },
+    ],
+    note: 'Pokémon Dream Radar can send one too.',
+  },
+  victini: event(
+    'Liberty Garden',
+    'Only in Black or White, requires the Liberty Pass (only one)',
+  ),
+  keldeo: online,
+  meloetta: online,
+  genesect: online,
+};
+
+const HALL_OF_FAME = 'After the Hall of Fame (only one)';
+const TRIO = 'after a visit to the Cave of Being on Route 20 (only one)';
+const HIDDEN = 'It has its Hidden Ability.';
+// Yancy calls male players and Curtis calls female ones
+const calls = (no, names, species, sprite) => ({
+  no,
+  species,
+  sprite,
+  kind: 'trade',
+  where: 'Nimbasa City',
+  how: `Trade any Pokémon with ${names}, after about 50 Xtransceiver calls`,
+  note: HIDDEN,
+});
+const EITHER = 'Yancy or Curtis';
+
+// Never reuse or change a number because progress is saved under it
+const EXTRA_BOXES = [
+  {
+    title: 'In-game trades',
+    entries: [
+      {
+        no: 1001,
+        species: 'petilil',
+        only: 'black-2',
+        kind: 'trade',
+        where: 'Route 4',
+        how: 'Trade a Cottonee for Petulia',
+      },
+      {
+        no: 1002,
+        species: 'cottonee',
+        only: 'white-2',
+        kind: 'trade',
+        where: 'Route 4',
+        how: 'Trade a Petilil for Fluffee',
+      },
+      {
+        no: 1003,
+        species: 'gigalith',
+        kind: 'trade',
+        where: 'Route 7',
+        how: 'Trade an Emolga, in the house',
+      },
+      {
+        no: 1004,
+        species: 'tangrowth',
+        kind: 'trade',
+        where: 'Humilau City',
+        how: 'Trade a Mantine for Tangles',
+      },
+      {
+        no: 1005,
+        species: 'rotom',
+        kind: 'trade',
+        where: 'Route 15',
+        how: 'Trade a Ditto for Bucky',
+      },
+      {
+        no: 1006,
+        species: 'ambipom',
+        kind: 'trade',
+        where: 'Accumula Town',
+        how: 'Trade an Excadrill for Ambidexter',
+      },
+      {
+        no: 1007,
+        species: 'alakazam',
+        kind: 'trade',
+        where: 'Accumula Town',
+        how: 'Trade a Hippowdon for Beardy, after the trade for Ambidexter',
+      },
+      calls(1008, 'Yancy', 'meowth'),
+      calls(1009, 'Curtis', 'mankey'),
+      calls(1010, EITHER, 'wobbuffet'),
+      calls(1011, EITHER, 'ralts'),
+      calls(1012, 'Yancy', 'shieldon'),
+      calls(1013, 'Curtis', 'cranidos'),
+      calls(1014, EITHER, 'rhyhorn'),
+      calls(1015, 'Yancy', 'shellos'),
+      calls(1016, 'Curtis', 'shellos', 'shellos-east'),
+      calls(1017, 'Yancy', 'mawile'),
+      calls(1018, 'Curtis', 'sableye'),
+      calls(1019, EITHER, 'spiritomb'),
+      calls(1020, EITHER, 'snorlax'),
+      calls(1021, 'Yancy', 'teddiursa'),
+      calls(1022, 'Curtis', 'phanpy'),
+      calls(1023, EITHER, 'spinda'),
+      calls(1024, EITHER, 'togepi'),
+    ],
+  },
+  {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1031,
+        species: 'happiny',
+        kind: 'gift',
+        level: 1,
+        where: 'Nacrene City',
+        how: 'Egg from the Pokémon Breeder at the gate',
+      },
+      {
+        no: 1032,
+        species: 'magikarp',
+        kind: 'gift',
+        level: 5,
+        where: 'Marvelous Bridge',
+        how: 'Sold by a man there for ₽500',
+      },
+      {
+        no: 1033,
+        species: 'gible',
+        shiny: true,
+        only: 'black-2',
+        kind: 'gift',
+        level: 1,
+        where: 'Floccesy Town',
+        how: 'Gift from Benga, after beating him in the Black Tower',
+        note: 'It is always shiny.',
+      },
+      {
+        no: 1034,
+        species: 'dratini',
+        shiny: true,
+        only: 'white-2',
+        kind: 'gift',
+        level: 1,
+        where: 'Floccesy Town',
+        how: 'Gift from Benga, after beating him in the White Treehollow',
+        note: 'It is always shiny.',
+      },
+      {
+        no: 1035,
+        species: 'haxorus',
+        shiny: true,
+        level: 60,
+        where: 'Nature Preserve',
+        how: 'After seeing the whole Unova dex, requires the Permit (only one)',
+        note: 'It is always shiny.',
+      },
+      {
+        no: 1036,
+        species: 'latios',
+        only: 'black-2',
+        level: 68,
+        where: 'Dreamyard',
+        how: HALL_OF_FAME,
+      },
+      {
+        no: 1037,
+        species: 'latias',
+        only: 'white-2',
+        level: 68,
+        where: 'Dreamyard',
+        how: HALL_OF_FAME,
+      },
+      {
+        no: 1038,
+        species: 'uxie',
+        level: 65,
+        where: 'Nacrene City',
+        how: `Outside the museum, ${TRIO}`,
+      },
+      {
+        no: 1039,
+        species: 'mesprit',
+        level: 65,
+        where: 'Celestial Tower',
+        how: `On the roof, ${TRIO}`,
+      },
+      {
+        no: 1040,
+        species: 'azelf',
+        level: 65,
+        where: 'Route 23',
+        how: 'After a visit to the Cave of Being on Route 20 (only one)',
+      },
+      {
+        no: 1041,
+        species: 'heatran',
+        level: 68,
+        where: 'Reversal Mountain',
+        how: 'Requires the Magma Stone from Route 18 (only one)',
+      },
+      {
+        no: 1042,
+        species: 'cresselia',
+        level: 68,
+        where: 'Marvelous Bridge',
+        how: 'Requires the Lunar Wing from the Strange House (only one)',
+      },
+      {
+        no: 1043,
+        species: 'regirock',
+        level: 65,
+        where: 'Underground Ruins',
+        how: HALL_OF_FAME,
+      },
+      {
+        no: 1044,
+        species: 'registeel',
+        level: 65,
+        where: 'Underground Ruins',
+        how: 'Requires the Iron Key (only one)',
+        note: 'Regirock gives this key in Black 2, and Unova Link sends it to White 2.',
+      },
+      {
+        no: 1045,
+        species: 'regice',
+        level: 65,
+        where: 'Underground Ruins',
+        how: 'Requires the Iceberg Key (only one)',
+        note: 'Regirock gives this key in White 2, and Unova Link sends it to Black 2.',
+      },
+      {
+        no: 1046,
+        species: 'regigigas',
+        level: 68,
+        where: 'Twist Mountain',
+        how: 'Requires Regirock, Regice, and Registeel in the party (only one)',
+      },
+    ],
+  },
+];
+
+export default {
+  game: 'black-2',
+  name: 'Black 2 and White 2',
+  versions: ['black-2', 'white-2'],
+  versionGroup: 'black-2-white-2',
+  dex: 'Unova',
+  generation: 5,
+  pokedex: 'updated-unova',
+  starters: ['snivy', 'tepig', 'oshawott'],
+  // Places after the Pokémon League
+  late: (where) =>
+    /^(Route (1|2|3|8|15|17|18)$|Pinwheel|Wellspring|Dreamyard|Twist|Icirrus|Moor of|Dragonspiral|P2|Nature|Clay|Underground|Marvelous|Striaton|Nacrene)/.test(
+      where,
+    ),
+  special: SPECIAL,
+  extraBoxes: EXTRA_BOXES,
+};

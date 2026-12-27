@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80">
+    <defs>
+        <radialGradient id="red" cx="8" cy="8" r="30" gradientUnits="userSpaceOnUse">
+            <stop offset=".2" stop-color="#7f110f" />
+            <stop offset="1" stop-color="#5a0b0a" />
+        </radialGradient>
+        <!-- The same, a fifth darker -->
+        <radialGradient id="edge" cx="8" cy="8" r="30" gradientUnits="userSpaceOnUse">
+            <stop offset=".2" stop-color="#650d0c" />
+            <stop offset="1" stop-color="#470908" />
+        </radialGradient>
+        <path id="corner" d="M1 34V11A10 10 0 0 1 11 1H34V9H12A3 3 0 0 0 9 12V34Z" fill="url(#red)" stroke="url(#edge)" stroke-width="2" />
+    </defs>
+    <use href="#corner" />
+    <use href="#corner" transform="matrix(-1 0 0 1 80 0)" />
+    <use href="#corner" transform="matrix(1 0 0 -1 0 80)" />
+    <use href="#corner" transform="matrix(-1 0 0 -1 80 80)" />
+</svg>
