@@ -26,7 +26,7 @@ This is a local living dex tracker. It has 12 pages, from Yellow to Ultra Sun an
 | `/sun`        |             <img src="public/sprites/icons/sun.png" width="32" alt="Sun and Moon icon">             | Alola  | 302     | Sun and Moon                                          |
 | `/ultra-sun`  |    <img src="public/sprites/icons/ultra-sun.png" width="32" alt="Ultra Sun and Ultra Moon icon">    | Alola  | 403     | Ultra Sun and Ultra Moon                              |
 
-In-game trades, special encounters, and event Pokémon have their own boxes after the dex.
+In-game trades, special encounters, event Pokémon, and the forms of Unown have their own boxes after the dex.
 
 ## Usage
 

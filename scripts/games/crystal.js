@@ -243,8 +243,30 @@ const LEAVE_OUT = [
 const LATE =
   /^(Route ([1-9]|1\d|2[0-8])$|Pallet|Viridian|Pewter|Cerulean|Vermilion|Celadon|Fuchsia|Cinnabar|Mt\. Moon|Mt\. Silver|Rock Tunnel|Diglett|Tohjo|Victory)/;
 
+const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+/** Stone puzzle that lets a letter appear. */
+const puzzle = (letter) => {
+  if (letter <= 'K') return 'Kabuto';
+  if (letter <= 'R') return 'Omanyte';
+  return letter <= 'W' ? 'Aerodactyl' : 'Ho-Oh';
+};
+const UNOWN = LETTERS.map((letter, i) => ({
+  no: 1009 + i,
+  species: 'unown',
+  // The plain sprite is the A
+  sprite: letter === 'A' ? 'unown' : `unown-${letter.toLowerCase()}`,
+  letter,
+  kind: 'wild',
+  level: 5,
+  where: 'Ruins of Alph',
+  how: `After solving the ${puzzle(letter)} puzzle`,
+}));
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // A box has room for 20
+  { title: 'Unown A–T', entries: UNOWN.slice(0, 20) },
+  { title: 'Unown U–Z', entries: UNOWN.slice(20) },
   {
     title: 'In-game trades',
     entries: [

@@ -585,13 +585,44 @@ test('Black 2 and Omega Ruby: have the ones that look different', () => {
 });
 
 test('Crystal: has the Red Gyarados next to the ordinary one', () => {
-  const [red] = crystal.extraBoxes[1].pokemon;
+  const [red] = crystal.extraBoxes.at(-1).pokemon;
   assert.deepEqual(
     [red.slug, red.level, red.locations[0].where],
     ['gyarados-shiny', 30, 'Lake of Rage'],
   );
   assert.ok(crystal.pokemon.some((p) => p.slug === 'gyarados'));
 });
+
+test('Crystal: has every letter of Unown with the right puzzle', () => {
+  const unown = crystal.extraBoxes.slice(0, 2).flatMap((b) => b.pokemon);
+  assert.equal(
+    unown.map((p) => p.name.replace('Unown ', '')).join(''),
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
+  );
+  const puzzles = Object.groupBy(unown, (p) => p.locations[0].how);
+  assert.deepEqual(
+    Object.entries(puzzles).map(([how, list]) => [how, list.length]),
+    [
+      ['After solving the Kabuto puzzle', 11],
+      ['After solving the Omanyte puzzle', 7],
+      ['After solving the Aerodactyl puzzle', 5],
+      ['After solving the Ho-Oh puzzle', 3],
+    ],
+  );
+});
+
+test('FireRed and LeafGreen: have only the two new forms of Unown', () =>
+  assert.deepEqual(
+    fireRed.extraBoxes[0].pokemon.map((p) => [
+      p.name,
+      p.slug,
+      p.formGeneration,
+    ]),
+    [
+      ['Unown !', 'unown-exclamation', 3],
+      ['Unown ?', 'unown-question', 3],
+    ],
+  ));
 
 test('Crystal: places in Johto come before the ones that open late', () => {
   const first = (name) =>
@@ -790,7 +821,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     crystal,
     251,
-    BOXES.slice(0, 2),
+    ['Unown A–T', 'Unown U–Z', ...BOXES.slice(0, 2)],
     7,
     ['Onix', 'Machop', 'Voltorb', 'Dodrio', 'Magneton', 'Aerodactyl', 'Xatu'],
     RED_BLUE_YELLOW,
@@ -806,7 +837,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     fireRed,
     151,
-    BOXES,
+    ['Unown ! and ?', ...BOXES],
     11,
     [
       'Mr. Mime',
@@ -963,7 +994,10 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   test(`${dex.name}: encounters are listed once, and only trades repeat a dex slot`, () => {
     // Slugs tell shiny ones and forms apart
     const inDex = new Set(dex.pokemon.map((p) => p.slug));
-    const repeats = extras.filter((p) => inDex.has(p.slug));
+    // Any letter counts in the dex and the A has its own slot too
+    const repeats = extras.filter(
+      (p) => inDex.has(p.slug) && p.name !== 'Unown A',
+    );
     assert.equal(new Set(extras.map((p) => p.slug)).size, extras.length);
     assert.deepEqual(
       repeats.map((p) => p.name),

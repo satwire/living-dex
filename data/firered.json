@@ -4836,6 +4836,57 @@
     ],
     "extraBoxes": [
         {
+            "title": "Unown ! and ?",
+            "pokemon": [
+                {
+                    "no": 1019,
+                    "nationalNo": 201,
+                    "slug": "unown-exclamation",
+                    "name": "Unown !",
+                    "species": "Unown",
+                    "formGeneration": 3,
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Tanoby Ruins",
+                            "how": "Viapois Chamber, after solving the Tanoby Key puzzle in Sevault Canyon"
+                        }
+                    ],
+                    "note": "Very rare. Only about 1 in 100 Unown in that chamber has this form."
+                },
+                {
+                    "no": 1020,
+                    "nationalNo": 201,
+                    "slug": "unown-question",
+                    "name": "Unown ?",
+                    "species": "Unown",
+                    "formGeneration": 3,
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Tanoby Ruins",
+                            "how": "Monean Chamber, after solving the Tanoby Key puzzle in Sevault Canyon"
+                        }
+                    ],
+                    "note": "Very rare. Only about 1 in 100 Unown in that chamber has this form."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

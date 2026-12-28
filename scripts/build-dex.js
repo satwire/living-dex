@@ -819,7 +819,10 @@ async function buildEncounter(e, { game, generation }) {
     no: e.no,
     nationalNo: species.id,
     slug: e.shiny ? `${e.species}-shiny` : (e.sprite ?? e.form ?? e.species),
-    name: englishName(species),
+    name: [englishName(species), e.letter].filter(Boolean).join(' '),
+    // Name without the letter
+    species: e.letter && englishName(species),
+    formGeneration: e.formGeneration,
     types: typesIn(generation, pokemon),
     abilities: abilitiesIn(generation, pokemon),
     hiddenAbility: hiddenAbilityIn(generation, pokemon),

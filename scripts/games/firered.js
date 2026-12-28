@@ -109,11 +109,30 @@ const ticket = (level, where, name) => ({
   where,
   how: `Requires the ${name} Ticket (only one)`,
 });
+/** Unown that is new in Gen 3. */
+const unown = (letter, sprite, chamber) => ({
+  species: 'unown',
+  sprite,
+  letter,
+  formGeneration: 3,
+  kind: 'wild',
+  level: 25,
+  where: 'Tanoby Ruins',
+  how: `${chamber} Chamber, after solving the Tanoby Key puzzle in Sevault Canyon`,
+  note: 'Very rare. Only about 1 in 100 Unown in that chamber has this form.',
+});
 const SWITCH =
   'The Nintendo Switch version gives the ticket after the Hall of Fame.';
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  {
+    title: 'Unown ! and ?',
+    entries: [
+      { no: 1019, ...unown('!', 'unown-exclamation', 'Viapois') },
+      { no: 1020, ...unown('?', 'unown-question', 'Monean') },
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [
