@@ -20,6 +20,7 @@ The progress is saved in the browser, so there is no login. Each browser has its
 | `progress.js`   | Saves the progress in the browser                          |
 | `images.js`     | Addresses of the sprites and game icons                    |
 | `letters.js`    | Pixel letters of the marks                                 |
+| `bulbapedia.js` | Bulbapedia pages of the places                             |
 | `assets/icons/` | Game icons in 32×32, 48×48, and 96×96                      |
 | `data/`         | Dex of each game                                           |
 | `maps/`         | Maps of each game                                          |
