@@ -808,11 +808,12 @@ body:not(.dim) .gen {
     font-weight: 500;
     line-height: 1.2;
 }
-.info h2 a {
+/* Links to Bulbapedia */
+:is(.info h2, .ways, #map-place) a {
     color: inherit;
     text-decoration: none;
 }
-.info h2 a:hover {
+:is(.info h2, .ways, #map-place) a:hover {
     color: #2f9a5c;
 }
 /* Headings with a white square and stripes as on the 3DS */
@@ -897,16 +898,6 @@ dd {
     color: var(--leaf);
     line-height: 1.3;
     margin-bottom: 4px;
-}
-/* Places with a page on Bulbapedia */
-:is(.ways, #map-place) a {
-    color: inherit;
-    text-decoration: underline 1px;
-    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
-    text-underline-offset: 3px;
-}
-:is(.ways, #map-place) a:hover {
-    color: #2f9a5c;
 }
 /* Small maps over their button */
 #show-map,
