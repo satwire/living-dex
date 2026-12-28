@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import test from 'node:test';
+import { addressOf, pageOf } from '../public/bulbapedia.js';
 
 /** Dex of a game. */
 const load = async (game) =>
@@ -696,6 +697,16 @@ for (const file of await readdir(new URL('../data/', import.meta.url))) {
         assert.ok(places[place], place);
   });
 
+  test(`${dex.name}: every place has a page on Bulbapedia`, () => {
+    const places = maps.flatMap((m) => Object.keys(m.places));
+    for (const where of [...wheres(dex), ...places]) {
+      const page = pageOf(where, game, maps);
+      if (EVENTS.test(where) || where === 'Any water')
+        assert.equal(page, null, where);
+      else assert.doesNotMatch(page, /^Route|undefined/, where);
+    }
+  });
+
   test(`${dex.name}: places are inside the map and only touch`, () => {
     for (const { places, inside, columns, rows } of maps) {
       const taken = new Map();
@@ -744,6 +755,30 @@ for (const game of ['crystal', 'heartgold'])
       ['Route 27'],
     );
   });
+
+test('places of several regions open the page of the right one', async () => {
+  for (const [game, where, page] of [
+    ['yellow', 'Route 1', 'Kanto Route 1'],
+    ['yellow', 'Power Plant', 'Kanto Power Plant'],
+    ['crystal', 'Route 29', 'Johto Route 29'],
+    ['crystal', 'Route 27', 'Kanto Route 27'],
+    ['heartgold', 'Safari Zone', 'Safari Zone (Johto)'],
+    ['firered', 'Safari Zone', 'Safari Zone (Kanto)'],
+    ['emerald', 'Safari Zone extension', 'Safari Zone (Hoenn)'],
+    ['emerald', 'Magma Hideout', 'Magma Hideout (Jagged Pass)'],
+    ['platinum', 'Victory Road', 'Victory Road (Sinnoh)'],
+    ['platinum', 'Roaming Sinnoh', 'Roaming Pokémon'],
+    ['black', 'Victory Road', 'Victory Road (Black and White)'],
+    ['black-2', 'Victory Road', 'Victory Road (Black 2 and White 2)'],
+    ['x', 'Berry Fields', 'Berry fields (Kalos)'],
+    ['sun', 'Berry Fields', 'Berry fields (Alola)'],
+  ])
+    assert.equal(pageOf(where, game, await loadMaps(game)), page);
+  assert.equal(
+    addressOf('Pokémon League (Sinnoh)'),
+    'https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Sinnoh)',
+  );
+});
 
 // Rules for every game
 const BOXES = ['In-game trades', 'In-game events', 'Event-exclusive'];

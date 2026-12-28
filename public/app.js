@@ -1,3 +1,4 @@
+import { addressOf, pageOf } from './bulbapedia.js';
 import { letterShape } from './letters.js';
 
 const $ = (id) => document.getElementById(id);
@@ -379,20 +380,44 @@ const byWay = (locations) => {
     ways.set(how, [...(ways.get(how) ?? []), where]);
   return [...ways];
 };
-/** List like "Routes 1, 2, and 25, Viridian Forest". */
+/** Link to a Bulbapedia page. */
+const wikiLink = (page, name, text = name) =>
+  el(
+    'a',
+    {
+      href: addressOf(page),
+      target: '_blank',
+      rel: 'noreferrer',
+      title: `Open ${name} on Bulbapedia`,
+      'aria-label': text === name ? null : name,
+    },
+    text,
+  );
+/** Place with a link if it has a page. */
+const placeLink = (where, text = where) => {
+  const page = pageOf(where, GAME, state.maps);
+  return page ? wikiLink(page, where, text) : text;
+};
+/** Linked list like "Routes 1, 2, and 25, Viridian Forest". */
 const placeList = (places) => {
   const route = /^Route (\d+)$/;
-  const routes = places
+  const numbers = places
     .filter((where) => route.test(where))
     .map((where) => where.match(route)[1])
     .sort((a, b) => a - b);
-  const joined = new Intl.ListFormat('en-US').format(routes);
+  const others = places.filter((where) => !route.test(where));
+  if (numbers.length === 1) others.unshift(`Route ${numbers[0]}`);
+  const list = others.flatMap((where) => [', ', placeLink(where)]);
+  if (numbers.length < 2) return list.slice(1);
   return [
-    ...(routes.length
-      ? [`Route${routes.length > 1 ? 's' : ''} ${joined}`]
-      : []),
-    ...places.filter((where) => !route.test(where)),
-  ].join(', ');
+    'Routes ',
+    ...new Intl.ListFormat('en-US')
+      .formatToParts(numbers)
+      .map(({ type, value }) =>
+        type === 'element' ? placeLink(`Route ${value}`, value) : value,
+      ),
+    ...list,
+  ];
 };
 
 /** Ways to get it with their places. */
@@ -401,15 +426,9 @@ const wayList = (locations) =>
     'ul',
     { class: 'ways' },
     ...byWay(locations).map(([how, places]) =>
-      el('li', {}, placeList(places), how ? el('small', {}, how) : null),
+      el('li', {}, ...placeList(places), how ? el('small', {}, how) : null),
     ),
   );
-
-/** Link to the Bulbapedia page. */
-const bulbapedia = (p) => {
-  const page = p.name.replaceAll(' ', '_').replace('’', "'");
-  return `https://bulbapedia.bulbagarden.net/wiki/${encodeURIComponent(`${page}_(Pokémon)`)}`;
-};
 
 /** Draw the info panel of the selected Pokémon. */
 function renderInfo() {
@@ -427,16 +446,7 @@ function renderInfo() {
       el(
         'h2',
         {},
-        el(
-          'a',
-          {
-            href: bulbapedia(p),
-            target: '_blank',
-            rel: 'noreferrer',
-            title: `Open ${p.name} on Bulbapedia`,
-          },
-          p.name,
-        ),
+        wikiLink(`${p.name.replace('’', "'")} (Pokémon)`, p.name),
       ),
       el('p', { class: 'brief' }, summary(p)),
       el(
@@ -678,6 +688,7 @@ function pointAt(e) {
     .querySelectorAll('.here')
     .forEach((node) => node.remove());
   $('map-place').textContent = MAP_HINT;
+  $('map-view').classList.remove('on-place');
   // A finger can move on to the next map
   const view = document
     .elementFromPoint(e.clientX, e.clientY)
@@ -700,9 +711,11 @@ function pointAt(e) {
   const own = here.filter((name) => found.some((l) => l.where === name));
   const names = own.length ? own : here.slice(0, 1);
   const ways = [...new Set(found.map((l) => l.how).filter(Boolean))];
-  $('map-place').textContent = [names.join(' and '), ways.join(', ')]
-    .filter(Boolean)
-    .join(': ');
+  $('map-place').replaceChildren(
+    ...names.flatMap((name) => [' and ', placeLink(name)]).slice(1),
+    ways.length ? `: ${ways.join(', ')}` : '',
+  );
+  $('map-view').classList.add('on-place');
   view.append(layer('here', map, [places[names[0]]]));
 }
 
@@ -1032,7 +1045,15 @@ function listen() {
   $('small-map').addEventListener('click', () => showMap(byNo(state.selected)));
   narrow.addEventListener('change', renderSmallMap);
   $('map-view').addEventListener('pointermove', pointAt);
-  $('map-view').addEventListener('pointerdown', pointAt);
+  let finger = false;
+  $('map-view').addEventListener('pointerdown', (e) => {
+    finger = e.pointerType === 'touch';
+    pointAt(e);
+  });
+  $('map-view').addEventListener('click', () => {
+    // A tap only names the place
+    if (!finger) $('map-place').querySelector('a')?.click();
+  });
   $('map').addEventListener('click', (e) => {
     if (e.target === $('map') || e.target.closest('#map-close'))
       $('map').close();
