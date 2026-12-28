@@ -13,7 +13,7 @@
     "dex": "Johto",
     "generation": 2,
     "pokemon": 234,
-    "extras": 8
+    "extras": 34
   },
   {
     "game": "emerald",
@@ -29,7 +29,7 @@
     "dex": "Kanto",
     "generation": 3,
     "pokemon": 151,
-    "extras": 18
+    "extras": 20
   },
   {
     "game": "platinum",

@@ -98,15 +98,18 @@ const encounter = (p) =>
     trade: 'In-game trade',
     static: `Static encounter, Lv. ${p.level}`,
     gift: `Gift, Lv. ${p.level}`,
+    wild: `Wild encounter, Lv. ${p.level}`,
   })[p.kind];
 /** How to get it in a few words. */
 const sourceText = (p) =>
   SOURCE[p.source]?.(p) ?? `Available in ${state.dex.name}`;
 /** Whether it is an Alolan form. */
 const isAlolan = (p) => p.slug.endsWith('-alola');
-/** Generation it comes from. */
+/** Generation that it or its form comes from. */
 const generation = (p) =>
-  GENERATIONS.find((g) => (isAlolan(p) ? 722 : p.nationalNo) <= g.last);
+  p.formGeneration
+    ? GENERATIONS[p.formGeneration - 1]
+    : GENERATIONS.find((g) => (isAlolan(p) ? 722 : p.nationalNo) <= g.last);
 /** Generation of a Pokémon that is not from the game's region or null. */
 const otherGen = (p) => {
   const gen = generation(p);
@@ -435,7 +438,10 @@ function renderInfo() {
       el(
         'h2',
         {},
-        wikiLink(`${p.name.replace('’', "'")} (Pokémon)`, p.name),
+        wikiLink(
+          `${(p.species ?? p.name).replace('’', "'")} (Pokémon)`,
+          p.name,
+        ),
       ),
       el('p', { class: 'brief' }, summary(p)),
       el(
@@ -456,7 +462,7 @@ function renderInfo() {
             ),
         row(
           'Introduced in',
-          `${generation(p).name}${isAlolan(p) ? ', as a regional form' : ''}`,
+          `${generation(p).name}${isAlolan(p) ? ', as a regional form' : p.formGeneration ? ', as a new form' : ''}`,
         ),
         // Abilities came in Gen 3 and hidden ones in Gen 5
         abilities.length ? row('Ability', either(abilities)) : null,
