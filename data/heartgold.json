@@ -11550,6 +11550,77 @@
             ]
         },
         {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1169,
+                    "nationalNo": 412,
+                    "slug": "burmy-sandy",
+                    "name": "Burmy (Sandy Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a cave or on a beach",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 38",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in."
+                },
+                {
+                    "no": 1170,
+                    "nationalNo": 412,
+                    "slug": "burmy-trash",
+                    "name": "Burmy (Trash Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a building",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 38",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in."
+                },
+                {
+                    "no": 1171,
+                    "nationalNo": 449,
+                    "slug": "hippopotas-female",
+                    "name": "Hippopotas (Female)",
+                    "species": "Hippopotas",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

@@ -3124,12 +3124,12 @@
             "hiddenAbility": "Steadfast",
             "source": "ultra-sun",
             "tradeFrom": [],
-            "evolution": "Evolve Rockruff at level 25 during the day in Ultra Sun or at night in Ultra Moon",
+            "evolution": "Evolve Rockruff at level 25 during the day in Ultra Sun",
             "tradeEvolution": false,
             "locations": [
                 {
                     "where": "Vast Poni Canyon",
-                    "how": ""
+                    "how": "During the day"
                 }
             ],
             "note": null
@@ -7532,7 +7532,7 @@
         {
             "no": 341,
             "nationalNo": 422,
-            "slug": "shellos",
+            "slug": "shellos-east",
             "name": "Shellos",
             "types": ["water"],
             "abilities": ["Sticky Hold", "Storm Drain"],
@@ -7552,7 +7552,7 @@
         {
             "no": 342,
             "nationalNo": 423,
-            "slug": "gastrodon",
+            "slug": "gastrodon-east",
             "name": "Gastrodon",
             "types": ["water", "ground"],
             "abilities": ["Sticky Hold", "Storm Drain"],
@@ -8788,6 +8788,140 @@
         }
     ],
     "extraBoxes": [
+        {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1116,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pom-pom",
+                    "name": "Oricorio (Pom-Pom Style)",
+                    "species": "Oricorio",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Melemele Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Yellow Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pau",
+                    "name": "Oricorio (Pa'u Style)",
+                    "species": "Oricorio",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Pink Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 741,
+                    "slug": "oricorio-sensu",
+                    "name": "Oricorio (Sensu Style)",
+                    "species": "Oricorio",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Poni Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Purple Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-midnight",
+                    "name": "Lycanroc (Midnight Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Keen Eye", "Vital Spirit"],
+                    "hiddenAbility": "No Guard",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Rockruff at level 25 at night in Ultra Moon",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vast Poni Canyon",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1120,
+                    "nationalNo": 718,
+                    "slug": "zygarde-10",
+                    "name": "Zygarde (10% Forme)",
+                    "species": "Zygarde",
+                    "formGeneration": 7,
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Aura Break"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 63,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Gift from Dexio, after catching the one in Resolution Cave"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-dusk",
+                    "name": "Lycanroc (Dusk Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Tough Claws"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Nintendo gave out this Rockruff online from November 2017 to January 2018."
+                }
+            ]
+        },
         {
             "title": "Pikachu in a cap",
             "pokemon": [

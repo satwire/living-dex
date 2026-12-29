@@ -29,7 +29,7 @@
     "dex": "Kanto",
     "generation": 3,
     "pokemon": 151,
-    "extras": 71
+    "extras": 72
   },
   {
     "game": "platinum",
@@ -37,7 +37,7 @@
     "dex": "Sinnoh",
     "generation": 4,
     "pokemon": 210,
-    "extras": 189
+    "extras": 202
   },
   {
     "game": "heartgold",
@@ -45,7 +45,7 @@
     "dex": "Johto",
     "generation": 4,
     "pokemon": 256,
-    "extras": 167
+    "extras": 170
   },
   {
     "game": "black",
@@ -53,7 +53,7 @@
     "dex": "Unova",
     "generation": 5,
     "pokemon": 156,
-    "extras": 303
+    "extras": 313
   },
   {
     "game": "black-2",
@@ -61,7 +61,7 @@
     "dex": "Unova",
     "generation": 5,
     "pokemon": 301,
-    "extras": 194
+    "extras": 208
   },
   {
     "game": "x",
@@ -69,7 +69,7 @@
     "dex": "Kalos",
     "generation": 6,
     "pokemon": 457,
-    "extras": 71
+    "extras": 110
   },
   {
     "game": "omega-ruby",
@@ -85,7 +85,7 @@
     "dex": "Alola",
     "generation": 7,
     "pokemon": 302,
-    "extras": 42
+    "extras": 47
   },
   {
     "game": "ultra-sun",
@@ -93,6 +93,6 @@
     "dex": "Alola",
     "generation": 7,
     "pokemon": 403,
-    "extras": 100
+    "extras": 106
   }
 ]

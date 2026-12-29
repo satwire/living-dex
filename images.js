@@ -3,10 +3,12 @@ const POKESPRITE =
 const SPRITES = `${POKESPRITE}/pokemon-gen7x`;
 
 /** Address of a box sprite. */
-export const spriteOf = (slug) =>
-  slug.endsWith('-shiny')
-    ? `${SPRITES}/shiny/${slug.replace('-shiny', '')}.png`
-    : `${SPRITES}/regular/${slug}.png`;
+export const spriteOf = (slug) => {
+  // Shiny and female ones have a folder of their own
+  const [, name, look] = slug.match(/^(.+)-(shiny|female)$/) ?? [];
+  const folder = { shiny: 'shiny', female: 'regular/female' }[look];
+  return `${SPRITES}/${folder ?? 'regular'}/${name ?? slug}.png`;
+};
 
 /** Address of the Cherish Ball. */
 export const BALL = `${POKESPRITE}/items/ball/cherish.png`;

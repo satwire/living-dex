@@ -10210,7 +10210,7 @@
             "abilities": ["Pressure"],
             "from": {
                 "emerald": [202],
-                "firered": [1018]
+                "firered": [1018, 1072]
             },
             "source": "event",
             "tradeFrom": [],
@@ -10222,7 +10222,7 @@
                     "how": "Requires the Aurora Ticket (only one)"
                 }
             ],
-            "note": null
+            "note": "Only Ruby and Sapphire have its Normal Forme in Gen 3, so any Forme counts here."
         },
         {
             "no": 387,
@@ -11192,19 +11192,7 @@
                     "how": ""
                 },
                 {
-                    "where": "Route 212",
-                    "how": ""
-                },
-                {
-                    "where": "Route 213",
-                    "how": ""
-                },
-                {
                     "where": "Canalave City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Pastoria City",
                     "how": "Surfing"
                 },
                 {
@@ -11243,10 +11231,6 @@
                     "how": ""
                 },
                 {
-                    "where": "Route 224",
-                    "how": ""
-                },
-                {
                     "where": "Valley Windworks",
                     "how": "Surfing"
                 },
@@ -11255,19 +11239,7 @@
                     "how": "Surfing"
                 },
                 {
-                    "where": "Route 212",
-                    "how": "Surfing"
-                },
-                {
                     "where": "Canalave City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Pastoria City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Route 213",
                     "how": "Surfing"
                 }
             ],
@@ -17602,7 +17574,7 @@
             "evolution": "Evolve Spewpa at level 12",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "This is the Meadow Pattern, from a 3DS set to most of France or northern Italy."
         },
         {
             "no": 667,
@@ -17663,11 +17635,7 @@
             "locations": [
                 {
                     "where": "Route 4",
-                    "how": "Yellow flowers"
-                },
-                {
-                    "where": "Route 7",
-                    "how": "Yellow flowers"
+                    "how": "Red flowers"
                 }
             ],
             "note": null
@@ -19523,12 +19491,12 @@
             },
             "source": "sun",
             "tradeFrom": [],
-            "evolution": "Evolve Rockruff at level 25 during the day in Sun or at night in Moon",
+            "evolution": "Evolve Rockruff at level 25 during the day in Sun",
             "tradeEvolution": false,
             "locations": [
                 {
                     "where": "Vast Poni Canyon",
-                    "how": ""
+                    "how": "During the day"
                 }
             ],
             "note": null
@@ -21762,6 +21730,1972 @@
                     "note": "Very rare. Only about 1 in 100 Unown in that chamber has this form.",
                     "from": {
                         "firered": [1020]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "Other forms, Hoenn to Unova",
+            "pokemon": [
+                {
+                    "no": 41018,
+                    "nationalNo": 386,
+                    "slug": "deoxys-attack",
+                    "name": "Deoxys (Attack Forme)",
+                    "species": "Deoxys",
+                    "types": ["psychic"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Birth Island",
+                            "how": "Requires the Aurora Ticket (only one)"
+                        }
+                    ],
+                    "note": "Every Deoxys has its Attack Forme in FireRed. The Nintendo Switch version gives the ticket after the Hall of Fame.",
+                    "from": {
+                        "firered": [1018]
+                    }
+                },
+                {
+                    "no": 41072,
+                    "nationalNo": 386,
+                    "slug": "deoxys-defense",
+                    "name": "Deoxys (Defense Forme)",
+                    "species": "Deoxys",
+                    "types": ["psychic"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Birth Island",
+                            "how": "Requires the Aurora Ticket (only one)"
+                        }
+                    ],
+                    "note": "Every Deoxys has its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame.",
+                    "from": {
+                        "firered": [1072]
+                    }
+                },
+                {
+                    "no": 30202,
+                    "nationalNo": 386,
+                    "slug": "deoxys-speed",
+                    "name": "Deoxys (Speed Forme)",
+                    "types": ["psychic"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Birth Island",
+                            "how": "Requires the Aurora Ticket (only one)"
+                        }
+                    ],
+                    "note": "Every Deoxys has its Speed Forme in Emerald.",
+                    "from": {
+                        "emerald": [202]
+                    },
+                    "species": "Deoxys",
+                    "kind": "static",
+                    "level": 30
+                },
+                {
+                    "no": 51207,
+                    "nationalNo": 412,
+                    "slug": "burmy-sandy",
+                    "name": "Burmy (Sandy Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a cave or on a beach",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Honey trees",
+                            "how": "Slather honey, then check back after 6 hours"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in.",
+                    "from": {
+                        "platinum": [1207],
+                        "heartgold": [1169]
+                    }
+                },
+                {
+                    "no": 51208,
+                    "nationalNo": 412,
+                    "slug": "burmy-trash",
+                    "name": "Burmy (Trash Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a building",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Honey trees",
+                            "how": "Slather honey, then check back after 6 hours"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in.",
+                    "from": {
+                        "platinum": [1208],
+                        "heartgold": [1170]
+                    }
+                },
+                {
+                    "no": 51209,
+                    "nationalNo": 413,
+                    "slug": "wormadam-sandy",
+                    "name": "Wormadam (Sandy Cloak)",
+                    "species": "Wormadam",
+                    "types": ["bug", "ground"],
+                    "abilities": ["Anticipation"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Burmy (Sandy Cloak) at level 20",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "platinum": [1209]
+                    }
+                },
+                {
+                    "no": 51210,
+                    "nationalNo": 413,
+                    "slug": "wormadam-trash",
+                    "name": "Wormadam (Trash Cloak)",
+                    "species": "Wormadam",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Anticipation"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Burmy (Trash Cloak) at level 20",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "platinum": [1210]
+                    }
+                },
+                {
+                    "no": 51211,
+                    "nationalNo": 422,
+                    "slug": "shellos-east",
+                    "name": "Shellos (East Sea)",
+                    "species": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 212",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 213",
+                            "how": ""
+                        },
+                        {
+                            "where": "Pastoria City",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1211]
+                    }
+                },
+                {
+                    "no": 51212,
+                    "nationalNo": 423,
+                    "slug": "gastrodon-east",
+                    "name": "Gastrodon (East Sea)",
+                    "species": "Gastrodon",
+                    "types": ["water", "ground"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Shellos (East Sea) at level 30",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 212",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Pastoria City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 213",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1212]
+                    }
+                },
+                {
+                    "no": 51213,
+                    "nationalNo": 449,
+                    "slug": "hippopotas-female",
+                    "name": "Hippopotas (Female)",
+                    "species": "Hippopotas",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Maniac Tunnel",
+                            "how": ""
+                        },
+                        {
+                            "where": "Ruin Maniac Cave",
+                            "how": ""
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1213],
+                        "heartgold": [1171]
+                    }
+                },
+                {
+                    "no": 51214,
+                    "nationalNo": 450,
+                    "slug": "hippowdon-female",
+                    "name": "Hippowdon (Female)",
+                    "species": "Hippowdon",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Hippopotas at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1214]
+                    }
+                },
+                {
+                    "no": 51215,
+                    "nationalNo": 479,
+                    "slug": "rotom-heat",
+                    "name": "Heat Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "fire"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the microwave oven in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.",
+                    "from": {
+                        "platinum": [1215]
+                    }
+                },
+                {
+                    "no": 51216,
+                    "nationalNo": 479,
+                    "slug": "rotom-wash",
+                    "name": "Wash Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "water"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the washing machine in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.",
+                    "from": {
+                        "platinum": [1216]
+                    }
+                },
+                {
+                    "no": 51217,
+                    "nationalNo": 479,
+                    "slug": "rotom-frost",
+                    "name": "Frost Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ice"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the refrigerator in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.",
+                    "from": {
+                        "platinum": [1217]
+                    }
+                },
+                {
+                    "no": 51218,
+                    "nationalNo": 479,
+                    "slug": "rotom-fan",
+                    "name": "Fan Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the fan in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.",
+                    "from": {
+                        "platinum": [1218]
+                    }
+                },
+                {
+                    "no": 51219,
+                    "nationalNo": 479,
+                    "slug": "rotom-mow",
+                    "name": "Mow Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "grass"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the lawn mower in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.",
+                    "from": {
+                        "platinum": [1219]
+                    }
+                },
+                {
+                    "no": 71304,
+                    "nationalNo": 521,
+                    "slug": "unfezant-female",
+                    "name": "Unfezant (Female)",
+                    "species": "Unfezant",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Big Pecks", "Super Luck"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Tranquill at level 32",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 12",
+                            "how": "Rustling grass"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black": [1304],
+                        "black-2": [1201]
+                    }
+                },
+                {
+                    "no": 71305,
+                    "nationalNo": 550,
+                    "slug": "basculin-blue-striped",
+                    "name": "Basculin (Blue-Striped Form)",
+                    "species": "Basculin",
+                    "types": ["water"],
+                    "abilities": ["Rock Head", "Adaptability"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Striaton City",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Village Bridge",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Challenger's Cave",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black": [1305],
+                        "black-2": [1202]
+                    }
+                },
+                {
+                    "no": 71306,
+                    "nationalNo": 585,
+                    "slug": "deerling-summer",
+                    "name": "Deerling (Summer Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In summer"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In summer"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1306],
+                        "black-2": [1203]
+                    }
+                },
+                {
+                    "no": 71307,
+                    "nationalNo": 585,
+                    "slug": "deerling-autumn",
+                    "name": "Deerling (Autumn Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In autumn"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In autumn"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1307],
+                        "black-2": [1204]
+                    }
+                },
+                {
+                    "no": 71308,
+                    "nationalNo": 585,
+                    "slug": "deerling-winter",
+                    "name": "Deerling (Winter Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In winter"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In winter"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1308],
+                        "black-2": [1205]
+                    }
+                },
+                {
+                    "no": 71309,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-summer",
+                    "name": "Sawsbuck (Summer Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1309],
+                        "black-2": [1206]
+                    }
+                },
+                {
+                    "no": 71310,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-autumn",
+                    "name": "Sawsbuck (Autumn Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1310],
+                        "black-2": [1207]
+                    }
+                },
+                {
+                    "no": 71311,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-winter",
+                    "name": "Sawsbuck (Winter Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game.",
+                    "from": {
+                        "black": [1311],
+                        "black-2": [1208]
+                    }
+                },
+                {
+                    "no": 71312,
+                    "nationalNo": 592,
+                    "slug": "frillish-female",
+                    "name": "Frillish (Female)",
+                    "species": "Frillish",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black": [1312],
+                        "black-2": [1209]
+                    }
+                },
+                {
+                    "no": 71313,
+                    "nationalNo": 593,
+                    "slug": "jellicent-female",
+                    "name": "Jellicent (Female)",
+                    "species": "Jellicent",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Frillish at level 40",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing in rippling water"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black": [1313],
+                        "black-2": [1210]
+                    }
+                },
+                {
+                    "no": 81211,
+                    "nationalNo": 641,
+                    "slug": "tornadus-therian",
+                    "name": "Tornadus (Therian Forme)",
+                    "species": "Tornadus",
+                    "types": ["flying"],
+                    "abilities": ["Regenerator"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After collecting 400 Dream Orbs"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it.",
+                    "from": {
+                        "black-2": [1211]
+                    }
+                },
+                {
+                    "no": 81212,
+                    "nationalNo": 642,
+                    "slug": "thundurus-therian",
+                    "name": "Thundurus (Therian Forme)",
+                    "species": "Thundurus",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Volt Absorb"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After catching Tornadus"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it.",
+                    "from": {
+                        "black-2": [1212]
+                    }
+                },
+                {
+                    "no": 81213,
+                    "nationalNo": 645,
+                    "slug": "landorus-therian",
+                    "name": "Landorus (Therian Forme)",
+                    "species": "Landorus",
+                    "types": ["ground", "flying"],
+                    "abilities": ["Intimidate"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After catching Thundurus"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it.",
+                    "from": {
+                        "black-2": [1213]
+                    }
+                },
+                {
+                    "no": 81214,
+                    "nationalNo": 647,
+                    "slug": "keldeo-resolute",
+                    "name": "Keldeo (Resolute Form)",
+                    "species": "Keldeo",
+                    "types": ["water", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Let Keldeo learn Secret Sword at the rock in the Pledge Grove"
+                        }
+                    ],
+                    "note": "Keldeo itself needed a Nintendo event in 2012 and 2013.",
+                    "from": {
+                        "black-2": [1214]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "Vivillon",
+            "pokemon": [
+                {
+                    "no": 91072,
+                    "nationalNo": 666,
+                    "slug": "vivillon-icy-snow",
+                    "name": "Vivillon (Icy Snow Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to northern Canada, Finland, or the far north of Russia at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1072]
+                    }
+                },
+                {
+                    "no": 91073,
+                    "nationalNo": 666,
+                    "slug": "vivillon-polar",
+                    "name": "Vivillon (Polar Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Alaska, most of Canada, or the northeastern United States at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1073]
+                    }
+                },
+                {
+                    "no": 91074,
+                    "nationalNo": 666,
+                    "slug": "vivillon-tundra",
+                    "name": "Vivillon (Tundra Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Iceland, Norway, or Hokkaido at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1074]
+                    }
+                },
+                {
+                    "no": 91075,
+                    "nationalNo": 666,
+                    "slug": "vivillon-continental",
+                    "name": "Vivillon (Continental Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Germany, Poland, South Korea, or central China at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1075]
+                    }
+                },
+                {
+                    "no": 91076,
+                    "nationalNo": 666,
+                    "slug": "vivillon-garden",
+                    "name": "Vivillon (Garden Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to the United Kingdom, Ireland, or New Zealand at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1076]
+                    }
+                },
+                {
+                    "no": 91077,
+                    "nationalNo": 666,
+                    "slug": "vivillon-elegant",
+                    "name": "Vivillon (Elegant Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to most of Japan at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1077]
+                    }
+                },
+                {
+                    "no": 91078,
+                    "nationalNo": 666,
+                    "slug": "vivillon-modern",
+                    "name": "Vivillon (Modern Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to the central or southeastern United States at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1078]
+                    }
+                },
+                {
+                    "no": 91079,
+                    "nationalNo": 666,
+                    "slug": "vivillon-marine",
+                    "name": "Vivillon (Marine Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Spain, Portugal, southern Italy, or Chile at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1079]
+                    }
+                },
+                {
+                    "no": 91080,
+                    "nationalNo": 666,
+                    "slug": "vivillon-archipelago",
+                    "name": "Vivillon (Archipelago Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Puerto Rico, Haiti, or the Dominican Republic at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1080]
+                    }
+                },
+                {
+                    "no": 91081,
+                    "nationalNo": 666,
+                    "slug": "vivillon-high-plains",
+                    "name": "Vivillon (High Plains Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to the western United States or northern Mexico at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1081]
+                    }
+                },
+                {
+                    "no": 91082,
+                    "nationalNo": 666,
+                    "slug": "vivillon-sandstorm",
+                    "name": "Vivillon (Sandstorm Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Saudi Arabia or the United Arab Emirates at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1082]
+                    }
+                },
+                {
+                    "no": 91083,
+                    "nationalNo": 666,
+                    "slug": "vivillon-river",
+                    "name": "Vivillon (River Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to most of Australia or South Africa at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1083]
+                    }
+                },
+                {
+                    "no": 91084,
+                    "nationalNo": 666,
+                    "slug": "vivillon-monsoon",
+                    "name": "Vivillon (Monsoon Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to India, Hong Kong, Taiwan, or Okinawa at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1084]
+                    }
+                },
+                {
+                    "no": 91085,
+                    "nationalNo": 666,
+                    "slug": "vivillon-savanna",
+                    "name": "Vivillon (Savanna Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to most of Brazil, Bolivia, Paraguay, or Uruguay at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1085]
+                    }
+                },
+                {
+                    "no": 91086,
+                    "nationalNo": 666,
+                    "slug": "vivillon-sun",
+                    "name": "Vivillon (Sun Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to southern Mexico, Guatemala, or Honduras at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1086]
+                    }
+                },
+                {
+                    "no": 91087,
+                    "nationalNo": 666,
+                    "slug": "vivillon-ocean",
+                    "name": "Vivillon (Ocean Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Hawaii or Réunion at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1087]
+                    }
+                },
+                {
+                    "no": 91088,
+                    "nationalNo": 666,
+                    "slug": "vivillon-jungle",
+                    "name": "Vivillon (Jungle Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "region",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Spewpa at level 12",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Only from a 3DS set to Malaysia, Singapore, Colombia, or Costa Rica at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.",
+                    "from": {
+                        "x": [1088]
+                    }
+                },
+                {
+                    "no": 91089,
+                    "nationalNo": 666,
+                    "slug": "vivillon-fancy",
+                    "name": "Vivillon (Fancy Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 12,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2014",
+                            "how": "Given out online in July, after 100 million trades on the GTS"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1089]
+                    }
+                },
+                {
+                    "no": 91090,
+                    "nationalNo": 666,
+                    "slug": "vivillon-poke-ball",
+                    "name": "Vivillon (Poké Ball Pattern)",
+                    "species": "Vivillon",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Shield Dust", "Compound Eyes"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 12,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2014",
+                            "how": "Given out in Pokémon Centers and online from June to September"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1090]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "Other forms, Kalos to Alola",
+            "pokemon": [
+                {
+                    "no": 91103,
+                    "nationalNo": 668,
+                    "slug": "pyroar-female",
+                    "name": "Pyroar (Female)",
+                    "species": "Pyroar",
+                    "types": ["fire", "normal"],
+                    "abilities": ["Rivalry", "Unnerve"],
+                    "hiddenAbility": "Moxie",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Litleo at level 35",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1103]
+                    }
+                },
+                {
+                    "no": 91091,
+                    "nationalNo": 669,
+                    "slug": "flabebe-yellow",
+                    "name": "Flabébé (Yellow Flower)",
+                    "species": "Flabébé",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Yellow flowers"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Yellow flowers"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1091]
+                    }
+                },
+                {
+                    "no": 91092,
+                    "nationalNo": 669,
+                    "slug": "flabebe-orange",
+                    "name": "Flabébé (Orange Flower)",
+                    "species": "Flabébé",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Red or yellow flowers"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Yellow or purple flowers"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1092]
+                    }
+                },
+                {
+                    "no": 91093,
+                    "nationalNo": 669,
+                    "slug": "flabebe-blue",
+                    "name": "Flabébé (Blue Flower)",
+                    "species": "Flabébé",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 7",
+                            "how": "Purple flowers"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1093]
+                    }
+                },
+                {
+                    "no": 91094,
+                    "nationalNo": 669,
+                    "slug": "flabebe-white",
+                    "name": "Flabébé (White Flower)",
+                    "species": "Flabébé",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Red or yellow flowers"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Yellow or purple flowers"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1094]
+                    }
+                },
+                {
+                    "no": 91095,
+                    "nationalNo": 670,
+                    "slug": "floette-yellow",
+                    "name": "Floette (Yellow Flower)",
+                    "species": "Floette",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Flabébé (Yellow Flower) at level 19",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1095]
+                    }
+                },
+                {
+                    "no": 91096,
+                    "nationalNo": 670,
+                    "slug": "floette-orange",
+                    "name": "Floette (Orange Flower)",
+                    "species": "Floette",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Flabébé (Orange Flower) at level 19",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1096]
+                    }
+                },
+                {
+                    "no": 91097,
+                    "nationalNo": 670,
+                    "slug": "floette-blue",
+                    "name": "Floette (Blue Flower)",
+                    "species": "Floette",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Flabébé (Blue Flower) at level 19",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1097]
+                    }
+                },
+                {
+                    "no": 91098,
+                    "nationalNo": 670,
+                    "slug": "floette-white",
+                    "name": "Floette (White Flower)",
+                    "species": "Floette",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Flabébé (White Flower) at level 19",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1098]
+                    }
+                },
+                {
+                    "no": 91099,
+                    "nationalNo": 671,
+                    "slug": "florges-yellow",
+                    "name": "Florges (Yellow Flower)",
+                    "species": "Florges",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Floette (Yellow Flower) with a Shiny Stone",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1099]
+                    }
+                },
+                {
+                    "no": 91100,
+                    "nationalNo": 671,
+                    "slug": "florges-orange",
+                    "name": "Florges (Orange Flower)",
+                    "species": "Florges",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Floette (Orange Flower) with a Shiny Stone",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1100]
+                    }
+                },
+                {
+                    "no": 91101,
+                    "nationalNo": 671,
+                    "slug": "florges-blue",
+                    "name": "Florges (Blue Flower)",
+                    "species": "Florges",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Floette (Blue Flower) with a Shiny Stone",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1101]
+                    }
+                },
+                {
+                    "no": 91102,
+                    "nationalNo": 671,
+                    "slug": "florges-white",
+                    "name": "Florges (White Flower)",
+                    "species": "Florges",
+                    "types": ["fairy"],
+                    "abilities": ["Flower Veil"],
+                    "hiddenAbility": "Symbiosis",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Floette (White Flower) with a Shiny Stone",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1102]
+                    }
+                },
+                {
+                    "no": 91104,
+                    "nationalNo": 678,
+                    "slug": "meowstic-female",
+                    "name": "Meowstic (Female)",
+                    "species": "Meowstic",
+                    "types": ["psychic"],
+                    "abilities": ["Keen Eye", "Infiltrator"],
+                    "hiddenAbility": "Competitive",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Espurr at level 25",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1104]
+                    }
+                },
+                {
+                    "no": 91105,
+                    "nationalNo": 710,
+                    "slug": "pumpkaboo-small",
+                    "name": "Pumpkaboo (Small Size)",
+                    "species": "Pumpkaboo",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Rough terrain"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1105]
+                    }
+                },
+                {
+                    "no": 91106,
+                    "nationalNo": 710,
+                    "slug": "pumpkaboo-large",
+                    "name": "Pumpkaboo (Large Size)",
+                    "species": "Pumpkaboo",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Rough terrain"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1106]
+                    }
+                },
+                {
+                    "no": 91107,
+                    "nationalNo": 710,
+                    "slug": "pumpkaboo-super",
+                    "name": "Pumpkaboo (Super Size)",
+                    "species": "Pumpkaboo",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Rough terrain"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "x": [1107]
+                    }
+                },
+                {
+                    "no": 91108,
+                    "nationalNo": 711,
+                    "slug": "gourgeist-small",
+                    "name": "Gourgeist (Small Size)",
+                    "species": "Gourgeist",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Pumpkaboo (Small Size) by trading it",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1108]
+                    }
+                },
+                {
+                    "no": 91109,
+                    "nationalNo": 711,
+                    "slug": "gourgeist-large",
+                    "name": "Gourgeist (Large Size)",
+                    "species": "Gourgeist",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Pumpkaboo (Large Size) by trading it",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1109]
+                    }
+                },
+                {
+                    "no": 91110,
+                    "nationalNo": 711,
+                    "slug": "gourgeist-super",
+                    "name": "Gourgeist (Super Size)",
+                    "species": "Gourgeist",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Pickup", "Frisk"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Pumpkaboo (Super Size) by trading it",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null,
+                    "from": {
+                        "x": [1110]
+                    }
+                },
+                {
+                    "no": 111050,
+                    "nationalNo": 718,
+                    "slug": "zygarde-10",
+                    "name": "Zygarde (10% Forme)",
+                    "species": "Zygarde",
+                    "formGeneration": 7,
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Aura Break"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Assembled from 10 Zygarde Cells"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "sun": [1050],
+                        "ultra-sun": [1120]
+                    }
+                },
+                {
+                    "no": 111046,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pom-pom",
+                    "name": "Oricorio (Pom-Pom Style)",
+                    "species": "Oricorio",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Melemele Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Yellow Nectar gives any Oricorio this form.",
+                    "from": {
+                        "sun": [1046],
+                        "ultra-sun": [1116]
+                    }
+                },
+                {
+                    "no": 111047,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pau",
+                    "name": "Oricorio (Pa'u Style)",
+                    "species": "Oricorio",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Pink Nectar gives any Oricorio this form.",
+                    "from": {
+                        "sun": [1047],
+                        "ultra-sun": [1117]
+                    }
+                },
+                {
+                    "no": 111048,
+                    "nationalNo": 741,
+                    "slug": "oricorio-sensu",
+                    "name": "Oricorio (Sensu Style)",
+                    "species": "Oricorio",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Poni Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Purple Nectar gives any Oricorio this form.",
+                    "from": {
+                        "sun": [1048],
+                        "ultra-sun": [1118]
+                    }
+                },
+                {
+                    "no": 111049,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-midnight",
+                    "name": "Lycanroc (Midnight Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Keen Eye", "Vital Spirit"],
+                    "hiddenAbility": "No Guard",
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Rockruff at level 25 at night in Moon",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vast Poni Canyon",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "sun": [1049],
+                        "ultra-sun": [1119]
+                    }
+                },
+                {
+                    "no": 121121,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-dusk",
+                    "name": "Lycanroc (Dusk Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Tough Claws"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Nintendo gave out this Rockruff online from November 2017 to January 2018.",
+                    "from": {
+                        "ultra-sun": [1121]
                     }
                 }
             ]
@@ -27593,30 +29527,6 @@
                     "note": "The Nintendo Switch version gives the ticket after the Hall of Fame.",
                     "from": {
                         "firered": [1017]
-                    }
-                },
-                {
-                    "no": 41018,
-                    "nationalNo": 386,
-                    "slug": "deoxys-attack",
-                    "name": "Deoxys",
-                    "types": ["psychic"],
-                    "abilities": ["Pressure"],
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 30,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Birth Island",
-                            "how": "Requires the Aurora Ticket (only one)"
-                        }
-                    ],
-                    "note": "Every Deoxys has its Attack Forme in FireRed and its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame.",
-                    "from": {
-                        "firered": [1018]
                     }
                 },
                 {

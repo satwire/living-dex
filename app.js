@@ -15,6 +15,7 @@ const SOURCE = {
   pick: () => 'Pick one, trade for the other',
   single: (p) => `Only one in ${gameName(gameOf(p))}, trade for the rest`,
   choice: () => 'Pick one of three',
+  region: () => 'Set by the region of the 3DS, trade for the rest',
   trade: (p) => `Trade from ${versions(p)}`,
   only: (p) => `Only in ${versions(p)}`,
   ranger: () => 'Egg from Pokémon Ranger',
@@ -121,6 +122,8 @@ const encounter = (p) =>
     gift: `Gift, Lv. ${p.level}`,
     wild: `Wild encounter${p.level ? `, Lv. ${p.level}` : ''}`,
     fossil: `Revived fossil, Lv. ${p.level}`,
+    evolution: 'Evolution',
+    change: 'Form change',
     form: 'Alolan form',
   })[p.kind];
 /** How to get it in a few words. */
@@ -783,7 +786,7 @@ function sizeCrosses() {
 
 /** One line on how to get it. */
 function summary(p) {
-  if (isExtra(p) && p.kind !== 'form')
+  if (isExtra(p) && p.kind !== 'form' && p.locations.length)
     return `${encounter(p)}, ${p.locations[0].where}`;
   if (['trade', 'only', 'ranger'].includes(p.source)) return sourceText(p);
   if (p.evolution) return p.evolution;

@@ -4759,7 +4759,7 @@
             "locations": [
                 {
                     "where": "Undella Bay",
-                    "how": "Static encounter"
+                    "how": "On Mondays (Black 2 only)"
                 },
                 {
                     "where": "Humilau City",
@@ -9765,6 +9765,549 @@
                         }
                     ],
                     "note": "A worker there gives one random fossil a day."
+                }
+            ]
+        },
+        {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1201,
+                    "nationalNo": 521,
+                    "slug": "unfezant-female",
+                    "name": "Unfezant (Female)",
+                    "species": "Unfezant",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Big Pecks", "Super Luck"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Tranquill at level 32",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 12",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Rustling grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1202,
+                    "nationalNo": 550,
+                    "slug": "basculin-blue-striped",
+                    "name": "Basculin (Blue-Striped Form)",
+                    "species": "Basculin",
+                    "types": ["water"],
+                    "abilities": ["Rock Head", "Adaptability"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Aspertia City",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Floccesy Ranch",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 19",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 20",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Village Bridge",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Relic Passage",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 23",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Striaton City",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Clay Tunnel",
+                            "how": "Surfing in rippling water (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        },
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Fishing in rippling water with the Super Rod (Black 2), Surfing (White 2)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1203,
+                    "nationalNo": 585,
+                    "slug": "deerling-summer",
+                    "name": "Deerling (Summer Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "Dark grass in summer"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Dark grass in summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1204,
+                    "nationalNo": 585,
+                    "slug": "deerling-autumn",
+                    "name": "Deerling (Autumn Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "Dark grass in autumn"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Dark grass in autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1205,
+                    "nationalNo": 585,
+                    "slug": "deerling-winter",
+                    "name": "Deerling (Winter Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "Dark grass in winter"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Dark grass in winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1206,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-summer",
+                    "name": "Sawsbuck (Summer Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1207,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-autumn",
+                    "name": "Sawsbuck (Autumn Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1208,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-winter",
+                    "name": "Sawsbuck (Winter Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1209,
+                    "nationalNo": 592,
+                    "slug": "frillish-female",
+                    "name": "Frillish (Female)",
+                    "species": "Frillish",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Undella Bay",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Virbank City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Seaside Cave",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1210,
+                    "nationalNo": 593,
+                    "slug": "jellicent-female",
+                    "name": "Jellicent (Female)",
+                    "species": "Jellicent",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Frillish at level 40",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Undella Bay",
+                            "how": "On Thursdays (White 2 only)"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Seaside Cave",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Virbank City",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing in rippling water"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1211,
+                    "nationalNo": 641,
+                    "slug": "tornadus-therian",
+                    "name": "Tornadus (Therian Forme)",
+                    "species": "Tornadus",
+                    "types": ["flying"],
+                    "abilities": ["Regenerator"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After collecting 400 Dream Orbs"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it."
+                },
+                {
+                    "no": 1212,
+                    "nationalNo": 642,
+                    "slug": "thundurus-therian",
+                    "name": "Thundurus (Therian Forme)",
+                    "species": "Thundurus",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Volt Absorb"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After catching Tornadus"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it."
+                },
+                {
+                    "no": 1213,
+                    "nationalNo": 645,
+                    "slug": "landorus-therian",
+                    "name": "Landorus (Therian Forme)",
+                    "species": "Landorus",
+                    "types": ["ground", "flying"],
+                    "abilities": ["Intimidate"],
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "After catching Thundurus"
+                        }
+                    ],
+                    "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it."
+                },
+                {
+                    "no": 1214,
+                    "nationalNo": 647,
+                    "slug": "keldeo-resolute",
+                    "name": "Keldeo (Resolute Form)",
+                    "species": "Keldeo",
+                    "types": ["water", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Let Keldeo learn Secret Sword at the rock in the Pledge Grove"
+                        }
+                    ],
+                    "note": "Keldeo itself needed a Nintendo event in 2012 and 2013."
                 }
             ]
         },

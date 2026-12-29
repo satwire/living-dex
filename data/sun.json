@@ -2738,12 +2738,12 @@
             "hiddenAbility": "Steadfast",
             "source": "sun",
             "tradeFrom": [],
-            "evolution": "Evolve Rockruff at level 25 during the day in Sun or at night in Moon",
+            "evolution": "Evolve Rockruff at level 25 during the day in Sun",
             "tradeEvolution": false,
             "locations": [
                 {
                     "where": "Vast Poni Canyon",
-                    "how": ""
+                    "how": "During the day"
                 }
             ],
             "note": null
@@ -4881,7 +4881,7 @@
             "locations": [
                 {
                     "where": "Route 16",
-                    "how": "Assembled from at least 10 Zygarde Cells"
+                    "how": "Assembled from at least 50 Zygarde Cells"
                 }
             ],
             "note": null
@@ -5967,7 +5967,7 @@
         {
             "no": 260,
             "nationalNo": 422,
-            "slug": "shellos",
+            "slug": "shellos-east",
             "name": "Shellos",
             "types": ["water"],
             "abilities": ["Sticky Hold", "Storm Drain"],
@@ -5987,7 +5987,7 @@
         {
             "no": 261,
             "nationalNo": 423,
-            "slug": "gastrodon",
+            "slug": "gastrodon-east",
             "name": "Gastrodon",
             "types": ["water", "ground"],
             "abilities": ["Sticky Hold", "Storm Drain"],
@@ -6856,6 +6856,123 @@
         }
     ],
     "extraBoxes": [
+        {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1046,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pom-pom",
+                    "name": "Oricorio (Pom-Pom Style)",
+                    "species": "Oricorio",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Melemele Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Yellow Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1047,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pau",
+                    "name": "Oricorio (Pa'u Style)",
+                    "species": "Oricorio",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Pink Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 741,
+                    "slug": "oricorio-sensu",
+                    "name": "Oricorio (Sensu Style)",
+                    "species": "Oricorio",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Poni Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Purple Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-midnight",
+                    "name": "Lycanroc (Midnight Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Keen Eye", "Vital Spirit"],
+                    "hiddenAbility": "No Guard",
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Rockruff at level 25 at night in Moon",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vast Poni Canyon",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 718,
+                    "slug": "zygarde-10",
+                    "name": "Zygarde (10% Forme)",
+                    "species": "Zygarde",
+                    "formGeneration": 7,
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Aura Break"],
+                    "source": "sun",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Assembled from 10 Zygarde Cells"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
         {
             "title": "Special Pikachu and Greninja",
             "pokemon": [
