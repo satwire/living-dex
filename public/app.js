@@ -340,8 +340,9 @@ function setExtras(on) {
   $('extras').setAttribute('aria-pressed', on);
   for (const box of $('boxes').children)
     box.hidden = !on && isExtra(state.boxes[box.dataset.box][0]);
-  // Yellow never has other generations and Black only in the extra boxes
-  $('dim').hidden = !shown().some(otherGen);
+  // Black only has other generations in the extra boxes and Yellow has none
+  $('dim').disabled = !shown().some(otherGen);
+  $('dim').hidden = !allPokemon().some(otherGen);
   if (!on && isExtra(byNo(state.selected))) select(1);
   if (state.view === 'list') renderList();
   else highlight();
