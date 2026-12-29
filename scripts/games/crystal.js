@@ -342,6 +342,8 @@ export default {
   pokedex: 'original-johto',
   partners: ['gold', 'silver'],
   starters: ['chikorita', 'cyndaquil', 'totodile'],
+  // Versions with the starters that are not picked
+  starterTrades: ['gold', 'silver'],
   leaveOut: LEAVE_OUT,
   // Box size of Crystal's own PC
   box: { columns: 5, rows: 4 },

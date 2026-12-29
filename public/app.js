@@ -5,10 +5,13 @@ const $ = (id) => document.getElementById(id);
 
 // Constants
 const GAME = location.pathname.split('/')[1];
+// Bank holds the Pokémon of every game
+const BANK = GAME === 'bank';
 // Ways to get a Pokémon that the game does not simply have
 const SOURCE = {
   starter: () => 'Starter: pick one, trade for the rest',
   pick: () => 'Pick one, trade for the other',
+  single: (p) => `Only one in ${gameName(gameOf(p))}, trade for the rest`,
   choice: () => 'Pick one of three',
   trade: (p) => `Trade from ${versions(p)}`,
   only: (p) => `Only in ${versions(p)}`,
@@ -45,7 +48,8 @@ const FILTERS = {
   },
   trade: {
     label: 'Missing, needs a trade',
-    test: (p) => p.source === 'trade' && !state.caught.has(p.no),
+    test: (p) =>
+      p.source !== 'only' && p.tradeFrom.length && !state.caught.has(p.no),
   },
   only: {
     label: 'Missing, in one game only',
@@ -56,9 +60,10 @@ const FILTERS = {
 // Current state
 const state = {
   dex: null,
-  maps: [],
+  maps: {}, // by game
   boxes: [],
   caught: new Set(),
+  filled: new Map(), // games that fill a slot in Bank
   selected: 1,
   view: 'box',
   filter: 'all',
@@ -95,6 +100,12 @@ const boxTitle = (i) => {
   const extra = extraBoxes[i - (state.boxes.length - extraBoxes.length)];
   return extra?.title ?? state.boxes[i][0].part;
 };
+/** Game that the details of a Pokémon are from. */
+const gameOf = (p) => (BANK ? Object.keys(p.from)[0] : GAME);
+/** Name of a game like "Black and White". */
+const gameName = (game) => (BANK ? state.dex.games[game] : state.dex.name);
+/** Maps of the game that it is from. */
+const mapsFor = (p) => state.maps[gameOf(p)];
 /** Number in the game's own dex. */
 const dexNo = (p) => p.number ?? p.no;
 /** Kind of encounter in words. */
@@ -105,10 +116,11 @@ const encounter = (p) =>
     gift: `Gift, Lv. ${p.level}`,
     wild: `Wild encounter${p.level ? `, Lv. ${p.level}` : ''}`,
     fossil: `Revived fossil, Lv. ${p.level}`,
+    form: 'Alolan form',
   })[p.kind];
 /** How to get it in a few words. */
 const sourceText = (p) =>
-  SOURCE[p.source]?.(p) ?? `Available in ${state.dex.name}`;
+  SOURCE[p.source]?.(p) ?? `Available in ${gameName(gameOf(p))}`;
 /** Whether it is an Alolan form. */
 const isAlolan = (p) => p.slug.endsWith('-alola');
 /** Generation that it or its form comes from. */
@@ -118,6 +130,7 @@ const generation = (p) =>
     : GENERATIONS.find((g) => (isAlolan(p) ? 722 : p.nationalNo) <= g.last);
 /** Generation of a Pokémon that is not from the game's own or null. */
 const otherGen = (p) => {
+  if (BANK) return null;
   const gen = generation(p);
   return GENERATIONS.indexOf(gen) + 1 === state.dex.generation ? null : gen;
 };
@@ -143,17 +156,17 @@ const genMark = (p) => {
 };
 /** Initials of each version, other game, or event that it needs. */
 const needMark = (p) => {
-  const needs = {
-    trade: p.tradeFrom,
-    only: p.tradeFrom,
-    ranger: ['ranger'],
-    'pokemon-ranch': ['pokemon-ranch'],
-    'dream-world': ['dream-world'],
-    'dream-radar': ['dream-radar'],
-    'special-demo': ['special-demo'],
-    event: ['event'],
-  }[p.source];
-  return needs
+  // Pairs of games have every starter and do not need a trade
+  const needs =
+    {
+      ranger: ['ranger'],
+      'pokemon-ranch': ['pokemon-ranch'],
+      'dream-world': ['dream-world'],
+      'dream-radar': ['dream-radar'],
+      'special-demo': ['special-demo'],
+      event: ['event'],
+    }[p.source] ?? p.tradeFrom;
+  return needs.length
     ? el(
         'span',
         { class: 'tag', title: sourceText(p) },
@@ -166,6 +179,8 @@ const needMark = (p) => {
 /** List like "Gluttony, Hustle, or Thick Fat". */
 const either = (list) =>
   new Intl.ListFormat('en-US', { type: 'disjunction' }).format(list);
+/** List like "Platinum and Black". */
+const all = (list) => new Intl.ListFormat('en-US').format(list);
 const pad = (no) => String(no).padStart(3, '0');
 /** Box sprite cropped to its artwork by style.css. */
 const sprite = (p, props = {}) =>
@@ -259,6 +274,7 @@ function apply(numbers, caught) {
 /** Mark or unmark one Pokémon. */
 function toggle(no) {
   const p = byNo(no);
+  if (state.filled.has(no)) return say(filledText(p));
   const caught = !state.caught.has(no);
   let message = caught
     ? `${p.name} is in Box ${boxOf(no) + 1}.`
@@ -273,6 +289,10 @@ function toggle(no) {
   }
   setCaught([no], caught, { message });
 }
+
+/** Why a Pokémon stays in Bank. */
+const filledText = (p) =>
+  `${p.name} is caught in ${all(state.filled.get(p.no).map(gameName))} and can only be taken out there.`;
 
 /** Message at the bottom with undo if given. */
 function say(text, undo = null) {
@@ -423,7 +443,8 @@ const wikiLink = (page, name, text = name) =>
   );
 /** Place with a link if it has a page. */
 const placeLink = (where, text = where) => {
-  const page = pageOf(where, GAME, state.maps);
+  const p = byNo(state.selected);
+  const page = pageOf(where, gameOf(p), mapsFor(p));
   return page ? wikiLink(page, where, text) : text;
 };
 /** Linked list like "Routes 1, 2, and 25, Viridian Forest". */
@@ -492,10 +513,15 @@ function renderInfo() {
         {},
         isExtra(p)
           ? row('Encounter', encounter(p))
-          : row(
-              `${p.part ?? state.dex.dex} / National No.`,
-              `${pad(dexNo(p))} / ${pad(p.nationalNo)}`,
-            ),
+          : BANK
+            ? row('National No.', pad(p.no))
+            : row(
+                `${p.part ?? state.dex.dex} / National No.`,
+                `${pad(dexNo(p))} / ${pad(p.nationalNo)}`,
+              ),
+        BANK
+          ? row('Filled by', either(Object.keys(p.from).map(gameName)))
+          : null,
         row(
           'Introduced in',
           `${generation(p).name}${isAlolan(p) ? ', as a regional form' : p.formGeneration ? ', as a new form' : ''}`,
@@ -537,7 +563,7 @@ function outlinesOf({ places, inside, groups }, p) {
 }
 
 /** Maps with a place of the Pokémon. */
-const mapsOf = (p) => state.maps.filter((map) => outlinesOf(map, p).length);
+const mapsOf = (p) => mapsFor(p).filter((map) => outlinesOf(map, p).length);
 
 /** Mark with its lines inside so that neighbors only touch. */
 function mark(outline) {
@@ -617,9 +643,12 @@ function renderSmallMap() {
   $('info').classList.toggle('with-map', !view.hidden);
   if (view.hidden) return;
   // Pictures stay so that only the marks change
-  if (!view.children.length)
-    view.append(...state.maps.map((map) => drawMap(map, p)));
-  state.maps.forEach((map, i) => {
+  if (view.dataset.game !== gameOf(p)) {
+    view.dataset.game = gameOf(p);
+    view.replaceChildren(...mapsFor(p).map((map) => drawMap(map, p)));
+    fitSmallMap();
+  }
+  mapsFor(p).forEach((map, i) => {
     const outlines = outlinesOf(map, p);
     const region = view.children[i];
     region.classList.toggle('empty', !outlines.length);
@@ -629,12 +658,13 @@ function renderSmallMap() {
 
 /** Fit the small maps into the panel. */
 function fitSmallMap() {
+  const maps = mapsFor(byNo(state.selected));
   const height = Math.min(230, window.innerHeight * 0.21);
   // Rows of the same length
   const best = largest(
-    state.maps
-      .map((_, i) => gridOf(state.maps, i + 1))
-      .filter(({ across }) => state.maps.length % across === 0)
+    maps
+      .map((_, i) => gridOf(maps, i + 1))
+      .filter(({ across }) => maps.length % across === 0)
       .map((grid) => ({
         ...grid,
         // Without the lines around the maps
@@ -761,7 +791,8 @@ function sizeCrosses() {
 
 /** One line on how to get it. */
 function summary(p) {
-  if (isExtra(p)) return `${encounter(p)}, ${p.locations[0].where}`;
+  if (isExtra(p) && p.kind !== 'form')
+    return `${encounter(p)}, ${p.locations[0].where}`;
   if (['trade', 'only', 'ranger'].includes(p.source)) return sourceText(p);
   if (p.evolution) return p.evolution;
   const [{ where, how }] = p.locations;
@@ -771,9 +802,12 @@ function summary(p) {
 // Search
 
 // Phones have no keys to type a name
-const HINT = matchMedia('(pointer: coarse), (max-width: 560px)').matches
-  ? 'Tap a Pokémon to mark it as caught.'
-  : 'Click a Pokémon to mark it as caught, or type a name to find it.';
+const PHONE = matchMedia('(pointer: coarse), (max-width: 560px)').matches;
+const HINT = BANK
+  ? `Bank fills itself from the games. ${PHONE ? 'Tap' : 'Click'} a Pokémon to add it by hand.`
+  : PHONE
+    ? 'Tap a Pokémon to mark it as caught.'
+    : 'Click a Pokémon to mark it as caught, or type a name to find it.';
 const TYPING_PAUSE = 1500; // ms until the next letter starts a new search
 let lastTyped = 0;
 
@@ -948,8 +982,13 @@ function fillBox(i) {
   const list = state.boxes[i];
   const { have, goal } = tally(list);
   const fill = have !== goal;
+  const free = list.filter((p) => !state.filled.has(p.no));
+  if (!free.length)
+    return say(
+      `Box ${i + 1} is filled by the games and can only be emptied there.`,
+    );
   setCaught(
-    list.map((p) => p.no),
+    free.map((p) => p.no),
     fill,
     { message: `Box ${i + 1} ${fill ? 'filled' : 'emptied'}.`, undoable: true },
   );
@@ -1095,6 +1134,11 @@ function listen() {
       $('map').close();
   });
 
+  // Back can bring Bank back with old marks from the games
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted && BANK) location.reload();
+  });
+
   // Clicks reset the search (Enter and Space send one with detail 0)
   document.addEventListener('click', (e) => e.detail && clearSearch(), true);
 
@@ -1160,6 +1204,29 @@ function listen() {
 
 // Start
 
+/** Caught numbers of a game. */
+const caughtIn = async (game) =>
+  new Set((await getJson(`/api/${game}/caught`)).caught);
+/** Results of an async function for each game. */
+const byGame = async (games, fn) =>
+  Object.fromEntries(
+    await Promise.all(games.map(async (game) => [game, await fn(game)])),
+  );
+
+/** Mark the Pokémon in Bank that are caught in the games. */
+function fillFromGames(caught) {
+  for (const p of [state.dex, ...state.dex.extraBoxes].flatMap(
+    (box) => box.pokemon,
+  )) {
+    const games = Object.keys(p.from).filter((game) =>
+      p.from[game].some((no) => caught[game].has(no)),
+    );
+    if (!games.length) continue;
+    state.filled.set(p.no, games);
+    state.caught.add(p.no);
+  }
+}
+
 /** JSON from the API. */
 async function getJson(url) {
   const res = await fetch(url);
@@ -1168,21 +1235,24 @@ async function getJson(url) {
 }
 
 try {
-  const [dex, { caught }, { default: maps }] = await Promise.all([
-    getJson(`/api/${GAME}/dex`),
-    getJson(`/api/${GAME}/caught`),
-    import(`./maps/${GAME}.js`),
+  const dex = await getJson(`/api/${GAME}/dex`);
+  const games = BANK ? Object.keys(dex.games) : [GAME];
+  const [own, caught, maps] = await Promise.all([
+    caughtIn(GAME),
+    byGame(BANK ? games : [], caughtIn),
+    byGame(games, async (game) => (await import(`./maps/${game}.js`)).default),
   ]);
   state.dex = dex;
   state.maps = maps;
-  state.caught = new Set(caught);
-  $('title').textContent = `${dex.dex} Living Dex`;
+  state.caught = own;
+  $('title').textContent = BANK ? dex.name : `${dex.dex} Living Dex`;
   // Two games can share a region
   document.title = `${dex.dex} Living Dex, ${dex.name}`;
   const icon = $('change-game').firstElementChild;
   icon.classList.add(GAME);
   // Same address as in games.js
   icon.append(el('img', { src: `/sprites/icons/${GAME}.png?v=6`, alt: '' }));
+  if (BANK) fillFromGames(caught);
   const size = dex.box.columns * dex.box.rows;
   // Each part of the dex starts a new box
   const parts = Object.values(Object.groupBy(dex.pokemon, (p) => p.part ?? ''));
@@ -1192,7 +1262,6 @@ try {
   state.boxes.push(...dex.extraBoxes.map((box) => box.pokemon));
   state.mapOpen = localStorage.getItem('map') === 'true';
   sizeCrosses();
-  fitSmallMap();
   renderBoxes();
   renderViewButton();
   renderCaught();

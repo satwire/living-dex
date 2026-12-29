@@ -10,6 +10,11 @@ const FOSSIL_NOTE =
   'Take one fossil from the Mirage Tower. The other one is in the Desert Underpass after the Hall of Fame.';
 const STERN_NOTE =
   'Captain Stern in Slateport swaps the Scanner for one Deep Sea item, a Tooth or a Scale. Get the other one from Ruby or Sapphire.';
+const DEEP_SEA = {
+  source: 'pick',
+  tradeFrom: ['ruby', 'sapphire'],
+  note: STERN_NOTE,
+};
 const REGIS =
   'First open the Sealed Chamber on Route 134, with Wailord first and Relicanth last in your party. That is the reverse of Ruby and Sapphire.';
 
@@ -54,8 +59,8 @@ const SPECIAL = {
     locations: [{ where: 'Route 119', how: 'Fishing in the river' }],
     note: "Only six tiles have Feebas. They move when Dewford Town's trendy phrase changes.",
   },
-  huntail: { note: STERN_NOTE },
-  gorebyss: { note: STERN_NOTE },
+  huntail: DEEP_SEA,
+  gorebyss: DEEP_SEA,
   castform: {
     locations: [
       { where: 'Weather Institute', how: 'Gift, after clearing out Team Aqua' },
@@ -83,6 +88,7 @@ const SPECIAL = {
   },
   latias: {
     source: 'pick',
+    tradeFrom: ['sapphire'],
     locations: [
       {
         where: 'Roaming Hoenn',
@@ -93,6 +99,7 @@ const SPECIAL = {
   },
   latios: {
     source: 'pick',
+    tradeFrom: ['ruby'],
     locations: [
       {
         where: 'Roaming Hoenn',
@@ -255,6 +262,8 @@ export default {
   pokedex: 'hoenn',
   partners: ['ruby', 'sapphire'],
   starters: ['treecko', 'torchic', 'mudkip'],
+  // Versions with the starters that are not picked
+  starterTrades: ['ruby', 'sapphire'],
   special: SPECIAL,
   extraBoxes: EXTRA_BOXES,
 };

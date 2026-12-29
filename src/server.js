@@ -10,6 +10,12 @@ if (!DATABASE_URL) throw new Error('DATABASE_URL is not set');
 const BACKUPS = fileURLToPath(new URL('../backups', import.meta.url));
 const HOUR = 60 * 60 * 1000;
 
+/** Dex in data/. */
+const load = async (game) =>
+  JSON.parse(
+    await readFile(new URL(`../data/${game}.json`, import.meta.url), 'utf8'),
+  );
+
 // Games
 const dexes = await Promise.all(
   // Oldest generation first
@@ -26,16 +32,13 @@ const dexes = await Promise.all(
     'omega-ruby',
     'sun',
     'ultra-sun',
-  ].map(async (game) =>
-    JSON.parse(
-      await readFile(new URL(`../data/${game}.json`, import.meta.url), 'utf8'),
-    ),
-  ),
+  ].map(load),
 );
+const bank = await load('bank');
 
 // Server
 const store = await createStore(DATABASE_URL);
-const server = createApp({ dexes, store }).listen(PORT, () =>
+const server = createApp({ dexes, bank, store }).listen(PORT, () =>
   console.log(`Living dex listening on port ${PORT}`),
 );
 

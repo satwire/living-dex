@@ -3,8 +3,16 @@ const gift = (where, how) => ({
   locations: [{ where, how }],
   note: 'The line needs 3, and there is only one here. It is a starter choice in Red and Blue, so the other two take their own saves.',
 });
+const RED_BLUE = ['red', 'blue'];
+/** Evolution of a Pokémon that comes once. */
+const another = (name) => ({
+  source: 'single',
+  tradeFrom: RED_BLUE,
+  note: `Each game has only one ${name}. Trade for another one from Red or Blue.`,
+});
 const dojo = (other) => ({
   source: 'pick',
+  tradeFrom: RED_BLUE,
   locations: [
     {
       where: 'Saffron City',
@@ -15,6 +23,7 @@ const dojo = (other) => ({
 });
 const fossil = (name, line) => ({
   source: 'pick',
+  tradeFrom: RED_BLUE,
   locations: [
     {
       where: 'Mt. Moon',
@@ -33,11 +42,17 @@ const anyWater = (rod) => ({ locations: [{ where: 'Any water', how: rod }] });
 
 const SPECIAL = {
   bulbasaur: gift('Cerulean City', 'Gift, once Pikachu is happy enough'),
+  ivysaur: another('Bulbasaur'),
+  venusaur: another('Bulbasaur'),
   charmander: gift('Route 24', 'Gift from a trainer past Nugget Bridge'),
+  charmeleon: another('Charmander'),
+  charizard: another('Charmander'),
   squirtle: gift(
     'Vermilion City',
     'Gift from Officer Jenny, after the Thunder Badge',
   ),
+  wartortle: another('Squirtle'),
+  blastoise: another('Squirtle'),
   pikachu: {
     locations: [{ where: 'Pallet Town', how: 'Starter from Professor Oak' }],
     note: 'It refuses the Thunder Stone, so Raichu has to come from Red or Blue.',
@@ -60,6 +75,8 @@ const SPECIAL = {
     ),
   },
   'mr-mime': {
+    source: 'single',
+    tradeFrom: RED_BLUE,
     locations: [{ where: 'Route 2', how: 'Trade a Clefairy for Miles' }],
     note: 'There is only one. For a second, trade an Abra for Marcel on Route 2 in Red or Blue.',
   },
@@ -81,11 +98,14 @@ const SPECIAL = {
     ],
     note: 'The family needs 4, and each game has only one. The other three take their own saves.',
   },
+  vaporeon: another('Eevee'),
+  jolteon: another('Eevee'),
+  flareon: another('Eevee'),
   porygon: prize('9,999'),
   omanyte: fossil('Helix', 'Omanyte and Omastar'),
-  omastar: { source: 'pick' },
+  omastar: { source: 'pick', tradeFrom: RED_BLUE },
   kabuto: fossil('Dome', 'Kabuto and Kabutops'),
-  kabutops: { source: 'pick' },
+  kabutops: { source: 'pick', tradeFrom: RED_BLUE },
   aerodactyl: {
     locations: [
       {

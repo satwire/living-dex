@@ -258,9 +258,16 @@ button.plate:active {
 }
 .logo {
     display: block;
+    width: fit-content;
+    margin: 0 auto 26px;
+}
+.logo img {
+    display: block;
     width: auto;
     height: 84px;
-    margin: 0 auto 26px;
+}
+.logo:hover {
+    filter: brightness(1.12);
 }
 .icons {
     display: flex;
@@ -461,7 +468,9 @@ button.plate:active {
     --radius: 6px;
 }
 /* 48x48 icons do not fit in whole pixels */
-#change-game :is(.yellow, .crystal, .x, .omega-ruby, .sun, .ultra-sun) img {
+#change-game
+    :is(.yellow, .crystal, .x, .omega-ruby, .sun, .ultra-sun, .bank)
+    img {
     image-rendering: auto;
 }
 
@@ -1478,8 +1487,10 @@ dd {
         padding: 18px 0;
     }
     .logo {
-        height: 72px;
         margin-bottom: 22px;
+    }
+    .logo img {
+        height: 72px;
     }
     .icons {
         row-gap: 34px;
@@ -1614,8 +1625,10 @@ dd {
         padding: 20px 0;
     }
     .logo {
-        height: 50px;
         margin-bottom: 22px;
+    }
+    .logo img {
+        height: 50px;
     }
     .icons {
         gap: 40px 44px;

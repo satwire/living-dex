@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { LAST, makeBank } from './games/bank.js';
 import black from './games/black.js';
 import black2 from './games/black-2.js';
 import crystal from './games/crystal.js';
@@ -588,7 +589,18 @@ function pairLocations(encounters, config, single) {
 
 // Build
 
-/** Save the dex and the extra boxes of one game or pair. */
+/** Write a file in data/. */
+async function save(dex) {
+  await writeFile(
+    new URL(`../data/${dex.game}.json`, import.meta.url),
+    JSON.stringify(dex, null, 1) + '\n',
+  );
+  console.log(
+    `Wrote ${dex.pokemon.length} Pokémon and ${dex.extraBoxes.flatMap((b) => b.pokemon).length} encounters to data/${dex.game}.json`,
+  );
+}
+
+/** Save the dex and the extra boxes of one game or pair and return them. */
 async function build(config) {
   const {
     game,
@@ -660,8 +672,10 @@ async function build(config) {
     // Games it comes from
     let source = special.source ?? (hasFamily(game) ? game : 'trade');
     let tradeFrom = [];
-    if (starters.includes(root(slug))) source = 'starter';
-    else if (special.tradeFrom) tradeFrom = special.tradeFrom;
+    if (starters.includes(root(slug))) {
+      source = 'starter';
+      tradeFrom = config.starterTrades ?? [];
+    } else if (special.tradeFrom) tradeFrom = special.tradeFrom;
     else if (versions && !special.source) {
       // Fossils of one game keep that for what they evolve into
       const only = special.only ?? overrides[root(slug)]?.only;
@@ -740,13 +754,8 @@ async function build(config) {
     pokemon,
     extraBoxes,
   };
-  await writeFile(
-    new URL(`../data/${game}.json`, import.meta.url),
-    JSON.stringify(out, null, 1) + '\n',
-  );
-  console.log(
-    `Wrote ${pokemon.length} Pokémon and ${extraBoxes.flatMap((b) => b.pokemon).length} encounters to data/${game}.json`,
-  );
+  await save(out);
+  return out;
 }
 
 /** Evolution into each species with where it starts and whether it is a trade. */
@@ -886,18 +895,41 @@ async function buildEncounter(e, config) {
   };
 }
 
-for (const config of [
-  yellow,
-  crystal,
-  emerald,
-  fireRed,
-  platinum,
-  heartGold,
-  black,
-  black2,
-  x,
-  omegaRuby,
-  sun,
-  ultraSun,
-])
-  await build(config);
+const dexes = await mapLimit(
+  [
+    yellow,
+    crystal,
+    emerald,
+    fireRed,
+    platinum,
+    heartGold,
+    black,
+    black2,
+    x,
+    omegaRuby,
+    sun,
+    ultraSun,
+  ],
+  1,
+  build,
+);
+
+// Every species as it is in Gen 7
+const species = await mapLimit(
+  Array.from({ length: LAST }, (_, i) => i + 1),
+  6,
+  async (no) => {
+    const [species, pokemon] = await Promise.all([
+      get(`pokemon-species/${no}`),
+      get(`pokemon/${no}`),
+    ]);
+    return {
+      slug: species.name,
+      name: englishName(species),
+      types: typesIn(7, pokemon),
+      abilities: abilitiesIn(7, pokemon),
+      hiddenAbility: hiddenAbilityIn(7, pokemon),
+    };
+  },
+);
+await save(makeBank(dexes, species));

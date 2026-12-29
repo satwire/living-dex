@@ -20,6 +20,21 @@ const sun = await load('sun');
 const black2 = await load('black-2');
 const omegaRuby = await load('omega-ruby');
 const ultraSun = await load('ultra-sun');
+const bank = await load('bank');
+const GAMES = [
+  yellow,
+  crystal,
+  emerald,
+  fireRed,
+  platinum,
+  heartGold,
+  black,
+  black2,
+  x,
+  omegaRuby,
+  sun,
+  ultraSun,
+];
 
 // Boxes that needed a Nintendo event
 const EVENT_BOXES = [
@@ -124,6 +139,43 @@ test('Emerald: only the missing families and Jirachi need a trade, from the righ
     Lunatone: 'sapphire',
     Jirachi: 'ruby,sapphire',
   }));
+
+test('Yellow, Crystal, and Emerald: the ones that one save cannot have need a trade too', () => {
+  const others = (dex) =>
+    Object.fromEntries(
+      dex.pokemon
+        .filter((p) => p.source !== 'trade' && p.tradeFrom.length)
+        .map((p) => [p.name, p.tradeFrom.join()]),
+    );
+  const from = (versions, names) =>
+    Object.fromEntries(names.split(' ').map((name) => [name, versions]));
+  assert.deepEqual(others(yellow), {
+    ...from(
+      'red,blue',
+      'Ivysaur Venusaur Charmeleon Charizard Wartortle Blastoise Hitmonlee Hitmonchan',
+    ),
+    'Mr. Mime': 'red,blue',
+    ...from(
+      'red,blue',
+      'Vaporeon Jolteon Flareon Omanyte Omastar Kabuto Kabutops',
+    ),
+  });
+  assert.deepEqual(
+    others(crystal),
+    from(
+      'gold,silver',
+      'Chikorita Bayleef Meganium Cyndaquil Quilava Typhlosion Totodile Croconaw Feraligatr',
+    ),
+  );
+  assert.deepEqual(others(emerald), {
+    ...from(
+      'ruby,sapphire',
+      'Treecko Grovyle Sceptile Torchic Combusken Blaziken Mudkip Marshtomp Swampert Huntail Gorebyss',
+    ),
+    Latias: 'sapphire',
+    Latios: 'ruby',
+  });
+});
 
 test('Crystal: only the missing families need a trade, from the right version', () =>
   assert.deepEqual(trades(crystal), {
@@ -368,7 +420,12 @@ test('Ultra Sun and Ultra Moon: the ones that only one game has', () => {
 test('the special sources are the expected ones', () => {
   assert.deepEqual(named(platinum, 'ranger'), ['Manaphy']);
   assert.deepEqual(named(platinum, 'event'), []);
-  assert.deepEqual(named(emerald, 'pick'), ['Latias', 'Latios']);
+  assert.deepEqual(named(emerald, 'pick'), [
+    'Huntail',
+    'Gorebyss',
+    'Latias',
+    'Latios',
+  ]);
   assert.deepEqual(named(emerald, 'event'), ['Deoxys']);
   assert.deepEqual(named(crystal, 'event'), ['Mew', 'Celebi']);
   assert.deepEqual(named(yellow, 'event'), ['Mew']);
@@ -970,9 +1027,8 @@ const wheres = (dex) =>
     p.locations.map((l) => l.where),
   );
 
-for (const file of await readdir(new URL('../data/', import.meta.url))) {
-  const game = file.replace('.json', '');
-  const dex = await load(game);
+for (const dex of GAMES) {
+  const { game } = dex;
   const maps = await loadMaps(game);
 
   test(`${dex.name}: every place is on a map`, () => {
@@ -1342,5 +1398,141 @@ test('every Pokemon and game has its picture', async () => {
     assert.ok(icons.has(`${dex.game}.png`), dex.game);
     for (const p of [dex, ...dex.extraBoxes].flatMap((box) => box.pokemon))
       assert.ok(sprites.has(`${p.slug}.png`), p.slug);
+  }
+});
+
+// Bank
+
+/** Pokémon in the dex and the extra boxes. */
+const slotsOf = (dex) => [dex, ...dex.extraBoxes].flatMap((box) => box.pokemon);
+/** Slots of the games that fill a slot in Bank. */
+const fillers = (p) =>
+  Object.entries(p.from).flatMap(([game, numbers]) => {
+    const dex = GAMES.find((d) => d.game === game);
+    return numbers.map((no) => ({
+      dex,
+      slot: slotsOf(dex).find((s) => s.no === no),
+    }));
+  });
+/** Pokémon in the boxes of Bank with a title. */
+const inBank = (title) =>
+  bank.extraBoxes
+    .filter((box) => box.title.startsWith(title))
+    .flatMap((box) => box.pokemon);
+
+test('Bank: has the National Dex up to Gen 7 in order', () => {
+  assert.deepEqual(
+    bank.pokemon.map((p) => p.no),
+    Array.from({ length: 807 }, (_, i) => i + 1),
+  );
+  for (const p of bank.pokemon) {
+    assert.equal(p.nationalNo, p.no);
+    assert.ok(p.types.length && p.abilities.length, p.name);
+    assert.ok(p.locations.length || p.evolution, p.name);
+  }
+  assert.deepEqual(
+    Object.keys(bank.games),
+    GAMES.map((d) => d.game),
+  );
+});
+
+test('Bank: each Pokémon is filled by every game of its own generation', () => {
+  const LAST = [151, 251, 386, 493, 649, 721, 807];
+  for (const p of bank.pokemon) {
+    const generation = LAST.findIndex((last) => p.no <= last) + 1;
+    const own = GAMES.filter((dex) => dex.generation === generation).flatMap(
+      (dex) =>
+        slotsOf(dex)
+          .filter((s) => s.nationalNo === p.no)
+          .map((s) => `${dex.game} ${s.no}`),
+    );
+    assert.ok(own.length, p.name);
+    assert.deepEqual(
+      fillers(p).map(({ dex, slot }) => `${dex.game} ${slot.no}`),
+      own,
+      p.name,
+    );
+  }
+});
+
+test('Bank: has the special boxes of every game and not the ones for catching', () => {
+  const SPECIAL =
+    /^(Unown|Cosplay Pikachu|Special Pikachu|Pikachu in a cap|My Pokémon Ranch|Dream Radar|In-game|Event-exclusive|Dream World promotions)/;
+  const filled = new Set(
+    bank.extraBoxes
+      .flatMap((box) => box.pokemon)
+      .flatMap(fillers)
+      .map(({ dex, slot }) => `${dex.game} ${slot.no}`),
+  );
+  const looks = new Set(inBank('Unown').map((p) => p.slug));
+  for (const dex of GAMES)
+    for (const { title, pokemon } of dex.extraBoxes)
+      for (const p of pokemon) {
+        // Unown only fills from the generation that a form came in
+        const has = title.startsWith('Unown')
+          ? looks.has(p.slug)
+          : filled.has(`${dex.game} ${p.no}`);
+        assert.equal(
+          has,
+          SPECIAL.test(title),
+          `${dex.game} ${title} ${p.name}`,
+        );
+      }
+});
+
+test('Bank: the forms have one slot each', () => {
+  const unown = inBank('Unown');
+  assert.equal(
+    unown.map((p) => p.name.at(-1)).join(''),
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZ!?',
+  );
+  assert.deepEqual(
+    [...new Set(unown.map((p) => Object.keys(p.from).join()))],
+    ['crystal', 'firered'],
+  );
+  assert.equal(inBank('Alolan forms').length, 18);
+  for (const p of inBank('Alolan forms')) {
+    assert.ok(p.slug.endsWith('-alola'), p.name);
+    assert.deepEqual(Object.keys(p.from), ['sun', 'ultra-sun']);
+  }
+  assert.deepEqual(
+    inBank('Special Pikachu').map((p) => p.formGeneration),
+    [...Array(6).fill(6), ...Array(8).fill(7)],
+  );
+  for (const title of ['Special Pikachu', 'Dream World promotions'])
+    assert.equal(
+      new Set(inBank(title).map((p) => p.slug)).size,
+      inBank(title).length,
+    );
+});
+
+test('Bank: the boxes are not too full and keep each game together', () => {
+  for (const { title, pokemon } of bank.extraBoxes)
+    assert.ok(pokemon.length <= 30, title);
+  for (const title of ['In-game trades', 'In-game events']) {
+    const games = bank.extraBoxes
+      .filter((box) => box.title.startsWith(title))
+      .flatMap((box) => [
+        ...new Set(box.pokemon.flatMap((p) => Object.keys(p.from))),
+      ]);
+    assert.equal(new Set(games).size, games.length, title);
+  }
+});
+
+test('Bank: numbers come from the game and never change', () => {
+  const all = slotsOf(bank);
+  assert.equal(new Set(all.map((p) => p.no)).size, all.length);
+  for (const p of bank.extraBoxes.flatMap((box) => box.pokemon)) {
+    const [{ dex, slot }] = fillers(p);
+    assert.equal(p.no, (GAMES.indexOf(dex) + 1) * 10000 + slot.no, p.name);
+  }
+});
+
+test('Bank: places are the ones of the game that the details are from', () => {
+  for (const p of slotsOf(bank)) {
+    const [{ dex }] = fillers(p);
+    const places = new Set(wheres(dex));
+    for (const { where } of p.locations)
+      assert.ok(places.has(where), `${p.name} ${where}`);
   }
 });

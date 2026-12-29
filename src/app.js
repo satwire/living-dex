@@ -4,12 +4,12 @@ import { fileURLToPath } from 'node:url';
 const PUBLIC = fileURLToPath(new URL('../public', import.meta.url));
 const HOSTS = ['localhost', '127.0.0.1'];
 
-/** Server of the game choice at / and one page per game at /<game>. */
-export function createApp({ dexes, store }) {
+/** Server of the game choice at / and one page for Bank and each game at /<game>. */
+export function createApp({ dexes, bank, store }) {
   const app = express();
   // Dex and known numbers of each game
   const games = new Map(
-    dexes.map((dex) => [
+    [...dexes, bank].map((dex) => [
       dex.game,
       {
         dex,
@@ -43,7 +43,7 @@ export function createApp({ dexes, store }) {
   );
   app.get('/:game', (req, res) => res.sendFile('index.html', { root: PUBLIC }));
 
-  // Games with their progress
+  // Games with their progress for the game choice, which has no Bank
   app.get('/api/games', async (req, res) => {
     const summary = async (dex) => {
       const caught = new Set(await store.list(dex.game));

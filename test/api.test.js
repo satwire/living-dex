@@ -4,7 +4,7 @@ import { after, before, test } from 'node:test';
 import { createApp } from '../src/app.js';
 
 // Store in memory
-const saved = { platinum: new Set(), emerald: new Set() };
+const saved = { platinum: new Set(), emerald: new Set(), bank: new Set() };
 const store = {
   list: async (game) => [...saved[game]].sort((a, b) => a - b),
   set: async (game, numbers, caught) =>
@@ -24,6 +24,11 @@ before(async () => {
       },
       { game: 'emerald', pokemon: [{ no: 1 }, { no: 3 }], extraBoxes: [] },
     ],
+    bank: {
+      game: 'bank',
+      pokemon: [{ no: 1 }],
+      extraBoxes: [{ pokemon: [{ no: 51001 }] }],
+    },
     store,
   }).listen(0, '127.0.0.1');
   await new Promise((ok) => server.once('listening', ok));
@@ -126,9 +131,24 @@ test('sums up each game for the game choice', async () => {
   ]);
 });
 
+test('Bank keeps its own progress and is not in the game choice', async () => {
+  assert.deepEqual(
+    await (await put({ numbers: [1, 51001], caught: true }, 'bank')).json(),
+    { caught: [1, 51001] },
+  );
+  assert.equal((await put({ numbers: [2], caught: true }, 'bank')).status, 400);
+  const { games } = await (await fetch(`${base}/api/games`)).json();
+  assert.deepEqual(
+    games.map((g) => g.game),
+    ['platinum', 'emerald'],
+  );
+});
+
 test('serves the game choice, a page per game, and nothing for unknown ones', async () => {
-  assert.match(await (await fetch(base)).text(), /Use this game/);
-  for (const game of ['platinum', 'emerald']) {
+  const choice = await (await fetch(base)).text();
+  assert.match(choice, /Use this game/);
+  assert.match(choice, /href="\/bank"/);
+  for (const game of ['platinum', 'emerald', 'bank']) {
     const res = await fetch(`${base}/${game}`);
     assert.equal(res.status, 200);
     assert.match(res.headers.get('content-type'), /html/);
