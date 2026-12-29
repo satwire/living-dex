@@ -730,6 +730,18 @@ body:not(.dim) .gen {
 .tag .ranger {
     background: #a8500f;
 }
+.tag .pokemon-ranch {
+    background: #4c7423;
+}
+.tag .dream-world {
+    background: #a03a80;
+}
+.tag .dream-radar {
+    background: #4b57ad;
+}
+.tag .special-demo {
+    background: #1d6b80;
+}
 .slot[aria-pressed="true"] .tag {
     display: none;
 }

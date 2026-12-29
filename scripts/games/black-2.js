@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { dreamWorld, promotion, wild } from './entries.js';
 
 const starter = {
   locations: [{ where: 'Aspertia City', how: 'Starter from Bianca' }],
@@ -161,6 +161,32 @@ const revived = (no, species, name) => ({
   note: 'A worker there gives one random fossil a day.',
 });
 
+// Pokémon without a slot elsewhere by the area of the Dream World
+const DREAM_1 = {
+  'Pleasant Forest':
+    'oddish bellsprout ponyta exeggcute kangaskhan sentret stantler poochyena surskit bidoof shinx scyther tauros miltank zigzagoon',
+  'Windswept Sky': 'pidgey spearow ledyba taillow staravia',
+  'Sparkling Sea': 'wooper tentacool',
+  'Rugged Mountain': 'machop slugma torkoal cacnea burmy hippopotas tyrogue',
+};
+const DREAM_2 = {
+  'Spooky Manor':
+    'gastly drowzee spinarak misdreavus houndour duskull chimecho snubbull smeargle abra',
+  'Icy Cave': 'geodude voltorb cubone whismur snover diglett snorunt',
+  'Dream Park':
+    'paras wurmple seedot nincada gulpin kricketot cherubi ekans aipom shroomish chansey',
+};
+/** Pokémon that Pokémon Dream Radar sends over. */
+const radar = (no, species, how) => ({
+  no,
+  species,
+  source: 'dream-radar',
+  kind: 'wild',
+  where: 'Pokémon Dream Radar',
+  how,
+  note: 'Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -183,6 +209,56 @@ const EXTRA_BOXES = [
       revived(1127, 'aerodactyl', 'Old Amber'),
       revived(1128, 'lileep', 'Root Fossil'),
       revived(1129, 'anorith', 'Claw Fossil'),
+    ],
+  },
+  { title: 'Dream World 1', entries: dreamWorld(1130, DREAM_1) },
+  { title: 'Dream World 2', entries: dreamWorld(1159, DREAM_2) },
+  {
+    title: 'Dream World promotions',
+    entries: [
+      promotion(1195, 'pikachu', 10, 'in 2012 and 2013'),
+      promotion(1196, 'turtwig', 10, 'in 2012 and 2013'),
+      promotion(1197, 'chimchar', 10, 'in 2012 and 2013'),
+      promotion(1198, 'piplup', 10, 'in 2012 and 2013'),
+      promotion(1199, 'scizor', 10, 'in 2012 and 2013'),
+      promotion(1200, 'garchomp', 48, 'in 2013'),
+    ],
+  },
+  {
+    title: 'Dream Radar',
+    entries: [
+      radar(1187, 'porygon', 'Sent over with Nintendo 3DS Link'),
+      radar(
+        1188,
+        'hoothoot',
+        'With Special Extension C, which a button code opens',
+      ),
+      radar(1189, 'smoochum', 'Sent over with Nintendo 3DS Link'),
+      radar(
+        1190,
+        'lugia',
+        'With a SoulSilver cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1191,
+        'ho-oh',
+        'With a HeartGold cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1192,
+        'dialga',
+        'With a Diamond cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1193,
+        'palkia',
+        'With a Pearl cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1194,
+        'giratina',
+        'With a Platinum cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
     ],
   },
   {

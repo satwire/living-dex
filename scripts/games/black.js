@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { dreamWorld, promotion, wild } from './entries.js';
 
 const starter = {
   locations: [
@@ -201,6 +201,28 @@ const revived = (no, species, name) => ({
   note: 'A worker there gives one random fossil a day.',
 });
 
+// Pokémon without a slot elsewhere by the area of the Dream World
+const DREAM_1 = {
+  'Pleasant Forest':
+    'rattata ponyta bidoof glameow psyduck growlithe scyther tauros marill sudowoodo girafarig miltank zigzagoon buneary natu skitty igglybuff electrike castform pachirisu',
+  'Pleasant Forest or Windswept Sky': 'taillow',
+  'Windswept Sky':
+    'spearow zubat ledyba staravia skarmory hoothoot swablu drifloon chatot',
+};
+const DREAM_2 = {
+  'Sparkling Sea': 'tentacool shellos',
+  'Spooky Manor':
+    'drowzee mr-mime spinarak spoink duskull stunky snubbull wobbuffet smoochum meditite bronzor meowth spiritomb',
+  'Rugged Mountain':
+    'koffing slugma larvitar torkoal cacnea burmy numel phanpy skorupi teddiursa makuhita spinda beldum',
+};
+const DREAM_3 = {
+  'Icy Cave':
+    'sandshrew geodude voltorb cubone baltoy snover diglett snorunt swinub gible cleffa nosepass',
+  'Dream Park':
+    'nincada gulpin kecleon kricketot cherubi carnivine ekans aipom roselia chansey eevee snorlax venonat grimer',
+};
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -235,6 +257,39 @@ const EXTRA_BOXES = [
       revived(1192, 'anorith', 'Claw Fossil'),
       revived(1193, 'cranidos', 'Skull Fossil'),
       revived(1194, 'shieldon', 'Armor Fossil'),
+    ],
+  },
+  { title: 'Dream World 1', entries: dreamWorld(1195, DREAM_1) },
+  { title: 'Dream World 2', entries: dreamWorld(1225, DREAM_2) },
+  { title: 'Dream World 3', entries: dreamWorld(1253, DREAM_3) },
+  {
+    title: 'Dream World promotions',
+    entries: [
+      promotion(1279, 'vaporeon', 10, 'in 2010 and 2011'),
+      promotion(1280, 'jolteon', 10, 'in 2010 and 2011'),
+      promotion(1281, 'flareon', 10, 'in 2010 and 2011'),
+      promotion(1282, 'espeon', 10, 'in 2010 and 2011'),
+      promotion(1283, 'umbreon', 10, 'in 2010 and 2011'),
+      promotion(1284, 'leafeon', 10, 'in 2010 and 2011'),
+      promotion(1285, 'glaceon', 10, 'in 2010 and 2011'),
+      promotion(1286, 'bulbasaur', 10, 'from 2010 to 2013'),
+      promotion(1287, 'charmander', 10, 'from 2010 to 2013'),
+      promotion(1288, 'squirtle', 10, 'from 2010 to 2013'),
+      promotion(1289, 'turtwig', 10, 'from 2010 to 2013'),
+      promotion(1290, 'chimchar', 10, 'from 2010 to 2013'),
+      promotion(1291, 'piplup', 10, 'from 2010 to 2013'),
+      promotion(1292, 'arceus', 100, 'from 2010 to 2012'),
+      promotion(1293, 'treecko', 10, 'in 2010 and 2011'),
+      promotion(1294, 'torchic', 10, 'in 2010 and 2011'),
+      promotion(1295, 'mudkip', 10, 'in 2010 and 2011'),
+      promotion(1296, 'togekiss', 10, 'from 2010 to 2012'),
+      promotion(1297, 'rayquaza', 50, 'in 2011, only in South Korea'),
+      promotion(1298, 'banette', 37, 'in 2011 and 2012'),
+      promotion(1299, 'blissey', 10, 'in 2011 and 2012'),
+      promotion(1300, 'lucario', 10, 'in 2011 and 2012'),
+      promotion(1301, 'jumpluff', 27, 'in 2012 and 2013, only in South Korea'),
+      promotion(1302, 'scizor', 10, 'in 2012 and 2013'),
+      promotion(1303, 'garchomp', 48, 'in 2013'),
     ],
   },
   {

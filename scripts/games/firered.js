@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { LETTERS, colosseumCelebi, unown, wild } from './entries.js';
 
 const starter = {
   locations: [{ where: 'Pallet Town', how: 'Starter from Professor Oak' }],
@@ -121,22 +121,13 @@ const CHAMBERS = {
   Rixy: { V: 50, W: 30, X: 10, M: 8, B: 2 },
   Viapois: { Z: 99, '!': 1 },
 };
-// The plain sprite is the A
-const SPRITES = { A: '', '!': '-exclamation', '?': '-question' };
 /** Unown from the chamber that has its letter. */
-const unown = (no, letter) => {
+const inChamber = (letter) => {
   const [chamber, letters] = Object.entries(CHAMBERS).find(
     ([, chances]) => letter in chances,
   );
   const chance = letters[letter];
   return {
-    no,
-    species: 'unown',
-    sprite: `unown${SPRITES[letter] ?? `-${letter.toLowerCase()}`}`,
-    letter,
-    // The two marks are new in Gen 3
-    formGeneration: '!?'.includes(letter) ? 3 : undefined,
-    kind: 'wild',
     level: 25,
     where: 'Tanoby Ruins',
     how: `${chamber} Chamber, after solving the Tanoby Key puzzle in Sevault Canyon`,
@@ -159,11 +150,11 @@ const EXTRA_BOXES = [
   {
     title: 'Unown',
     entries: [
-      ...[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((letter, i) =>
-        unown(1045 + i, letter),
+      ...LETTERS.slice(0, 26).map((letter, i) =>
+        unown(1045 + i, letter, inChamber(letter)),
       ),
-      unown(1019, '!'),
-      unown(1020, '?'),
+      unown(1019, '!', inChamber('!')),
+      unown(1020, '?', inChamber('?')),
     ],
   },
   {
@@ -290,6 +281,7 @@ const EXTRA_BOXES = [
         ...ticket(30, 'Birth Island', 'Aurora'),
         note: `Every Deoxys has its Attack Forme in FireRed and its Defense Forme in LeafGreen. ${SWITCH}`,
       },
+      colosseumCelebi(1071),
     ],
   },
 ];

@@ -21,6 +21,13 @@ const black2 = await load('black-2');
 const omegaRuby = await load('omega-ruby');
 const ultraSun = await load('ultra-sun');
 
+// Boxes that needed a Nintendo event
+const EVENT_BOXES = [
+  'Event-exclusive',
+  'Pikachu in a cap',
+  'Special Pikachu and Greninja',
+  'Dream World promotions',
+];
 // Boxes for Pokémon outside the dex of each game
 const WILD_BOXES = {
   emerald: ['Safari Zone and caves'],
@@ -32,6 +39,7 @@ const WILD_BOXES = {
     'Poké Radar',
     'Daily Pokémon and fossils',
     'Game Boy Advance slot',
+    'Unown',
   ],
   heartgold: [
     'Swarms',
@@ -40,6 +48,7 @@ const WILD_BOXES = {
     'Safari Zone 1',
     'Safari Zone 2',
     'Pokéwalker and fossils',
+    'Unown',
   ],
   black: [
     'Grass and caves 1',
@@ -50,11 +59,16 @@ const WILD_BOXES = {
     'Fishing in rippling water',
     'White Forest',
     'Swarms and fossils',
+    'Dream World 1',
+    'Dream World 2',
+    'Dream World 3',
   ],
   'black-2': [
     'Hidden Grottoes and Nature Preserve',
     'Fishing',
     'Swarms and fossils',
+    'Dream World 1',
+    'Dream World 2',
   ],
   x: [
     'Friend Safari, first slot',
@@ -67,6 +81,7 @@ const WILD_BOXES = {
     'DexNav 2',
     'Mirage spots 1',
     'Mirage spots 2',
+    'Unown',
     'Sky and fossils',
   ],
 };
@@ -708,7 +723,7 @@ test('the Spiky-eared Pichu and the special Pikachu are new forms', () => {
   const forms = (dex) =>
     dex.extraBoxes
       .flatMap((b) => b.pokemon)
-      .filter((p) => p.formGeneration)
+      .filter((p) => p.formGeneration && p.nationalNo !== 201)
       .map((p) => [p.slug, p.formGeneration]);
   assert.deepEqual(forms(heartGold), [['pichu-spiky-eared', 4]]);
   assert.deepEqual(
@@ -720,7 +735,7 @@ test('the Spiky-eared Pichu and the special Pikachu are new forms', () => {
   const caps = ['original', 'hoenn', 'sinnoh', 'unova', 'kalos', 'alola'].map(
     (cap) => [`pikachu-${cap}-cap`, 7],
   );
-  assert.deepEqual(forms(sun), caps);
+  assert.deepEqual(forms(sun), [...caps, ['greninja-ash', 7]]);
   assert.deepEqual(forms(ultraSun), [...caps, ['pikachu-partner-cap', 7]]);
 });
 
@@ -728,7 +743,7 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
   const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.platinum.length);
   assert.deepEqual(
     boxes.map((b) => b.pokemon.length),
-    [28, 21, 22, 29, 18, 24],
+    [28, 21, 22, 29, 18, 24, 28],
   );
   const ways = [
     /^$|^(In the morning|At night)/,
@@ -737,6 +752,7 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
     /^With the Poké Radar$/,
     /^In the daily rotation with the National Dex$|, revived in Oreburgh City$/,
     /^With (Ruby|Sapphire|Emerald|FireRed|LeafGreen) in slot 2 and the National Dex$/,
+    /^(Only in the \w+ room of|In the dead ends beside|Room at the end of Maniac Tunnel)/,
   ];
   boxes.forEach((box, i) => {
     for (const p of box.pokemon)
@@ -744,7 +760,7 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
   });
   assert.deepEqual(
     boxes
-      .at(-2)
+      .find((b) => b.title === 'Daily Pokémon and fossils')
       .pokemon.filter((p) => p.kind === 'fossil')
       .map((p) => p.name),
     ['Omanyte', 'Kabuto', 'Aerodactyl', 'Lileep', 'Anorith'],
@@ -760,8 +776,69 @@ test('boxes outside the dex: have every way to find a Pokémon', () => {
     [emerald, fireRed, platinum, heartGold, black, black2, x, omegaRuby].map(
       count,
     ),
-    [20, 24, 142, 113, 186, 83, 62, 106],
+    [20, 24, 170, 141, 270, 140, 62, 133],
   );
+});
+
+test('Unown: every form has its own slot in the games that have them', () => {
+  const ways = (dex) => {
+    const { pokemon } = dex.extraBoxes.find((b) => b.title === 'Unown');
+    assert.deepEqual(
+      pokemon.filter((p) => p.formGeneration === 3).map((p) => p.slug),
+      ['unown-exclamation', 'unown-question'],
+    );
+    const letters = {};
+    for (const p of pokemon)
+      letters[p.locations[0].how] =
+        (letters[p.locations[0].how] ?? '') + p.name.at(-1);
+    return Object.values(letters);
+  };
+  assert.deepEqual(ways(platinum), [
+    'ABCGHJKLMOPQSTUVWXYZ',
+    'D',
+    'E',
+    'F',
+    'I',
+    'N',
+    'R',
+    '!?',
+  ]);
+  assert.deepEqual(ways(heartGold), [
+    'ABCDEFGHIJ',
+    'KLMNOPQ',
+    'RSTUV',
+    'WXYZ',
+    '!?',
+  ]);
+  assert.deepEqual(ways(omegaRuby), ['ABCDEFGHIJKLMNOPQRSTUVWXYZ!?']);
+});
+
+test('other games: Pokémon that they send say where they are from', () => {
+  const from = (dex, source) =>
+    dex.extraBoxes
+      .flatMap((b) => b.pokemon)
+      .filter((p) => p.source === source)
+      .map((p) => p.name);
+  assert.deepEqual(from(platinum, 'pokemon-ranch'), [
+    'Wynaut',
+    'Phione',
+    'Mew',
+  ]);
+  assert.deepEqual(from(sun, 'special-demo'), ['Ash-Greninja']);
+  assert.deepEqual(from(black2, 'dream-radar'), [
+    'Porygon',
+    'Hoothoot',
+    'Smoochum',
+    'Lugia',
+    'Ho-Oh',
+    'Dialga',
+    'Palkia',
+    'Giratina',
+  ]);
+  assert.equal(from(black, 'dream-world').length, 84);
+  assert.equal(from(black2, 'dream-world').length, 57);
+  for (const dex of [emerald, fireRed])
+    assert.ok(from(dex, 'event').includes('Celebi'));
 });
 
 test('boxes outside the dex: the ones that only one game has', () => {
@@ -825,10 +902,12 @@ const EVENTS =
   /^(Nintendo (events|Wi-Fi Connection)|Club Nintendo|Pokémon Colosseum)/;
 const OFF_MAP = {
   emerald: ['Birth Island', 'Faraway Island', 'Navel Rock'],
-  platinum: ['Underground'],
+  platinum: ['My Pokémon Ranch', 'Underground'],
   heartgold: ['Pokéwalker', 'Sinjoh Ruins'],
-  'black-2': ['Nature Preserve'],
+  black: ['Entree Forest'],
+  'black-2': ['Entree Forest', 'Nature Preserve', 'Pokémon Dream Radar'],
   'omega-ruby': ['Mirage spots', 'Sky over Hoenn'],
+  sun: ['Special Demo Version'],
   'ultra-sun': [
     'Ultra Crater',
     'Ultra Deep Sea',
@@ -990,6 +1069,11 @@ test('places of several regions open the page of the right one', async () => {
       'Mirage Cave (south of Route 107)',
     ],
     ['omega-ruby', 'Mirage spots', 'Mirage spot'],
+    [
+      'sun',
+      'Special Demo Version',
+      'Pokémon Sun and Pokémon Moon Special Demo Version',
+    ],
     ['sun', 'Berry Fields', 'Berry fields (Alola)'],
   ])
     assert.equal(pageOf(where, game, await loadMaps(game)), page);
@@ -1005,7 +1089,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     platinum,
     210,
-    [...WILD_BOXES.platinum, ...BOXES],
+    [...WILD_BOXES.platinum, 'My Pokémon Ranch', ...BOXES],
     4,
     ['Abra', 'Chatot', 'Haunter', 'Magikarp'],
   ],
@@ -1073,7 +1157,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     black,
     156,
-    [...WILD_BOXES.black, ...BOXES.slice(0, 2)],
+    [...WILD_BOXES.black, 'Dream World promotions', ...BOXES.slice(0, 2)],
     7,
     ['Petilil', 'Cottonee', 'Basculin', 'Emolga'],
   ],
@@ -1097,7 +1181,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     sun,
     302,
-    ['Pikachu in a cap', 'In-game trades', 'Island Scan'],
+    ['Special Pikachu and Greninja', 'In-game trades', 'Island Scan'],
     7,
     [
       'Machop',
@@ -1112,7 +1196,12 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     black2,
     301,
-    [...WILD_BOXES['black-2'], ...BOXES.slice(0, 2)],
+    [
+      ...WILD_BOXES['black-2'],
+      'Dream World promotions',
+      'Dream Radar',
+      ...BOXES.slice(0, 2),
+    ],
     24,
     ['Petilil', 'Cottonee', 'Gigalith', 'Tangrowth'],
   ],
@@ -1225,7 +1314,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
         assert.equal(p.kind === 'trade', title === BOXES[0], p.name);
         assert.equal(
           p.source === 'event',
-          [BOXES[2], 'Pikachu in a cap'].includes(title),
+          EVENT_BOXES.includes(title) && p.source !== 'special-demo',
           p.name,
         );
         if (WILD_BOXES[dex.game]?.includes(title))

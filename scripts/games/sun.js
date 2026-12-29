@@ -145,7 +145,7 @@ export const cap = (no, name, level) => ({
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   {
-    title: 'Pikachu in a cap',
+    title: 'Special Pikachu and Greninja',
     entries: [
       cap(1039, 'Original', 1),
       cap(1040, 'Hoenn', 6),
@@ -153,6 +153,20 @@ const EXTRA_BOXES = [
       cap(1042, 'Unova', 13),
       cap(1043, 'Kalos', 17),
       cap(1044, 'Alola', 19),
+      {
+        no: 1045,
+        species: 'greninja',
+        form: 'greninja-battle-bond',
+        sprite: 'greninja-ash',
+        name: 'Ash-Greninja',
+        formGeneration: 7,
+        source: 'special-demo',
+        kind: 'gift',
+        level: 36,
+        where: 'Special Demo Version',
+        how: 'Sent over by Professor Kukui in the demo of Sun and Moon',
+        note: 'It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo.',
+      },
     ],
   },
   {

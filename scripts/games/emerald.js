@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { colosseumCelebi, wild } from './entries.js';
 
 const STARTER = {
   note: 'Choose one starter in Emerald. Trade for the other two from Ruby or Sapphire, then breed.',
@@ -242,6 +242,7 @@ const EXTRA_BOXES = [
         how: 'Requires the Old Sea Map (only one)',
         note: 'Nintendo only gave out the Old Sea Map for Japanese games.',
       },
+      colosseumCelebi(1032),
     ],
   },
 ];

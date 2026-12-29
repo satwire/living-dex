@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { LETTERS, unown, wild } from './entries.js';
 
 const STARTER_NOTE =
   'Choose one starter in Platinum. Trade for the other two from Diamond or Pearl, then breed.';
@@ -168,6 +168,35 @@ const revived = (no, species, fossil) => ({
   how: `${fossil} with the National Dex, revived in Oreburgh City`,
 });
 
+// Rooms of the Solaceon Ruins that only have one letter
+const FRIEND = {
+  F: 'first',
+  R: 'second',
+  I: 'third',
+  E: 'fourth',
+  N: 'fifth',
+  D: 'last',
+};
+/** Room of the Solaceon Ruins with a letter of Unown. */
+const room = (letter) => {
+  if ('!?'.includes(letter))
+    return 'Room at the end of Maniac Tunnel, after seeing 26 forms of Unown';
+  return FRIEND[letter]
+    ? `Only in the ${FRIEND[letter]} room of the path that spells “friend”`
+    : 'In the dead ends beside the path that spells “friend”';
+};
+/** Pokémon that Hayley trades in My Pokémon Ranch. */
+const ranch = (no, species, level, how) => ({
+  no,
+  species,
+  source: 'pokemon-ranch',
+  kind: 'gift',
+  level,
+  where: 'My Pokémon Ranch',
+  how,
+  note: 'Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -187,6 +216,30 @@ const EXTRA_BOXES = [
     ],
   },
   { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
+  {
+    title: 'Unown',
+    entries: LETTERS.map((letter, i) =>
+      unown(1176 + i, letter, { where: 'Solaceon Ruins', how: room(letter) }),
+    ),
+  },
+  {
+    title: 'My Pokémon Ranch',
+    entries: [
+      ranch(1204, 'wynaut', 1, 'Trade a Pokémon that Hayley wants'),
+      ranch(
+        1205,
+        'phione',
+        50,
+        'Trade a Leafeon to Hayley once the ranch has 250 Pokémon',
+      ),
+      ranch(
+        1206,
+        'mew',
+        50,
+        'Trade an Egg to Hayley once the ranch has 999 Pokémon',
+      ),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [

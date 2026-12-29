@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { LETTERS, unown, wild } from './entries.js';
 
 const choice = (where, how) => ({
   locations: [{ where, how }],
@@ -240,6 +240,19 @@ const revived = (no, species, name, only) => ({
   how: `${name} from Rock Smash with the National Dex, revived in Pewter City`,
 });
 
+/** Way to a letter of Unown in the Ruins of Alph. */
+const hall = (letter) => {
+  if ('!?'.includes(letter))
+    return 'Entrance hall, after catching the 26 letters and opening the four secret rooms';
+  // Other letters than in Crystal
+  const puzzle =
+    (letter <= 'J' && 'Kabuto') ||
+    (letter <= 'Q' && 'Omanyte') ||
+    (letter <= 'V' && 'Aerodactyl') ||
+    'Ho-Oh';
+  return `After solving the ${puzzle} puzzle`;
+};
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -286,6 +299,16 @@ const EXTRA_BOXES = [
       revived(1136, 'lileep', 'Root Fossil', 'soulsilver'),
       revived(1137, 'anorith', 'Claw Fossil', 'heartgold'),
     ],
+  },
+  {
+    title: 'Unown',
+    entries: LETTERS.map((letter, i) =>
+      unown(1141 + i, letter, {
+        level: 5,
+        where: 'Ruins of Alph',
+        how: hall(letter),
+      }),
+    ),
   },
   {
     title: 'In-game trades',

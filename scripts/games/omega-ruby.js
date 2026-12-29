@@ -1,4 +1,4 @@
-import { wild } from './entries.js';
+import { LETTERS, unown, wild } from './entries.js';
 import table from './omega-ruby-wild.js';
 
 const starter = {
@@ -123,9 +123,10 @@ const DEXNAV_1 =
   'kakuna pidgeotto rattata raticate clefairy paras diglett mankey growlithe ponyta seel dewgong hypno krabby eevee aipom misdreavus remoraid octillery delibird mantine tyrogue luxio shellos buneary bronzor chatot gible skorupi finneon';
 const DEXNAV_2 =
   'mantyke lillipup pidove roggenrola timburr tympole throh sawk sewaddle cottonee sandile dwebble scraggy trubbish zorua gothita deerling frillish alomomola joltik elgyem axew cubchoo druddigon bouffalant deino skrelp clauncher klefki phantump';
-const MIRAGE_1 =
-  'venomoth persian slowpoke onix tangela ditto porygon sunkern unown forretress stantler elekid magby kricketune cherrim glameow purugly happiny';
+const MIRAGE_1 = 'venomoth persian slowpoke onix tangela ditto porygon sunkern';
 const MIRAGE_2 =
+  'forretress stantler elekid magby kricketune cherrim glameow purugly happiny';
+const MIRAGE_3 =
   'munna zebstrika boldore excadrill audino petilil darmanitan maractus crustle cofagrigus minccino klink tynamo rufflet vullaby larvesta binacle';
 /** Flock in the sky. */
 const flock = (no, species) => ({
@@ -165,8 +166,21 @@ const EXTRA_BOXES = [
   // The order must stay because the numbers count up
   { title: 'DexNav 1', entries: wild(1055, DEXNAV_1) },
   { title: 'DexNav 2', entries: wild(1085, DEXNAV_2) },
-  { title: 'Mirage spots 1', entries: wild(1115, MIRAGE_1) },
-  { title: 'Mirage spots 2', entries: wild(1133, MIRAGE_2) },
+  {
+    title: 'Mirage spots 1',
+    entries: [...wild(1115, MIRAGE_1), ...wild(1124, MIRAGE_2)],
+  },
+  { title: 'Mirage spots 2', entries: wild(1133, MIRAGE_3) },
+  {
+    title: 'Unown',
+    entries: LETTERS.map((letter, i) =>
+      // The A had its number before the others
+      unown(letter === 'A' ? 1123 : 1165 + i, letter, {
+        where: 'Mirage Cave south of Route 107',
+        how: 'Every form is as common as the others',
+      }),
+    ),
+  },
   {
     title: 'Sky and fossils',
     entries: [
