@@ -111,7 +111,7 @@ const generation = (p) =>
   p.formGeneration
     ? GENERATIONS[p.formGeneration - 1]
     : GENERATIONS.find((g) => (isAlolan(p) ? 722 : p.nationalNo) <= g.last);
-/** Generation of a Pokémon that is not from the game's region or null. */
+/** Generation of a Pokémon that is not from the game's own or null. */
 const otherGen = (p) => {
   const gen = generation(p);
   const home = state.dex.home ?? state.dex.generation;
@@ -126,7 +126,7 @@ const drawLetters = (text) => {
     svg('path', { d: path }),
   );
 };
-/** Mark in the corner of a Pokémon that is not from the game's region. */
+/** Mark in the corner of a Pokémon from another generation. */
 const genMark = (p) => {
   const gen = otherGen(p);
   return gen

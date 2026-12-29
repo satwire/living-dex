@@ -4,7 +4,6 @@
     "versions": ["heartgold", "soulsilver"],
     "dex": "Johto",
     "generation": 4,
-    "home": 2,
     "box": {
         "columns": 6,
         "rows": 5
@@ -7925,6 +7924,7 @@
                     "nationalNo": 172,
                     "slug": "pichu-spiky-eared",
                     "name": "Pichu",
+                    "formGeneration": 4,
                     "types": ["electric"],
                     "abilities": ["Static"],
                     "source": "event",
