@@ -142,8 +142,51 @@ const REGIS =
 const EVENT_REGIGIGAS =
   'Needs the Regigigas that Nintendo gave out for the 11th movie in your party, after the Hall of Fame.';
 
+// Wild Pokémon outside the Sinnoh dex by how they are found
+const GRASS =
+  'pidgey rattata raticate spearow fearow oddish gloom diglett dugtrio bellsprout weepinbell dewgong koffing weezing jynx ledian ariados slugma magcargo skarmory smoochum volbeat illumise numel camerupt cacnea cacturne banette';
+const WATER =
+  'poliwag poliwhirl shellder horsea seadra staryu lapras dratini dragonair chinchou qwilfish surskit masquerain carvanha wailmer wailord corphish crawdaunt sealeo relicanth luvdisc';
+const SWARMS =
+  'farfetchd doduo drowzee krabby voltorb cubone pinsir natu dunsparce snubbull corsola delibird phanpy larvitar zigzagoon slakoth makuhita skitty electrike spoink spinda beldum';
+const RADAR =
+  'nidoran-f nidorina nidoran-m nidorino venonat venomoth mankey primeape slowpoke grimer tauros sentret mareep flaaffy hoppip sunkern wobbuffet stantler smeargle tyrogue miltank poochyena swellow nincada loudred aron torkoal baltoy bagon';
+const DAILY =
+  'jigglypuff meowth ditto igglybuff plusle minun castform paras exeggcute kangaskhan shroomish gulpin kecleon';
+
+/** Wild Pokémon with numbers that count up. */
+const wild = (first, names) =>
+  names
+    .split(' ')
+    .map((species, i) => ({ no: first + i, species, kind: 'wild' }));
+/** Pokémon revived from a fossil. */
+const revived = (no, species, fossil) => ({
+  no,
+  species,
+  kind: 'fossil',
+  level: 20,
+  where: 'Underground',
+  how: `${fossil} with the National Dex, revived in Oreburgh City`,
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  { title: 'Grass and caves', entries: wild(1034, GRASS) },
+  { title: 'Surfing and fishing', entries: wild(1062, WATER) },
+  { title: 'Swarms', entries: wild(1083, SWARMS) },
+  { title: 'Poké Radar', entries: wild(1105, RADAR) },
+  {
+    title: 'Daily Pokémon and fossils',
+    entries: [
+      ...wild(1134, DAILY),
+      revived(1147, 'omanyte', 'Helix Fossil'),
+      revived(1148, 'kabuto', 'Dome Fossil'),
+      revived(1149, 'aerodactyl', 'Old Amber'),
+      revived(1150, 'lileep', 'Root Fossil'),
+      revived(1151, 'anorith', 'Claw Fossil'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [

@@ -2918,7 +2918,7 @@
             "locations": [
                 {
                     "where": "Trophy Garden",
-                    "how": "With the National Dex"
+                    "how": "In the daily rotation with the National Dex"
                 }
             ],
             "note": null
@@ -2956,7 +2956,7 @@
             "locations": [
                 {
                     "where": "Trophy Garden",
-                    "how": "With the National Dex"
+                    "how": "In the daily rotation with the National Dex"
                 }
             ],
             "note": null
@@ -2994,7 +2994,7 @@
             "locations": [
                 {
                     "where": "Trophy Garden",
-                    "how": "With the National Dex"
+                    "how": "In the daily rotation with the National Dex"
                 }
             ],
             "note": null
@@ -3628,7 +3628,7 @@
             "locations": [
                 {
                     "where": "Trophy Garden",
-                    "how": "With the National Dex"
+                    "how": "In the daily rotation with the National Dex"
                 }
             ],
             "note": null
@@ -5477,6 +5477,2625 @@
         }
     ],
     "extraBoxes": [
+        {
+            "title": "Grass and caves",
+            "pokemon": [
+                {
+                    "no": 1034,
+                    "nationalNo": 16,
+                    "slug": "pidgey",
+                    "name": "Pidgey",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 19,
+                    "slug": "rattata",
+                    "name": "Rattata",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Guts"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 20,
+                    "slug": "raticate",
+                    "name": "Raticate",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Guts"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 21,
+                    "slug": "spearow",
+                    "name": "Spearow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 22,
+                    "slug": "fearow",
+                    "name": "Fearow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 225",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": "In the morning or during the day"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1039,
+                    "nationalNo": 43,
+                    "slug": "oddish",
+                    "name": "Oddish",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": "At night"
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 44,
+                    "slug": "gloom",
+                    "name": "Gloom",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 50,
+                    "slug": "diglett",
+                    "name": "Diglett",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil", "Arena Trap"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 51,
+                    "slug": "dugtrio",
+                    "name": "Dugtrio",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil", "Arena Trap"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 69,
+                    "slug": "bellsprout",
+                    "name": "Bellsprout",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": "In the morning or during the day"
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": "In the morning or during the day"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 70,
+                    "slug": "weepinbell",
+                    "name": "Weepinbell",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 87,
+                    "slug": "dewgong",
+                    "name": "Dewgong",
+                    "types": ["water", "ice"],
+                    "abilities": ["Thick Fat", "Hydration"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Victory Road",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 109,
+                    "slug": "koffing",
+                    "name": "Koffing",
+                    "types": ["poison"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1047,
+                    "nationalNo": 110,
+                    "slug": "weezing",
+                    "name": "Weezing",
+                    "types": ["poison"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 124,
+                    "slug": "jynx",
+                    "name": "Jynx",
+                    "types": ["ice", "psychic"],
+                    "abilities": ["Oblivious", "Forewarn"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint Temple",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 166,
+                    "slug": "ledian",
+                    "name": "Ledian",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm", "Early Bird"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "In the morning"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 168,
+                    "slug": "ariados",
+                    "name": "Ariados",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm", "Insomnia"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1051,
+                    "nationalNo": 218,
+                    "slug": "slugma",
+                    "name": "Slugma",
+                    "types": ["fire"],
+                    "abilities": ["Magma Armor", "Flame Body"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1052,
+                    "nationalNo": 219,
+                    "slug": "magcargo",
+                    "name": "Magcargo",
+                    "types": ["fire", "rock"],
+                    "abilities": ["Magma Armor", "Flame Body"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1053,
+                    "nationalNo": 227,
+                    "slug": "skarmory",
+                    "name": "Skarmory",
+                    "types": ["steel", "flying"],
+                    "abilities": ["Keen Eye", "Sturdy"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1054,
+                    "nationalNo": 238,
+                    "slug": "smoochum",
+                    "name": "Smoochum",
+                    "types": ["ice", "psychic"],
+                    "abilities": ["Oblivious", "Forewarn"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint Temple",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1055,
+                    "nationalNo": 313,
+                    "slug": "volbeat",
+                    "name": "Volbeat",
+                    "types": ["bug"],
+                    "abilities": ["Illuminate", "Swarm"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1056,
+                    "nationalNo": 314,
+                    "slug": "illumise",
+                    "name": "Illumise",
+                    "types": ["bug"],
+                    "abilities": ["Oblivious", "Tinted Lens"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1057,
+                    "nationalNo": 322,
+                    "slug": "numel",
+                    "name": "Numel",
+                    "types": ["fire", "ground"],
+                    "abilities": ["Oblivious", "Simple"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1058,
+                    "nationalNo": 323,
+                    "slug": "camerupt",
+                    "name": "Camerupt",
+                    "types": ["fire", "ground"],
+                    "abilities": ["Magma Armor", "Solid Rock"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1059,
+                    "nationalNo": 331,
+                    "slug": "cacnea",
+                    "name": "Cacnea",
+                    "types": ["grass"],
+                    "abilities": ["Sand Veil"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1060,
+                    "nationalNo": 332,
+                    "slug": "cacturne",
+                    "name": "Cacturne",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Sand Veil"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1061,
+                    "nationalNo": 354,
+                    "slug": "banette",
+                    "name": "Banette",
+                    "types": ["ghost"],
+                    "abilities": ["Insomnia", "Frisk"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": "At night"
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Surfing and fishing",
+            "pokemon": [
+                {
+                    "no": 1062,
+                    "nationalNo": 60,
+                    "slug": "poliwag",
+                    "name": "Poliwag",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 227",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 228",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1063,
+                    "nationalNo": 61,
+                    "slug": "poliwhirl",
+                    "name": "Poliwhirl",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 227",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 228",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1064,
+                    "nationalNo": 90,
+                    "slug": "shellder",
+                    "name": "Shellder",
+                    "types": ["water"],
+                    "abilities": ["Shell Armor", "Skill Link"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Valley Windworks",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Fuego Ironworks",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 205",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1065,
+                    "nationalNo": 116,
+                    "slug": "horsea",
+                    "name": "Horsea",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Sniper"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "Fishing with the Good Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1066,
+                    "nationalNo": 117,
+                    "slug": "seadra",
+                    "name": "Seadra",
+                    "types": ["water"],
+                    "abilities": ["Poison Point", "Sniper"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1067,
+                    "nationalNo": 120,
+                    "slug": "staryu",
+                    "name": "Staryu",
+                    "types": ["water"],
+                    "abilities": ["Illuminate", "Natural Cure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Canalave City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Sunyshore City",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1068,
+                    "nationalNo": 131,
+                    "slug": "lapras",
+                    "name": "Lapras",
+                    "types": ["water", "ice"],
+                    "abilities": ["Water Absorb", "Shell Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Victory Road",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1069,
+                    "nationalNo": 147,
+                    "slug": "dratini",
+                    "name": "Dratini",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Coronet",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1070,
+                    "nationalNo": 148,
+                    "slug": "dragonair",
+                    "name": "Dragonair",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Coronet",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 170,
+                    "slug": "chinchou",
+                    "name": "Chinchou",
+                    "types": ["water", "electric"],
+                    "abilities": ["Volt Absorb", "Illuminate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 220",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1072,
+                    "nationalNo": 211,
+                    "slug": "qwilfish",
+                    "name": "Qwilfish",
+                    "types": ["water", "poison"],
+                    "abilities": ["Poison Point", "Swift Swim"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Iron Island",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1073,
+                    "nationalNo": 283,
+                    "slug": "surskit",
+                    "name": "Surskit",
+                    "types": ["bug", "water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1074,
+                    "nationalNo": 284,
+                    "slug": "masquerain",
+                    "name": "Masquerain",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Intimidate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1075,
+                    "nationalNo": 318,
+                    "slug": "carvanha",
+                    "name": "Carvanha",
+                    "types": ["water", "dark"],
+                    "abilities": ["Rough Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1076,
+                    "nationalNo": 320,
+                    "slug": "wailmer",
+                    "name": "Wailmer",
+                    "types": ["water"],
+                    "abilities": ["Water Veil", "Oblivious"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 223",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1077,
+                    "nationalNo": 321,
+                    "slug": "wailord",
+                    "name": "Wailord",
+                    "types": ["water"],
+                    "abilities": ["Water Veil", "Oblivious"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 223",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 230",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1078,
+                    "nationalNo": 341,
+                    "slug": "corphish",
+                    "name": "Corphish",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Celestic Town",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1079,
+                    "nationalNo": 342,
+                    "slug": "crawdaunt",
+                    "name": "Crawdaunt",
+                    "types": ["water", "dark"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Celestic Town",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1080,
+                    "nationalNo": 364,
+                    "slug": "sealeo",
+                    "name": "Sealeo",
+                    "types": ["ice", "water"],
+                    "abilities": ["Thick Fat", "Ice Body"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 230",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1081,
+                    "nationalNo": 369,
+                    "slug": "relicanth",
+                    "name": "Relicanth",
+                    "types": ["water", "rock"],
+                    "abilities": ["Swift Swim", "Rock Head"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1082,
+                    "nationalNo": 370,
+                    "slug": "luvdisc",
+                    "name": "Luvdisc",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon League",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 224",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Swarms",
+            "pokemon": [
+                {
+                    "no": 1083,
+                    "nationalNo": 83,
+                    "slug": "farfetchd",
+                    "name": "Farfetch’d",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Inner Focus"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 221",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1084,
+                    "nationalNo": 84,
+                    "slug": "doduo",
+                    "name": "Doduo",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Run Away", "Early Bird"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 201",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1085,
+                    "nationalNo": 96,
+                    "slug": "drowzee",
+                    "name": "Drowzee",
+                    "types": ["psychic"],
+                    "abilities": ["Insomnia", "Forewarn"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 215",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1086,
+                    "nationalNo": 98,
+                    "slug": "krabby",
+                    "name": "Krabby",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1087,
+                    "nationalNo": 100,
+                    "slug": "voltorb",
+                    "name": "Voltorb",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 218",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1088,
+                    "nationalNo": 104,
+                    "slug": "cubone",
+                    "name": "Cubone",
+                    "types": ["ground"],
+                    "abilities": ["Rock Head", "Lightning Rod"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 203",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1089,
+                    "nationalNo": 127,
+                    "slug": "pinsir",
+                    "name": "Pinsir",
+                    "types": ["bug"],
+                    "abilities": ["Hyper Cutter", "Mold Breaker"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1090,
+                    "nationalNo": 177,
+                    "slug": "natu",
+                    "name": "Natu",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Synchronize", "Early Bird"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1091,
+                    "nationalNo": 206,
+                    "slug": "dunsparce",
+                    "name": "Dunsparce",
+                    "types": ["normal"],
+                    "abilities": ["Serene Grace", "Run Away"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 208",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1092,
+                    "nationalNo": 209,
+                    "slug": "snubbull",
+                    "name": "Snubbull",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Run Away"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 209",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1093,
+                    "nationalNo": 222,
+                    "slug": "corsola",
+                    "name": "Corsola",
+                    "types": ["water", "rock"],
+                    "abilities": ["Hustle", "Natural Cure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 230",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1094,
+                    "nationalNo": 225,
+                    "slug": "delibird",
+                    "name": "Delibird",
+                    "types": ["ice", "flying"],
+                    "abilities": ["Vital Spirit", "Hustle"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 217",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1095,
+                    "nationalNo": 231,
+                    "slug": "phanpy",
+                    "name": "Phanpy",
+                    "types": ["ground"],
+                    "abilities": ["Pickup"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 207",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1096,
+                    "nationalNo": 246,
+                    "slug": "larvitar",
+                    "name": "Larvitar",
+                    "types": ["rock", "ground"],
+                    "abilities": ["Guts"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 206",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1097,
+                    "nationalNo": 263,
+                    "slug": "zigzagoon",
+                    "name": "Zigzagoon",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Gluttony"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 202",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1098,
+                    "nationalNo": 287,
+                    "slug": "slakoth",
+                    "name": "Slakoth",
+                    "types": ["normal"],
+                    "abilities": ["Truant"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1099,
+                    "nationalNo": 296,
+                    "slug": "makuhita",
+                    "name": "Makuhita",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1100,
+                    "nationalNo": 300,
+                    "slug": "skitty",
+                    "name": "Skitty",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Normalize"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 222",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1101,
+                    "nationalNo": 309,
+                    "slug": "electrike",
+                    "name": "Electrike",
+                    "types": ["electric"],
+                    "abilities": ["Static", "Lightning Rod"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Valley Windworks",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1102,
+                    "nationalNo": 325,
+                    "slug": "spoink",
+                    "name": "Spoink",
+                    "types": ["psychic"],
+                    "abilities": ["Thick Fat", "Own Tempo"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 214",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1103,
+                    "nationalNo": 327,
+                    "slug": "spinda",
+                    "name": "Spinda",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Tangled Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 227",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1104,
+                    "nationalNo": 374,
+                    "slug": "beldum",
+                    "name": "Beldum",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Clear Body"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Poké Radar",
+            "pokemon": [
+                {
+                    "no": 1105,
+                    "nationalNo": 29,
+                    "slug": "nidoran-f",
+                    "name": "Nidoran♀",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 201",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1106,
+                    "nationalNo": 30,
+                    "slug": "nidorina",
+                    "name": "Nidorina",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Valor Lakefront",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 221",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1107,
+                    "nationalNo": 32,
+                    "slug": "nidoran-m",
+                    "name": "Nidoran♂",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 201",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1108,
+                    "nationalNo": 33,
+                    "slug": "nidorino",
+                    "name": "Nidorino",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Valor Lakefront",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 221",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1109,
+                    "nationalNo": 48,
+                    "slug": "venonat",
+                    "name": "Venonat",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Compound Eyes", "Tinted Lens"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1110,
+                    "nationalNo": 49,
+                    "slug": "venomoth",
+                    "name": "Venomoth",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shield Dust", "Tinted Lens"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 229",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1111,
+                    "nationalNo": 56,
+                    "slug": "mankey",
+                    "name": "Mankey",
+                    "types": ["fighting"],
+                    "abilities": ["Vital Spirit", "Anger Point"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1112,
+                    "nationalNo": 57,
+                    "slug": "primeape",
+                    "name": "Primeape",
+                    "types": ["fighting"],
+                    "abilities": ["Vital Spirit", "Anger Point"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 225",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 226",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1113,
+                    "nationalNo": 79,
+                    "slug": "slowpoke",
+                    "name": "Slowpoke",
+                    "types": ["water", "psychic"],
+                    "abilities": ["Oblivious", "Own Tempo"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 205",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1114,
+                    "nationalNo": 88,
+                    "slug": "grimer",
+                    "name": "Grimer",
+                    "types": ["poison"],
+                    "abilities": ["Stench", "Sticky Hold"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 212",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1115,
+                    "nationalNo": 128,
+                    "slug": "tauros",
+                    "name": "Tauros",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Anger Point"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 210",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1116,
+                    "nationalNo": 161,
+                    "slug": "sentret",
+                    "name": "Sentret",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Keen Eye"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 202",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 179,
+                    "slug": "mareep",
+                    "name": "Mareep",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Valley Windworks",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 180,
+                    "slug": "flaaffy",
+                    "name": "Flaaffy",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 222",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 187,
+                    "slug": "hoppip",
+                    "name": "Hoppip",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 205",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1120,
+                    "nationalNo": 191,
+                    "slug": "sunkern",
+                    "name": "Sunkern",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Solar Power"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 204",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 202,
+                    "slug": "wobbuffet",
+                    "name": "Wobbuffet",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake Verity",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Lake Valor",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1122,
+                    "nationalNo": 234,
+                    "slug": "stantler",
+                    "name": "Stantler",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Frisk"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 207",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1123,
+                    "nationalNo": 235,
+                    "slug": "smeargle",
+                    "name": "Smeargle",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Technician"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 208",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 212",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1124,
+                    "nationalNo": 236,
+                    "slug": "tyrogue",
+                    "name": "Tyrogue",
+                    "types": ["fighting"],
+                    "abilities": ["Guts", "Steadfast"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 211",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1125,
+                    "nationalNo": 241,
+                    "slug": "miltank",
+                    "name": "Miltank",
+                    "types": ["normal"],
+                    "abilities": ["Thick Fat", "Scrappy"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 210",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1126,
+                    "nationalNo": 261,
+                    "slug": "poochyena",
+                    "name": "Poochyena",
+                    "types": ["dark"],
+                    "abilities": ["Run Away", "Quick Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 214",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1127,
+                    "nationalNo": 277,
+                    "slug": "swellow",
+                    "name": "Swellow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Guts"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 213",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1128,
+                    "nationalNo": 290,
+                    "slug": "nincada",
+                    "name": "Nincada",
+                    "types": ["bug", "ground"],
+                    "abilities": ["Compound Eyes"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1129,
+                    "nationalNo": 294,
+                    "slug": "loudred",
+                    "name": "Loudred",
+                    "types": ["normal"],
+                    "abilities": ["Soundproof"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Coronet",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1130,
+                    "nationalNo": 304,
+                    "slug": "aron",
+                    "name": "Aron",
+                    "types": ["steel", "rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fuego Ironworks",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1131,
+                    "nationalNo": 324,
+                    "slug": "torkoal",
+                    "name": "Torkoal",
+                    "types": ["fire"],
+                    "abilities": ["White Smoke"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": "With the Poké Radar"
+                        },
+                        {
+                            "where": "Route 227",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1132,
+                    "nationalNo": 343,
+                    "slug": "baltoy",
+                    "name": "Baltoy",
+                    "types": ["ground", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 206",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1133,
+                    "nationalNo": 371,
+                    "slug": "bagon",
+                    "name": "Bagon",
+                    "types": ["dragon"],
+                    "abilities": ["Rock Head"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 210",
+                            "how": "With the Poké Radar"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Daily Pokémon and fossils",
+            "pokemon": [
+                {
+                    "no": 1134,
+                    "nationalNo": 39,
+                    "slug": "jigglypuff",
+                    "name": "Jigglypuff",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1135,
+                    "nationalNo": 52,
+                    "slug": "meowth",
+                    "name": "Meowth",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Technician"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1136,
+                    "nationalNo": 132,
+                    "slug": "ditto",
+                    "name": "Ditto",
+                    "types": ["normal"],
+                    "abilities": ["Limber"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1137,
+                    "nationalNo": 174,
+                    "slug": "igglybuff",
+                    "name": "Igglybuff",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1138,
+                    "nationalNo": 311,
+                    "slug": "plusle",
+                    "name": "Plusle",
+                    "types": ["electric"],
+                    "abilities": ["Plus"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1139,
+                    "nationalNo": 312,
+                    "slug": "minun",
+                    "name": "Minun",
+                    "types": ["electric"],
+                    "abilities": ["Minus"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1140,
+                    "nationalNo": 351,
+                    "slug": "castform",
+                    "name": "Castform",
+                    "types": ["normal"],
+                    "abilities": ["Forecast"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trophy Garden",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1141,
+                    "nationalNo": 46,
+                    "slug": "paras",
+                    "name": "Paras",
+                    "types": ["bug", "grass"],
+                    "abilities": ["Effect Spore", "Dry Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1142,
+                    "nationalNo": 102,
+                    "slug": "exeggcute",
+                    "name": "Exeggcute",
+                    "types": ["grass", "psychic"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1143,
+                    "nationalNo": 115,
+                    "slug": "kangaskhan",
+                    "name": "Kangaskhan",
+                    "types": ["normal"],
+                    "abilities": ["Early Bird", "Scrappy"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1144,
+                    "nationalNo": 285,
+                    "slug": "shroomish",
+                    "name": "Shroomish",
+                    "types": ["grass"],
+                    "abilities": ["Effect Spore", "Poison Heal"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1145,
+                    "nationalNo": 316,
+                    "slug": "gulpin",
+                    "name": "Gulpin",
+                    "types": ["poison"],
+                    "abilities": ["Liquid Ooze", "Sticky Hold"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1146,
+                    "nationalNo": 352,
+                    "slug": "kecleon",
+                    "name": "Kecleon",
+                    "types": ["normal"],
+                    "abilities": ["Color Change"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "In the daily rotation with the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1147,
+                    "nationalNo": 138,
+                    "slug": "omanyte",
+                    "name": "Omanyte",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Shell Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground",
+                            "how": "Helix Fossil with the National Dex, revived in Oreburgh City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1148,
+                    "nationalNo": 140,
+                    "slug": "kabuto",
+                    "name": "Kabuto",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Battle Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground",
+                            "how": "Dome Fossil with the National Dex, revived in Oreburgh City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1149,
+                    "nationalNo": 142,
+                    "slug": "aerodactyl",
+                    "name": "Aerodactyl",
+                    "types": ["rock", "flying"],
+                    "abilities": ["Rock Head", "Pressure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground",
+                            "how": "Old Amber with the National Dex, revived in Oreburgh City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1150,
+                    "nationalNo": 345,
+                    "slug": "lileep",
+                    "name": "Lileep",
+                    "types": ["rock", "grass"],
+                    "abilities": ["Suction Cups"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground",
+                            "how": "Root Fossil with the National Dex, revived in Oreburgh City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1151,
+                    "nationalNo": 347,
+                    "slug": "anorith",
+                    "name": "Anorith",
+                    "types": ["rock", "bug"],
+                    "abilities": ["Battle Armor"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground",
+                            "how": "Claw Fossil with the National Dex, revived in Oreburgh City"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
         {
             "title": "In-game trades",
             "pokemon": [

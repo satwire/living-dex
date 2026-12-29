@@ -359,7 +359,7 @@ function extras(names) {
   if (names.includes('swarm-yes')) out.push('during a swarm');
   if (names.some((n) => /^johto-safari-blocks-.+-min/.test(n)))
     out.push('with the right blocks');
-  if (names.some((n) => n.startsWith('great-marsh-daily')))
+  if (names.some((n) => /^(great-marsh-daily|backlot-mentioned)/.test(n)))
     out.push('in the daily rotation');
   if (names.includes('story-progress-national-dex'))
     out.push('with the National Dex');
@@ -812,9 +812,19 @@ function romanGen(name) {
 }
 
 /** Entry of an extra box. */
-async function buildEncounter(e, { game, generation }) {
+async function buildEncounter(e, config) {
+  const { game, generation } = config;
   const species = await get(`pokemon-species/${e.species}`);
   const pokemon = await get(`pokemon/${e.form ?? species.id}`);
+  // Places from PokeAPI unless the entry has its own
+  const locations = e.where
+    ? [{ where: e.where, how: e.how }]
+    : wildLocations(
+        await get(`pokemon/${species.id}/encounters`),
+        game,
+        config,
+      ).map(({ where, how }) => ({ where, how: tidy(how, species) }));
+  if (!locations.length) throw new Error(`${e.species} has no place`);
   return {
     no: e.no,
     nationalNo: species.id,
@@ -832,7 +842,7 @@ async function buildEncounter(e, { game, generation }) {
     level: e.level ?? null,
     evolution: null,
     tradeEvolution: false,
-    locations: [{ where: e.where, how: e.how }],
+    locations,
     note: e.note ?? null,
   };
 }

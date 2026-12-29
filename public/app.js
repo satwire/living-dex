@@ -96,7 +96,8 @@ const encounter = (p) =>
     trade: 'In-game trade',
     static: `Static encounter, Lv. ${p.level}`,
     gift: `Gift, Lv. ${p.level}`,
-    wild: `Wild encounter, Lv. ${p.level}`,
+    wild: `Wild encounter${p.level ? `, Lv. ${p.level}` : ''}`,
+    fossil: `Revived fossil, Lv. ${p.level}`,
   })[p.kind];
 /** How to get it in a few words. */
 const sourceText = (p) =>

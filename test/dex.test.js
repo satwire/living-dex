@@ -21,6 +21,15 @@ const black2 = await load('black-2');
 const omegaRuby = await load('omega-ruby');
 const ultraSun = await load('ultra-sun');
 
+// Boxes of Platinum for wild Pokémon outside its dex
+const WILD_BOXES = [
+  'Grass and caves',
+  'Surfing and fishing',
+  'Swarms',
+  'Poké Radar',
+  'Daily Pokémon and fossils',
+];
+
 /** Maps of a game. */
 const loadMaps = async (game) =>
   (await import(`../public/maps/${game}.js`)).default;
@@ -624,6 +633,32 @@ test('FireRed and LeafGreen: have only the two new forms of Unown', () =>
     ],
   ));
 
+test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are found', () => {
+  const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.length);
+  assert.deepEqual(
+    boxes.map((b) => b.pokemon.length),
+    [28, 21, 22, 29, 18],
+  );
+  const ways = [
+    /^$|^(In the morning|At night)/,
+    /^(Surfing|Fishing with the (Good|Super) Rod)$/,
+    /^During a swarm$/,
+    /^With the Poké Radar$/,
+    /^In the daily rotation with the National Dex$|, revived in Oreburgh City$/,
+  ];
+  boxes.forEach((box, i) => {
+    for (const p of box.pokemon)
+      for (const { how } of p.locations) assert.match(how, ways[i], p.name);
+  });
+  assert.deepEqual(
+    boxes
+      .at(-1)
+      .pokemon.filter((p) => p.kind === 'fossil')
+      .map((p) => p.name),
+    ['Omanyte', 'Kabuto', 'Aerodactyl', 'Lileep', 'Anorith'],
+  );
+});
+
 test('Crystal: places in Johto come before the ones that open late', () => {
   const first = (name) =>
     crystal.pokemon.find((p) => p.name === name).locations[0];
@@ -814,7 +849,13 @@ test('places of several regions open the page of the right one', async () => {
 // Rules for every game
 const BOXES = ['In-game trades', 'In-game events', 'Event-exclusive'];
 for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
-  [platinum, 210, BOXES, 4, ['Abra', 'Chatot', 'Haunter', 'Magikarp']],
+  [
+    platinum,
+    210,
+    [...WILD_BOXES, ...BOXES],
+    4,
+    ['Abra', 'Chatot', 'Haunter', 'Magikarp'],
+  ],
   // The fourth trade is Meowth from outside the Hoenn dex
   [emerald, 202, BOXES, 4, ['Seedot', 'Plusle', 'Horsea']],
   // The Johto dex has every event except the Red Gyarados
