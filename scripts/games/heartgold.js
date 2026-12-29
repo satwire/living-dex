@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const choice = (where, how) => ({
   locations: [{ where, how }],
   note: 'Each game gives one of the three. The third takes another save, then breed.',
@@ -196,8 +198,95 @@ const SINJOH = {
 };
 const EMBEDDED = { level: 50, where: 'Embedded Tower' };
 
+// Wild Pokémon outside the Johto dex by how they are found
+const SWARMS =
+  'poochyena wingull ralts sableye mawile gulpin swablu whiscash baltoy clamperl relicanth luvdisc buneary kricketot';
+const HEADBUTT =
+  'wurmple seedot taillow shroomish slakoth starly burmy combee cherubi';
+const CONTEST = 'silcoon beautifly cascoon dustox nincada kricketune';
+const RADIO =
+  'zigzagoon linoone whismur makuhita plusle minun numel spoink spinda absol meditite bidoof shinx budew buizel chingling bronzor chatot carnivine';
+const SAFARI_1 =
+  'lotad lombre nuzleaf surskit masquerain breloom vigoroth azurill nosepass aron lairon medicham electrike manectric roselia torkoal trapinch vibrava cacnea cacturne zangoose seviper lunatone solrock barboach corphish shuppet banette duskull dusclops';
+const SAFARI_2 =
+  'volbeat illumise chimecho spheal bagon shelgon metang luxio pachirisu floatzel bronzong gible riolu hippopotas skorupi croagunk';
+
+/** Pokémon that only the Pokéwalker has. */
+const walker = (no, species, course, watts) => ({
+  no,
+  species,
+  kind: 'wild',
+  where: 'Pokéwalker',
+  how: `${course} course, after ${watts} watts and the National Dex`,
+});
+/** Course that Nintendo gave out. */
+const eventWalker = (no, species, course, note) => ({
+  no,
+  species,
+  event: true,
+  kind: 'wild',
+  where: 'Pokéwalker',
+  how: `${course} course from a Nintendo event`,
+  note,
+});
+/** Pokémon revived from a fossil. */
+const revived = (no, species, name, only) => ({
+  no,
+  species,
+  only,
+  kind: 'fossil',
+  level: 20,
+  where: 'Cliff Cave',
+  how: `${name} from Rock Smash with the National Dex, revived in Pewter City`,
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  { title: 'Swarms', entries: wild(1025, SWARMS) },
+  {
+    title: 'Headbutt and Bug-Catching Contest',
+    entries: [...wild(1039, HEADBUTT), ...wild(1048, CONTEST)],
+  },
+  { title: 'Hoenn and Sinnoh Sounds', entries: wild(1054, RADIO) },
+  { title: 'Safari Zone 1', entries: wild(1073, SAFARI_1) },
+  {
+    title: 'Safari Zone 2',
+    entries: [
+      ...wild(1103, SAFARI_2),
+      // PokeAPI has this one without the blocks it needs
+      {
+        no: 1119,
+        species: 'sealeo',
+        kind: 'wild',
+        where: 'Safari Zone',
+        how: 'With the right blocks',
+      },
+    ],
+  },
+  {
+    title: 'Pokéwalker and fossils',
+    entries: [
+      walker(1120, 'skitty', 'Hoenn Field', '5,000'),
+      walker(1121, 'wailmer', 'Warm Beach', '7,500'),
+      walker(1122, 'carvanha', 'Warm Beach', '7,500'),
+      walker(1123, 'kecleon', 'Treehouse', '15,000'),
+      walker(1124, 'castform', 'Treehouse', '15,000'),
+      walker(1125, 'mime-jr', 'Sinnoh Field', '25,000'),
+      walker(1126, 'snorunt', 'Icy Mountain Road', '30,000'),
+      walker(1127, 'snover', 'Icy Mountain Road', '30,000'),
+      walker(1128, 'tropius', 'Big Forest', '40,000'),
+      walker(1129, 'bibarel', 'Big Forest', '40,000'),
+      walker(1130, 'bonsly', 'Big Forest', '40,000'),
+      walker(1131, 'shellos', 'Stormy Beach', '65,000'),
+      walker(1132, 'finneon', 'Stormy Beach', '65,000'),
+      walker(1133, 'feebas', 'Quiet Cave', '100,000'),
+      walker(1134, 'spiritomb', 'Quiet Cave', '100,000'),
+      walker(1135, 'munchlax', 'Quiet Cave', '100,000'),
+      revived(1136, 'lileep', 'Root Fossil', 'soulsilver'),
+      revived(1137, 'anorith', 'Claw Fossil', 'heartgold'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [
@@ -328,6 +417,15 @@ const EXTRA_BOXES = [
         how: 'Requires the Jade Orb from Professor Oak (only one)',
         note: 'He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver.',
       },
+      {
+        no: 1138,
+        species: 'manaphy',
+        source: 'ranger',
+        kind: 'gift',
+        level: 1,
+        where: 'Any Poké Mart',
+        how: 'Collect the Manaphy Egg sent from Pokémon Ranger, then hatch it',
+      },
     ],
   },
   {
@@ -347,6 +445,18 @@ const EXTRA_BOXES = [
       { no: 1022, species: 'dialga', ...SINJOH },
       { no: 1023, species: 'palkia', ...SINJOH },
       { no: 1024, species: 'giratina', form: 'giratina-origin', ...SINJOH },
+      eventWalker(
+        1139,
+        'pelipper',
+        'Sightseeing',
+        'Only Japan and South Korea had this course.',
+      ),
+      eventWalker(
+        1140,
+        'happiny',
+        'Amity Meadow',
+        'Only Japan had this course.',
+      ),
     ],
   },
 ];

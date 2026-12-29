@@ -94,7 +94,104 @@ const shauna = (no, species, name) => ({
   how: `Trade any Pokémon with Shauna for ${name}, after the Hall of Fame`,
   note: 'Which of the three Shauna has depends on the starter.',
 });
+// Pokémon outside the Kalos dex by the type of a Friend Safari
+const SAFARI_1 = {
+  normal: 'aipom lillipup',
+  fire: 'growlithe ponyta magmar',
+  fighting: 'mankey',
+  water: 'krabby',
+  grass: 'tangela sunkern',
+  poison: 'cascoon',
+  ground: 'phanpy',
+  psychic: 'drowzee munna',
+  bug: 'paras',
+  dark: 'nuzleaf vullaby',
+  ice: 'snorunt spheal',
+  fairy: 'togepi',
+};
+const SAFARI_2 = {
+  normal: 'minccino',
+  fire: 'larvesta',
+  grass: 'swadloon petilil sawsbuck',
+  electric: 'electabuzz',
+  poison: 'venomoth',
+  ground: 'camerupt',
+  flying: 'tranquill',
+  bug: 'beautifly',
+  dark: 'cacturne',
+  steel: 'forretress metang klang',
+};
+const SAFARI_3 = {
+  normal: 'chansey',
+  fire: 'ninetales',
+  fighting: 'tyrogue breloom',
+  grass: 'maractus',
+  electric: 'luxio zebstrika galvantula',
+  poison: 'muk',
+  ground: 'gastrodon palpitoad',
+  flying: 'tropius rufflet',
+  psychic: 'xatu girafarig',
+  ghost: 'dusclops spiritomb',
+  ice: 'dewgong',
+  steel: 'bronzong excadrill',
+  fairy: 'clefairy',
+};
+/** Slot of the Friend Safari with numbers that count up. */
+const safari = (first, types, note) =>
+  Object.entries(types)
+    .flatMap(([type, names]) => names.split(' ').map((name) => [type, name]))
+    .map(([type, species], i) => ({
+      no: first + i,
+      species,
+      kind: 'wild',
+      level: 30,
+      where: 'Friend Safari',
+      how: `${type[0].toUpperCase()}${type.slice(1)}-type Safari, after the Hall of Fame`,
+      note,
+    }));
+const CODE =
+  'The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS.';
+/** Pokémon revived from a fossil. */
+const revived = (no, species, name, only) => ({
+  no,
+  species,
+  only,
+  kind: 'fossil',
+  level: 20,
+  where: 'Glittering Cave',
+  how: `${name} from Rock Smash after the Hall of Fame, revived in Ambrette Town`,
+});
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  {
+    title: 'Friend Safari, first slot',
+    entries: safari(1010, SAFARI_1, CODE),
+  },
+  {
+    title: 'Friend Safari, second slot',
+    entries: safari(1029, SAFARI_2, CODE),
+  },
+  {
+    title: 'Friend Safari, third slot',
+    entries: safari(
+      1043,
+      SAFARI_3,
+      `${CODE} The third Pokémon only comes after that friend beat the game and played at the same time.`,
+    ),
+  },
+  {
+    title: 'Fossils',
+    entries: [
+      revived(1064, 'omanyte', 'Helix Fossil', 'y'),
+      revived(1065, 'kabuto', 'Dome Fossil', 'y'),
+      revived(1066, 'lileep', 'Root Fossil', 'x'),
+      revived(1067, 'anorith', 'Claw Fossil', 'x'),
+      revived(1068, 'cranidos', 'Skull Fossil'),
+      revived(1069, 'shieldon', 'Armor Fossil'),
+      revived(1070, 'tirtouga', 'Cover Fossil'),
+      revived(1071, 'archen', 'Plume Fossil'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [

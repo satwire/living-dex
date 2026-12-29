@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const STARTER_NOTE =
   'Choose one starter in Platinum. Trade for the other two from Diamond or Pearl, then breed.';
 const honey = (how = 'Slather honey, then check back after 6 hours') => [
@@ -153,12 +155,9 @@ const RADAR =
   'nidoran-f nidorina nidoran-m nidorino venonat venomoth mankey primeape slowpoke grimer tauros sentret mareep flaaffy hoppip sunkern wobbuffet stantler smeargle tyrogue miltank poochyena swellow nincada loudred aron torkoal baltoy bagon';
 const DAILY =
   'jigglypuff meowth ditto igglybuff plusle minun castform paras exeggcute kangaskhan shroomish gulpin kecleon';
+const SLOT_2 =
+  'caterpie metapod ekans arbok growlithe weedle kakuna sandshrew sandslash vulpix seedot nuzleaf mawile zangoose solrock lotad lombre sableye seviper lunatone pineco shuckle teddiursa ursaring';
 
-/** Wild Pokémon with numbers that count up. */
-const wild = (first, names) =>
-  names
-    .split(' ')
-    .map((species, i) => ({ no: first + i, species, kind: 'wild' }));
 /** Pokémon revived from a fossil. */
 const revived = (no, species, fossil) => ({
   no,
@@ -187,6 +186,7 @@ const EXTRA_BOXES = [
       revived(1151, 'anorith', 'Claw Fossil'),
     ],
   },
+  { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
   {
     title: 'In-game trades',
     entries: [

@@ -4714,6 +4714,431 @@
     ],
     "extraBoxes": [
         {
+            "title": "Safari Zone and caves",
+            "pokemon": [
+                {
+                    "no": 1012,
+                    "nationalNo": 163,
+                    "slug": "hoothoot",
+                    "name": "Hoothoot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Insomnia", "Keen Eye"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 165,
+                    "slug": "ledyba",
+                    "name": "Ledyba",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm", "Early Bird"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 167,
+                    "slug": "spinarak",
+                    "name": "Spinarak",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm", "Insomnia"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 179,
+                    "slug": "mareep",
+                    "name": "Mareep",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1016,
+                    "nationalNo": 190,
+                    "slug": "aipom",
+                    "name": "Aipom",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 191,
+                    "slug": "sunkern",
+                    "name": "Sunkern",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 194,
+                    "slug": "wooper",
+                    "name": "Wooper",
+                    "types": ["water", "ground"],
+                    "abilities": ["Damp", "Water Absorb"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1019,
+                    "nationalNo": 195,
+                    "slug": "quagsire",
+                    "name": "Quagsire",
+                    "types": ["water", "ground"],
+                    "abilities": ["Damp", "Water Absorb"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1020,
+                    "nationalNo": 204,
+                    "slug": "pineco",
+                    "name": "Pineco",
+                    "types": ["bug"],
+                    "abilities": ["Sturdy"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1021,
+                    "nationalNo": 207,
+                    "slug": "gligar",
+                    "name": "Gligar",
+                    "types": ["ground", "flying"],
+                    "abilities": ["Hyper Cutter", "Sand Veil"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1022,
+                    "nationalNo": 209,
+                    "slug": "snubbull",
+                    "name": "Snubbull",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Run Away"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1023,
+                    "nationalNo": 213,
+                    "slug": "shuckle",
+                    "name": "Shuckle",
+                    "types": ["bug", "rock"],
+                    "abilities": ["Sturdy"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": "Breaking rocks with Rock Smash"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1024,
+                    "nationalNo": 216,
+                    "slug": "teddiursa",
+                    "name": "Teddiursa",
+                    "types": ["normal"],
+                    "abilities": ["Pickup"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1025,
+                    "nationalNo": 223,
+                    "slug": "remoraid",
+                    "name": "Remoraid",
+                    "types": ["water"],
+                    "abilities": ["Hustle"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1026,
+                    "nationalNo": 224,
+                    "slug": "octillery",
+                    "name": "Octillery",
+                    "types": ["water"],
+                    "abilities": ["Suction Cups"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1027,
+                    "nationalNo": 228,
+                    "slug": "houndour",
+                    "name": "Houndour",
+                    "types": ["dark", "fire"],
+                    "abilities": ["Early Bird", "Flash Fire"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1028,
+                    "nationalNo": 234,
+                    "slug": "stantler",
+                    "name": "Stantler",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1029,
+                    "nationalNo": 241,
+                    "slug": "miltank",
+                    "name": "Miltank",
+                    "types": ["normal"],
+                    "abilities": ["Thick Fat"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone extension",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1030,
+                    "nationalNo": 235,
+                    "slug": "smeargle",
+                    "name": "Smeargle",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Artisan Cave",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1031,
+                    "nationalNo": 132,
+                    "slug": "ditto",
+                    "name": "Ditto",
+                    "types": ["normal"],
+                    "abilities": ["Limber"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Desert Underpass",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

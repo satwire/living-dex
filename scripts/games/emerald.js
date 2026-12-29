@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const STARTER = {
   note: 'Choose one starter in Emerald. Trade for the other two from Ruby or Sapphire, then breed.',
   locations: [
@@ -145,8 +147,13 @@ const JOHTO_STARTER = {
   note: 'Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.',
 };
 
+// Wild Pokémon outside the Hoenn dex
+const WILD =
+  'hoothoot ledyba spinarak mareep aipom sunkern wooper quagsire pineco gligar snubbull shuckle teddiursa remoraid octillery houndour stantler miltank smeargle ditto';
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  { title: 'Safari Zone and caves', entries: wild(1012, WILD) },
   {
     title: 'In-game trades',
     entries: [

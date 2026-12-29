@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const starter = {
   locations: [{ where: 'Pallet Town', how: 'Starter from Professor Oak' }],
   note: 'Each game gives one of the three. The third takes another save, then breed.',
@@ -109,28 +111,59 @@ const ticket = (level, where, name) => ({
   where,
   how: `Requires the ${name} Ticket (only one)`,
 });
-/** Unown that is new in Gen 3. */
-const unown = (letter, sprite, chamber) => ({
-  species: 'unown',
-  sprite,
-  letter,
-  formGeneration: 3,
-  kind: 'wild',
-  level: 25,
-  where: 'Tanoby Ruins',
-  how: `${chamber} Chamber, after solving the Tanoby Key puzzle in Sevault Canyon`,
-  note: 'Very rare. Only about 1 in 100 Unown in that chamber has this form.',
-});
+// Letters of Unown in each chamber with their chance in percent
+const CHAMBERS = {
+  Monean: { A: 99, '?': 1 },
+  Liptoo: { C: 50, D: 30, H: 14, U: 5, O: 1 },
+  Weepth: { N: 60, S: 30, I: 8, E: 2 },
+  Dilford: { P: 40, J: 20, L: 20, R: 14, Q: 6 },
+  Scufib: { Y: 40, G: 25, T: 20, F: 13, K: 2 },
+  Rixy: { V: 50, W: 30, X: 10, M: 8, B: 2 },
+  Viapois: { Z: 99, '!': 1 },
+};
+// The plain sprite is the A
+const SPRITES = { A: '', '!': '-exclamation', '?': '-question' };
+/** Unown from the chamber that has its letter. */
+const unown = (no, letter) => {
+  const [chamber, letters] = Object.entries(CHAMBERS).find(
+    ([, chances]) => letter in chances,
+  );
+  const chance = letters[letter];
+  return {
+    no,
+    species: 'unown',
+    sprite: `unown${SPRITES[letter] ?? `-${letter.toLowerCase()}`}`,
+    letter,
+    // The two marks are new in Gen 3
+    formGeneration: '!?'.includes(letter) ? 3 : undefined,
+    kind: 'wild',
+    level: 25,
+    where: 'Tanoby Ruins',
+    how: `${chamber} Chamber, after solving the Tanoby Key puzzle in Sevault Canyon`,
+    note:
+      chance <= 2
+        ? `Very rare. Only about ${chance} in 100 Unown in that chamber ${chance === 1 ? 'has' : 'have'} this form.`
+        : undefined,
+  };
+};
 const SWITCH =
   'The Nintendo Switch version gives the ticket after the Hall of Fame.';
 
+// Wild Pokémon outside the Kanto dex
+const WILD =
+  'sentret ledyba spinarak natu marill hoppip yanma wooper murkrow misdreavus wobbuffet dunsparce qwilfish heracross sneasel slugma magcargo swinub remoraid delibird mantine skarmory phanpy larvitar';
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  { title: 'Sevii Islands', entries: wild(1021, WILD) },
   {
-    title: 'Unown ! and ?',
+    title: 'Unown',
     entries: [
-      { no: 1019, ...unown('!', 'unown-exclamation', 'Viapois') },
-      { no: 1020, ...unown('?', 'unown-question', 'Monean') },
+      ...[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((letter, i) =>
+        unown(1045 + i, letter),
+      ),
+      unown(1019, '!'),
+      unown(1020, '?'),
     ],
   },
   {

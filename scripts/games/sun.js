@@ -127,8 +127,34 @@ const ISLAND_SCAN = [
   ['samurott', 43, 'Poni Wilds'],
   ['emboar', 43, 'Ancient Poni Path'],
 ];
+/** Pikachu in a cap from the anime. */
+export const cap = (no, name, level) => ({
+  no,
+  species: 'pikachu',
+  form: `pikachu-${name.toLowerCase()}-cap`,
+  name: `Pikachu (${name} Cap)`,
+  formGeneration: 7,
+  event: true,
+  kind: 'gift',
+  level,
+  where: 'Nintendo events in 2017 and 2018',
+  how: 'Given out online with a code',
+  note: 'Pikachu in a cap cannot evolve or breed.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  {
+    title: 'Pikachu in a cap',
+    entries: [
+      cap(1039, 'Original', 1),
+      cap(1040, 'Hoenn', 6),
+      cap(1041, 'Sinnoh', 9),
+      cap(1042, 'Unova', 13),
+      cap(1043, 'Kalos', 17),
+      cap(1044, 'Alola', 19),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [

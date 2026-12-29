@@ -1,8 +1,10 @@
 // Wild Pokémon by place and method with their chance in percent
+// The DexNav has no chances
 export default {
   'hoenn-route-101': {
     walk: 'wurmple 40, zigzagoon 40, poochyena 20',
     horde: 'zigzagoon 60, poochyena 5',
+    dexnav: 'lillipup, sewaddle, zorua',
   },
   'hoenn-route-102': {
     walk: 'zigzagoon 30, wurmple 30, poochyena 20, seedot 15 OR, lotad 15 AS, ralts 4, surskit 1',
@@ -11,6 +13,7 @@ export default {
     'old-rod': 'magikarp 65, goldeen 35',
     'good-rod': 'magikarp 60, goldeen 35, corphish 5',
     'super-rod': 'corphish 100',
+    dexnav: 'lillipup, tympole, gothita',
   },
   'hoenn-route-103': {
     walk: 'zigzagoon 40, poochyena 40, wingull 20',
@@ -19,6 +22,7 @@ export default {
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'shellos, chatot, lillipup',
   },
   'hoenn-route-104': {
     walk: 'zigzagoon 40, wurmple 40, taillow 15, wingull 15',
@@ -27,18 +31,21 @@ export default {
     'old-rod': 'magikarp 100',
     'good-rod': 'magikarp 100',
     'super-rod': 'magikarp 100',
+    dexnav: 'chatot, pidove, sewaddle',
   },
   'hoenn-route-105': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'krabby, frillish, skrelp OR, clauncher AS',
   },
   'hoenn-route-106': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'krabby, frillish, skrelp OR, clauncher AS',
   },
   'hoenn-route-107': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
@@ -46,18 +53,21 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, relicanth 5',
+    dexnav: 'krabby, frillish, skrelp OR, clauncher AS',
   },
   'hoenn-route-108': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'krabby, frillish, skrelp OR, clauncher AS',
   },
   'hoenn-route-109': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'krabby, frillish, skrelp OR, clauncher AS',
   },
   'hoenn-route-110': {
     walk: 'electrike 40, minun 16 OR, plusle 16 AS, zigzagoon 10, gulpin 10, oddish 10, wingull 10, voltorb 4',
@@ -66,6 +76,7 @@ export default {
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'shellos, chatot, trubbish',
   },
   'hoenn-route-111': {
     walk: 'sandshrew 40, trapinch 20, cacnea 20, baltoy 20',
@@ -75,14 +86,17 @@ export default {
     'good-rod': 'magikarp 60, goldeen 35, barboach 5',
     'super-rod': 'barboach 100',
     'rock-smash': 'geodude 100',
+    dexnav: 'gible, sandile, dwebble',
   },
   'hoenn-route-112': {
     walk: 'numel 65, machop 40',
     horde: 'numel 60, machop 35',
+    dexnav: 'ponyta, tyrogue, throh OR, sawk AS',
   },
   'hoenn-route-113': {
     walk: 'spinda 60, sandshrew 35, skarmory 5',
     horde: 'spinda 60, skarmory 5',
+    dexnav: 'scraggy, bouffalant, klefki',
   },
   'hoenn-route-114': {
     walk: 'swablu 40, nuzleaf 40 OR, lombre 40 AS, zangoose 19 OR, seviper 19 AS, surskit 1',
@@ -92,6 +106,7 @@ export default {
     'good-rod': 'magikarp 60, goldeen 35, barboach 5',
     'super-rod': 'barboach 100',
     'rock-smash': 'geodude 100',
+    dexnav: 'misdreavus, skorupi, tympole',
   },
   'hoenn-route-115': {
     walk: 'swablu 40, taillow 40, wingull 10, jigglypuff 10',
@@ -100,10 +115,12 @@ export default {
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'clefairy, misdreavus, pidove',
   },
   'hoenn-route-116': {
     walk: 'zigzagoon 30, whismur 30, nincada 20, taillow 15, skitty 5',
     horde: 'zigzagoon 60, nincada 35, skitty 5',
+    dexnav: 'eevee, pidove, joltik',
   },
   'hoenn-route-117': {
     walk: 'zigzagoon 30, roselia 20, illumise 20 OR, volbeat 20 AS, marill 15, oddish 10, illumise 4 AS, volbeat 4 OR, surskit 1',
@@ -112,6 +129,7 @@ export default {
     'old-rod': 'magikarp 65, goldeen 35',
     'good-rod': 'magikarp 60, goldeen 35, corphish 5',
     'super-rod': 'corphish 95, crawdaunt 5',
+    dexnav: 'rattata, tympole, deerling',
   },
   'hoenn-route-118': {
     walk: 'linoone 40, electrike 40, wingull 15, pelipper 15, kecleon 5',
@@ -120,6 +138,7 @@ export default {
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, carvanha 5',
     'super-rod': 'carvanha 95, sharpedo 5',
+    dexnav: 'raticate, aipom, luxio',
   },
   'hoenn-route-119': {
     walk: 'linoone 40, gloom 40, tropius 15, kecleon 5',
@@ -140,12 +159,14 @@ export default {
   'hoenn-route-121': {
     walk: 'linoone 30, shuppet 30, gloom 30, pelipper 5, kecleon 5',
     horde: 'shuppet 60, wingull 35, kecleon 5',
+    dexnav: 'hypno, aipom, elgyem',
   },
   'hoenn-route-122': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-123': {
     walk: 'linoone 30, shuppet 30, gloom 30, pelipper 5, kecleon 5',
@@ -161,12 +182,14 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, relicanth 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-125': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'seel, finneon, frillish',
   },
   'hoenn-route-126': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
@@ -174,12 +197,14 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, relicanth 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-127': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-128': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
@@ -187,6 +212,7 @@ export default {
     'good-rod': 'magikarp 60, luvdisc 35, wailmer 5',
     'super-rod': 'luvdisc 60, wailmer 35, corsola 5',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, corsola 4, relicanth 1',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-129': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
@@ -194,6 +220,7 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, relicanth 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-130': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
@@ -201,35 +228,41 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 60, horsea 35, seadra 5',
     seaweed: 'chinchou 50, clamperl 30, lanturn 15, relicanth 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-131': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 60, horsea 35, seadra 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-132': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 60, horsea 35, seadra 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-133': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 60, horsea 35, seadra 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'hoenn-route-134': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 60, horsea 35, seadra 5',
+    dexnav: 'finneon, frillish, alomomola',
   },
   'battle-resort': {
     surf: 'tentacruel 50, pelipper 19',
     'old-rod': 'magikarp 65, tentacool 35',
     'good-rod': 'magikarp 60, tentacool 35',
+    dexnav: 'remoraid, octillery, mantine, mantyke',
   },
   'cave-of-origin': {
     walk: 'golbat 69, mawile 31 OR, sableye 31 AS',
@@ -250,16 +283,19 @@ export default {
   'fiery-path': {
     walk: 'numel 40, koffing 30 OR, grimer 30 AS, slugma 10, torkoal 10, koffing 5 AS, machop 5, grimer 5 OR',
     horde: 'numel 60, koffing 35 OR, grimer 35 AS, slugma 5',
+    dexnav: 'diglett, tyrogue, roggenrola',
   },
   'granite-cave': {
     walk: 'zubat 40, makuhita 40, aron 30, abra 20, mawile 20 OR, sableye 20 AS, geodude 5',
     horde:
       'zubat 60, makuhita 35, geodude 35, aron 35, mawile 5 OR, sableye 5 AS',
     'rock-smash': 'geodude 84, nosepass 16',
+    dexnav: 'onix, timburr, axew',
   },
   'jagged-pass': {
     walk: 'numel 40, machop 40, spoink 20',
     horde: 'machop 60, spoink 35',
+    dexnav: 'mankey, ponyta, tyrogue',
   },
   'lilycove-city': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
@@ -275,6 +311,7 @@ export default {
     'old-rod': 'magikarp 65, goldeen 35',
     'good-rod': 'magikarp 60, goldeen 35, barboach 5',
     'super-rod': 'barboach 100, whiscash 5',
+    dexnav: 'clefairy, druddigon, deino',
   },
   'mossdeep-city': {
     surf: 'tentacool 50, pelipper 35, tentacruel 15',
@@ -285,6 +322,7 @@ export default {
   'mt-pyre': {
     walk: 'shuppet 65, meditite 40, duskull 35, vulpix 15, wingull 5, chimecho 5',
     horde: 'shuppet 60, meditite 35, vulpix 5',
+    dexnav: 'growlithe, bronzor, elgyem',
   },
   'new-mauville': {
     walk: 'magnemite 50, voltorb 50',
@@ -305,6 +343,7 @@ export default {
   'petalburg-woods': {
     walk: 'zigzagoon 30, wurmple 30, silcoon 10, cascoon 10, shroomish 10, taillow 5, slakoth 5',
     horde: 'wurmple 60, zigzagoon 35, shroomish 5',
+    dexnav: 'paras, cottonee, phantump',
   },
   'rusturf-tunnel': {
     walk: 'whismur 100',
@@ -318,6 +357,7 @@ export default {
     'old-rod': 'magikarp 65, goldeen 35',
     'good-rod': 'magikarp 65, goldeen 35',
     'super-rod': 'seaking 100',
+    dexnav: 'kakuna, pidgeotto, buneary',
   },
   'scorched-slab': {
     walk: 'golbat 100',
@@ -356,10 +396,12 @@ export default {
     'good-rod': 'magikarp 60, tentacool 35, wailmer 5',
     'super-rod': 'wailmer 100',
     'rock-smash': 'graveler 100',
+    dexnav: 'dewgong, delibird, cubchoo',
   },
   'sky-pillar': {
     walk: 'golbat 30, claydol 30, mawile 10 OR, sableye 10 AS',
-    horde: 'golbat 60, swablu 5',
+    horde: 'golbat 60, swablu 5, ariados 35',
+    dexnav: 'ariados',
   },
   'slateport-city': {
     surf: 'tentacool 65, wingull 30, pelipper 5',
@@ -392,5 +434,108 @@ export default {
     'old-rod': 'magikarp 65, tentacool 35, goldeen 35',
     'good-rod': 'magikarp 60, luvdisc 35, goldeen 35, wailmer 5, barboach 5',
     'super-rod': 'barboach 100, luvdisc 60, wailmer 40',
+  },
+  // Mirage spots with only the Pokémon outside the Hoenn dex
+  'mirage-cave-north-of-fallarbor-town': {
+    walk: 'tynamo 60, slowpoke 40',
+  },
+  'mirage-cave-north-of-fortree-city': {
+    walk: 'excadrill 30, klink 30, tynamo 30, onix 10',
+  },
+  'mirage-cave-north-of-route-124': {
+    'rock-smash': 'boldore 15',
+    walk: 'klink 60, cofagrigus 40',
+  },
+  'mirage-cave-north-of-route-132': {
+    walk: 'ditto 40, excadrill 30, tynamo 30',
+  },
+  'mirage-cave-south-of-route-107': {
+    walk: 'unown 100',
+  },
+  'mirage-cave-south-of-route-131': {
+    walk: 'tynamo 60, cofagrigus 30, slowpoke 10',
+  },
+  'mirage-cave-southeast-of-route-129': {
+    walk: 'tynamo 60, onix 40',
+    'rock-smash': 'boldore 15',
+  },
+  'mirage-cave-west-of-route-115': {
+    'rock-smash': 'boldore 15',
+    walk: 'klink 60, tynamo 40',
+  },
+  'mirage-forest-east-of-mossdeep-city': {
+    walk: 'tangela 30, sunkern 30, glameow 30, minccino 10',
+  },
+  'mirage-forest-north-of-lilycove-city': {
+    walk: 'tangela 30, sunkern 30, purugly 30, cherrim 10',
+  },
+  'mirage-forest-north-of-route-111': {
+    walk: 'kricketune 60, larvesta 40',
+  },
+  'mirage-forest-north-of-route-124': {
+    walk: 'tangela 30, sunkern 30, purugly 30',
+  },
+  'mirage-forest-south-of-route-109': {
+    walk: 'audino 90, sunkern 10',
+  },
+  'mirage-forest-south-of-route-132': {
+    walk: 'sunkern 60, petilil 30, audino 10',
+  },
+  'mirage-forest-west-of-route-105': {
+    walk: 'forretress 60, happiny 40',
+  },
+  'mirage-forest-west-of-route-114': {
+    walk: 'tangela 30, sunkern 30, purugly 30, petilil 10',
+  },
+  'mirage-island-north-of-route-113': {
+    walk: 'darmanitan 60, larvesta 40',
+  },
+  'mirage-island-north-of-route-124': {
+    walk: 'venomoth 30, zebstrika 30, persian 10',
+  },
+  'mirage-island-north-of-route-125': {
+    walk: 'purugly 60, porygon 40',
+  },
+  'mirage-island-south-of-pacifidlog-town': {
+    walk: 'audino 90',
+    'rock-smash': 'binacle 15',
+  },
+  'mirage-island-south-of-route-132': {
+    walk: 'munna 60, ditto 40',
+  },
+  'mirage-island-south-of-route-134': {
+    walk: 'venomoth 30, zebstrika 30, maractus 10',
+    'rock-smash': 'binacle 15',
+  },
+  'mirage-island-west-of-dewford-town': {
+    walk: 'tangela 30, zebstrika 30, venomoth 10',
+  },
+  'mirage-island-west-of-route-104': {
+    walk: 'venomoth 30, zebstrika 30, darmanitan 10',
+  },
+  'mirage-mountain-east-of-route-125': {
+    walk: 'darmanitan 60, magby 40',
+  },
+  'mirage-mountain-north-of-lilycove-city': {
+    walk: 'forretress 30, kricketune 30, rufflet 10',
+  },
+  'mirage-mountain-north-of-route-125': {
+    walk: 'audino 60, happiny 30, tangela 10',
+  },
+  'mirage-mountain-northeast-of-route-125': {
+    walk: 'forretress 30, kricketune 30, vullaby 10',
+  },
+  'mirage-mountain-south-of-route-129': {
+    walk: 'zebstrika 60, elekid 40',
+  },
+  'mirage-mountain-south-of-route-131': {
+    walk: 'forretress 30, kricketune 30',
+  },
+  'mirage-mountain-southeast-of-route-129': {
+    walk: 'munna 30, porygon 10',
+    'rock-smash': 'crustle 15',
+  },
+  'mirage-mountain-west-of-route-104': {
+    walk: 'forretress 30, kricketune 30, stantler 10',
   },
 };

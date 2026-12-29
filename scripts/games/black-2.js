@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const starter = {
   locations: [{ where: 'Aspertia City', how: 'Starter from Bianca' }],
   note: 'Each game gives one of the three. The third takes another save, then breed.',
@@ -108,8 +110,81 @@ const calls = (no, names, species, sprite) => ({
 });
 const EITHER = 'Yancy or Curtis';
 
+// Wild Pokémon outside the Unova dex by how they are found
+const GROTTOES =
+  'butterfree beedrill nidoran-f nidoran-m venonat dragonite murkrow granbull lombre breloom hariyama medicham manectric bagon bibarel pachirisu chatot';
+const PRESERVE = 'gyarados noctowl girafarig nuzleaf shiftry kecleon';
+const FISHING =
+  'poliwag poliwhirl poliwrath shellder cloyster krabby kingler horsea seadra goldeen seaking dragonair chinchou lanturn politoed qwilfish kingdra carvanha sharpedo barboach whiscash feebas milotic clamperl huntail gorebyss relicanth luvdisc finneon lumineon';
+const SWARMS =
+  'fearow slowpoke farfetchd doduo hypno mr-mime furret ledian ariados natu sudowoodo hoppip quagsire pineco swellow masquerain plusle minun volbeat illumise swalot cacturne hippowdon';
+// PokeAPI is missing these
+const missing = {
+  'route-1': { swarm: 'farfetchd 40' },
+  'route-3': { swarm: 'volbeat 40 B2, illumise 40 W2' },
+  'route-5': { swarm: 'natu 40' },
+  'route-6': { swarm: 'plusle 40 B2, minun 40 W2' },
+  'route-7': { swarm: 'furret 40' },
+  'route-8': { swarm: 'quagsire 40' },
+  'route-9': { swarm: 'swalot 40' },
+  'route-11': { swarm: 'masquerain 40' },
+  'route-12': { swarm: 'doduo 40' },
+  'route-13': { swarm: 'swellow 40' },
+  'route-15': { swarm: 'fearow 40' },
+  'route-16': { swarm: 'pineco 40' },
+  'route-18': { swarm: 'hoppip 40' },
+  'route-20': { swarm: 'sudowoodo 40 B2, mr-mime 40 W2' },
+  'route-22': { swarm: 'ariados 40 B2, ledian 40 W2' },
+  'abundant-shrine': { swarm: 'slowpoke 40' },
+  'desert-resort': { swarm: 'hippowdon 40' },
+  dreamyard: { swarm: 'hypno 40' },
+  'reversal-mountain': { swarm: 'cacturne 40' },
+};
+/** Pokémon that fill the Hidden Grottoes in a Funfest Mission. */
+const funfest = (no, species, only, mission) => ({
+  no,
+  species,
+  only,
+  kind: 'wild',
+  where: 'Hidden Grottoes',
+  how: `During the Funfest Mission “${mission}”`,
+  note: 'The mission opens after the one called “Search Hidden Grottoes!”.',
+});
+/** Pokémon revived from a fossil. */
+const revived = (no, species, name) => ({
+  no,
+  species,
+  kind: 'fossil',
+  level: 25,
+  where: 'Twist Mountain',
+  how: `${name} with the National Dex, revived in Nacrene City`,
+  note: 'A worker there gives one random fossil a day.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  {
+    title: 'Hidden Grottoes and Nature Preserve',
+    entries: [
+      ...wild(1047, GROTTOES),
+      funfest(1064, 'glameow', 'white-2', 'Quiet Hidden Grottoes!'),
+      funfest(1065, 'stunky', 'black-2', 'Noisy Hidden Grottoes!'),
+      ...wild(1066, PRESERVE),
+    ],
+  },
+  { title: 'Fishing', entries: wild(1072, FISHING) },
+  {
+    title: 'Swarms and fossils',
+    entries: [
+      ...wild(1102, SWARMS),
+      revived(1125, 'omanyte', 'Helix Fossil'),
+      revived(1126, 'kabuto', 'Dome Fossil'),
+      revived(1127, 'aerodactyl', 'Old Amber'),
+      revived(1128, 'lileep', 'Root Fossil'),
+      revived(1129, 'anorith', 'Claw Fossil'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [
@@ -327,6 +402,7 @@ export default {
   generation: 5,
   pokedex: 'updated-unova',
   starters: ['snivy', 'tepig', 'oshawott'],
+  missing,
   // Places after the Pokémon League
   late: (where) =>
     /^(Route (1|2|3|8|15|17|18)$|Pinwheel|Wellspring|Dreamyard|Twist|Icirrus|Moor of|Dragonspiral|P2|Nature|Clay|Underground|Marvelous|Striaton|Nacrene)/.test(

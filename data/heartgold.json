@@ -7508,6 +7508,3425 @@
     ],
     "extraBoxes": [
         {
+            "title": "Swarms",
+            "pokemon": [
+                {
+                    "no": 1025,
+                    "nationalNo": 261,
+                    "slug": "poochyena",
+                    "name": "Poochyena",
+                    "types": ["dark"],
+                    "abilities": ["Run Away", "Quick Feet"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 1",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1026,
+                    "nationalNo": 278,
+                    "slug": "wingull",
+                    "name": "Wingull",
+                    "types": ["water", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vermilion City",
+                            "how": "Surfing during a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1027,
+                    "nationalNo": 280,
+                    "slug": "ralts",
+                    "name": "Ralts",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize", "Trace"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 34",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1028,
+                    "nationalNo": 302,
+                    "slug": "sableye",
+                    "name": "Sableye",
+                    "types": ["dark", "ghost"],
+                    "abilities": ["Keen Eye", "Stall"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 9",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1029,
+                    "nationalNo": 303,
+                    "slug": "mawile",
+                    "name": "Mawile",
+                    "types": ["steel"],
+                    "abilities": ["Hyper Cutter", "Intimidate"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 9",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1030,
+                    "nationalNo": 316,
+                    "slug": "gulpin",
+                    "name": "Gulpin",
+                    "types": ["poison"],
+                    "abilities": ["Liquid Ooze", "Sticky Hold"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1031,
+                    "nationalNo": 333,
+                    "slug": "swablu",
+                    "name": "Swablu",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Natural Cure"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 45",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1032,
+                    "nationalNo": 340,
+                    "slug": "whiscash",
+                    "name": "Whiscash",
+                    "types": ["water", "ground"],
+                    "abilities": ["Oblivious", "Anticipation"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Violet City",
+                            "how": "Fishing with the Good Rod during a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1033,
+                    "nationalNo": 343,
+                    "slug": "baltoy",
+                    "name": "Baltoy",
+                    "types": ["ground", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1034,
+                    "nationalNo": 366,
+                    "slug": "clamperl",
+                    "name": "Clamperl",
+                    "types": ["water"],
+                    "abilities": ["Shell Armor"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 19",
+                            "how": "Surfing during a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 369,
+                    "slug": "relicanth",
+                    "name": "Relicanth",
+                    "types": ["water", "rock"],
+                    "abilities": ["Swift Swim", "Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 12",
+                            "how": "Fishing with the Good Rod during a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 370,
+                    "slug": "luvdisc",
+                    "name": "Luvdisc",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 27",
+                            "how": "Surfing during a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 427,
+                    "slug": "buneary",
+                    "name": "Buneary",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Klutz"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 25",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 401,
+                    "slug": "kricketot",
+                    "name": "Kricketot",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Viridian Forest",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Headbutt and Bug-Catching Contest",
+            "pokemon": [
+                {
+                    "no": 1039,
+                    "nationalNo": 265,
+                    "slug": "wurmple",
+                    "name": "Wurmple",
+                    "types": ["bug"],
+                    "abilities": ["Shield Dust"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 12",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Viridian City",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Fuchsia City",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Pallet Town",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 2",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 15",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Pewter City",
+                            "how": "Shaking trees with Headbutt"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 273,
+                    "slug": "seedot",
+                    "name": "Seedot",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Viridian Forest",
+                            "how": "Shaking trees with Headbutt"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 276,
+                    "slug": "taillow",
+                    "name": "Taillow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Guts"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cherrygrove City",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 285,
+                    "slug": "shroomish",
+                    "name": "Shroomish",
+                    "types": ["grass"],
+                    "abilities": ["Effect Spore", "Poison Heal"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Viridian Forest",
+                            "how": "Shaking trees with Headbutt"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 287,
+                    "slug": "slakoth",
+                    "name": "Slakoth",
+                    "types": ["normal"],
+                    "abilities": ["Truant"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 25",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 396,
+                    "slug": "starly",
+                    "name": "Starly",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pewter City",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 412,
+                    "slug": "burmy",
+                    "name": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 38",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 415,
+                    "slug": "combee",
+                    "name": "Combee",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Honey Gather"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cerulean City",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Vermilion City",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Celadon City",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 5",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 16",
+                            "how": "Shaking trees with Headbutt"
+                        },
+                        {
+                            "where": "Route 25",
+                            "how": "Shaking trees with Headbutt"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1047,
+                    "nationalNo": 420,
+                    "slug": "cherubi",
+                    "name": "Cherubi",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Shaking trees with Headbutt (only a few special trees)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 266,
+                    "slug": "silcoon",
+                    "name": "Silcoon",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 267,
+                    "slug": "beautifly",
+                    "name": "Beautifly",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Saturdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 268,
+                    "slug": "cascoon",
+                    "name": "Cascoon",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Saturdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1051,
+                    "nationalNo": 269,
+                    "slug": "dustox",
+                    "name": "Dustox",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shield Dust"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1052,
+                    "nationalNo": 290,
+                    "slug": "nincada",
+                    "name": "Nincada",
+                    "types": ["bug", "ground"],
+                    "abilities": ["Compound Eyes"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Thursdays or on Saturdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1053,
+                    "nationalNo": 402,
+                    "slug": "kricketune",
+                    "name": "Kricketune",
+                    "types": ["bug"],
+                    "abilities": ["Swarm"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "National Park",
+                            "how": "Bug-Catching Contest with the National Dex on Thursdays or on Saturdays"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Hoenn and Sinnoh Sounds",
+            "pokemon": [
+                {
+                    "no": 1054,
+                    "nationalNo": 263,
+                    "slug": "zigzagoon",
+                    "name": "Zigzagoon",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Gluttony"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sprout Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Burned Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Bell Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1055,
+                    "nationalNo": 264,
+                    "slug": "linoone",
+                    "name": "Linoone",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Gluttony"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 30",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 31",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 32",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Ruins of Alph",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 34",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 35",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 42",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 43",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 44",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 45",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 47",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 26",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 27",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 28",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 9",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 10",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 24",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 25",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1056,
+                    "nationalNo": 293,
+                    "slug": "whismur",
+                    "name": "Whismur",
+                    "types": ["normal"],
+                    "abilities": ["Soundproof"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 30",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 31",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 32",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Ruins of Alph",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 34",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 35",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 42",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 43",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 44",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 45",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 47",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 26",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 27",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 28",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 9",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 10",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 24",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 25",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1057,
+                    "nationalNo": 296,
+                    "slug": "makuhita",
+                    "name": "Makuhita",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Union Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Slowpoke Well",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Whirl Islands",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Mortar",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Ice Path",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Dark Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Cliff Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Seafoam Islands",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Moon",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Rock Tunnel",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Tohjo Falls",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Diglett's Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Cerulean Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1058,
+                    "nationalNo": 311,
+                    "slug": "plusle",
+                    "name": "Plusle",
+                    "types": ["electric"],
+                    "abilities": ["Plus"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 29",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 33",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "National Park",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 36",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 37",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 38",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 39",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 46",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 48",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 2",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 5",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 15",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 16",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1059,
+                    "nationalNo": 312,
+                    "slug": "minun",
+                    "name": "Minun",
+                    "types": ["electric"],
+                    "abilities": ["Minus"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 29",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 33",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "National Park",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 36",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 37",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 38",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 39",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 46",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 48",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 2",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 5",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 15",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 16",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1060,
+                    "nationalNo": 322,
+                    "slug": "numel",
+                    "name": "Numel",
+                    "types": ["fire", "ground"],
+                    "abilities": ["Oblivious", "Simple"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Ilex Forest",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Viridian Forest",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1061,
+                    "nationalNo": 325,
+                    "slug": "spoink",
+                    "name": "Spoink",
+                    "types": ["psychic"],
+                    "abilities": ["Thick Fat", "Own Tempo"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Ilex Forest",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Viridian Forest",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1062,
+                    "nationalNo": 327,
+                    "slug": "spinda",
+                    "name": "Spinda",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Tangled Feet"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sprout Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Burned Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Bell Tower",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1063,
+                    "nationalNo": 359,
+                    "slug": "absol",
+                    "name": "Absol",
+                    "types": ["dark"],
+                    "abilities": ["Pressure", "Super Luck"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Union Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Slowpoke Well",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Whirl Islands",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Mortar",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Ice Path",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Dark Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Cliff Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Seafoam Islands",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Mt. Moon",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Rock Tunnel",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Tohjo Falls",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Diglett's Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        },
+                        {
+                            "where": "Cerulean Cave",
+                            "how": "With the Hoenn Sound on the radio on Wednesdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1064,
+                    "nationalNo": 307,
+                    "slug": "meditite",
+                    "name": "Meditite",
+                    "types": ["fighting", "psychic"],
+                    "abilities": ["Pure Power"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sprout Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Burned Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Bell Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1065,
+                    "nationalNo": 399,
+                    "slug": "bidoof",
+                    "name": "Bidoof",
+                    "types": ["normal"],
+                    "abilities": ["Simple", "Unaware"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 30",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 31",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 32",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Ruins of Alph",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 34",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 35",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 42",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 43",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 44",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 45",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 47",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 26",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 27",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 28",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 9",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 10",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 24",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 25",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1066,
+                    "nationalNo": 403,
+                    "slug": "shinx",
+                    "name": "Shinx",
+                    "types": ["electric"],
+                    "abilities": ["Rivalry", "Intimidate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 29",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 33",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "National Park",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 36",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 37",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 38",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 39",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 46",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 48",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 2",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 5",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 15",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 16",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1067,
+                    "nationalNo": 406,
+                    "slug": "budew",
+                    "name": "Budew",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Natural Cure", "Poison Point"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Ilex Forest",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Viridian Forest",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1068,
+                    "nationalNo": 418,
+                    "slug": "buizel",
+                    "name": "Buizel",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 30",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 31",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 32",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Ruins of Alph",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 34",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 35",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 42",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 43",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 44",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 45",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 47",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 26",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 27",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 28",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 9",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 10",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 13",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 24",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Route 25",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1069,
+                    "nationalNo": 433,
+                    "slug": "chingling",
+                    "name": "Chingling",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Union Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Slowpoke Well",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Whirl Islands",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Mortar",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Ice Path",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Dark Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Cliff Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Seafoam Islands",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Moon",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Rock Tunnel",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Tohjo Falls",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Diglett's Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Cerulean Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1070,
+                    "nationalNo": 436,
+                    "slug": "bronzor",
+                    "name": "Bronzor",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Levitate", "Heatproof"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Union Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Slowpoke Well",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Whirl Islands",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Mortar",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Ice Path",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Dark Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Cliff Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Seafoam Islands",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Silver",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Mt. Moon",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Rock Tunnel",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Tohjo Falls",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Diglett's Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Cerulean Cave",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sprout Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Burned Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Bell Tower",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1072,
+                    "nationalNo": 455,
+                    "slug": "carnivine",
+                    "name": "Carnivine",
+                    "types": ["grass"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Ilex Forest",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        },
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        },
+                        {
+                            "where": "Viridian Forest",
+                            "how": "With the Sinnoh Sound on the radio on Thursdays"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Safari Zone 1",
+            "pokemon": [
+                {
+                    "no": 1073,
+                    "nationalNo": 270,
+                    "slug": "lotad",
+                    "name": "Lotad",
+                    "types": ["water", "grass"],
+                    "abilities": ["Swift Swim", "Rain Dish"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1074,
+                    "nationalNo": 271,
+                    "slug": "lombre",
+                    "name": "Lombre",
+                    "types": ["water", "grass"],
+                    "abilities": ["Swift Swim", "Rain Dish"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1075,
+                    "nationalNo": 274,
+                    "slug": "nuzleaf",
+                    "name": "Nuzleaf",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1076,
+                    "nationalNo": 283,
+                    "slug": "surskit",
+                    "name": "Surskit",
+                    "types": ["bug", "water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1077,
+                    "nationalNo": 284,
+                    "slug": "masquerain",
+                    "name": "Masquerain",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Intimidate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "Surfing with the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1078,
+                    "nationalNo": 286,
+                    "slug": "breloom",
+                    "name": "Breloom",
+                    "types": ["grass", "fighting"],
+                    "abilities": ["Effect Spore", "Poison Heal"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1079,
+                    "nationalNo": 288,
+                    "slug": "vigoroth",
+                    "name": "Vigoroth",
+                    "types": ["normal"],
+                    "abilities": ["Vital Spirit"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1080,
+                    "nationalNo": 298,
+                    "slug": "azurill",
+                    "name": "Azurill",
+                    "types": ["normal"],
+                    "abilities": ["Thick Fat", "Huge Power"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1081,
+                    "nationalNo": 299,
+                    "slug": "nosepass",
+                    "name": "Nosepass",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Magnet Pull"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1082,
+                    "nationalNo": 304,
+                    "slug": "aron",
+                    "name": "Aron",
+                    "types": ["steel", "rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1083,
+                    "nationalNo": 305,
+                    "slug": "lairon",
+                    "name": "Lairon",
+                    "types": ["steel", "rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1084,
+                    "nationalNo": 308,
+                    "slug": "medicham",
+                    "name": "Medicham",
+                    "types": ["fighting", "psychic"],
+                    "abilities": ["Pure Power"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1085,
+                    "nationalNo": 309,
+                    "slug": "electrike",
+                    "name": "Electrike",
+                    "types": ["electric"],
+                    "abilities": ["Static", "Lightning Rod"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1086,
+                    "nationalNo": 310,
+                    "slug": "manectric",
+                    "name": "Manectric",
+                    "types": ["electric"],
+                    "abilities": ["Static", "Lightning Rod"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1087,
+                    "nationalNo": 315,
+                    "slug": "roselia",
+                    "name": "Roselia",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Natural Cure", "Poison Point"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1088,
+                    "nationalNo": 324,
+                    "slug": "torkoal",
+                    "name": "Torkoal",
+                    "types": ["fire"],
+                    "abilities": ["White Smoke"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1089,
+                    "nationalNo": 328,
+                    "slug": "trapinch",
+                    "name": "Trapinch",
+                    "types": ["ground"],
+                    "abilities": ["Hyper Cutter", "Arena Trap"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1090,
+                    "nationalNo": 329,
+                    "slug": "vibrava",
+                    "name": "Vibrava",
+                    "types": ["ground", "dragon"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1091,
+                    "nationalNo": 331,
+                    "slug": "cacnea",
+                    "name": "Cacnea",
+                    "types": ["grass"],
+                    "abilities": ["Sand Veil"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1092,
+                    "nationalNo": 332,
+                    "slug": "cacturne",
+                    "name": "Cacturne",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Sand Veil"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1093,
+                    "nationalNo": 335,
+                    "slug": "zangoose",
+                    "name": "Zangoose",
+                    "types": ["normal"],
+                    "abilities": ["Immunity"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1094,
+                    "nationalNo": 336,
+                    "slug": "seviper",
+                    "name": "Seviper",
+                    "types": ["poison"],
+                    "abilities": ["Shed Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1095,
+                    "nationalNo": 337,
+                    "slug": "lunatone",
+                    "name": "Lunatone",
+                    "types": ["rock", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1096,
+                    "nationalNo": 338,
+                    "slug": "solrock",
+                    "name": "Solrock",
+                    "types": ["rock", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1097,
+                    "nationalNo": 339,
+                    "slug": "barboach",
+                    "name": "Barboach",
+                    "types": ["water", "ground"],
+                    "abilities": ["Oblivious", "Anticipation"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "Fishing with the Super Rod with the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1098,
+                    "nationalNo": 341,
+                    "slug": "corphish",
+                    "name": "Corphish",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "Fishing with the Good Rod with the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1099,
+                    "nationalNo": 353,
+                    "slug": "shuppet",
+                    "name": "Shuppet",
+                    "types": ["ghost"],
+                    "abilities": ["Insomnia", "Frisk"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1100,
+                    "nationalNo": 354,
+                    "slug": "banette",
+                    "name": "Banette",
+                    "types": ["ghost"],
+                    "abilities": ["Insomnia", "Frisk"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1101,
+                    "nationalNo": 355,
+                    "slug": "duskull",
+                    "name": "Duskull",
+                    "types": ["ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1102,
+                    "nationalNo": 356,
+                    "slug": "dusclops",
+                    "name": "Dusclops",
+                    "types": ["ghost"],
+                    "abilities": ["Pressure"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Safari Zone 2",
+            "pokemon": [
+                {
+                    "no": 1103,
+                    "nationalNo": 313,
+                    "slug": "volbeat",
+                    "name": "Volbeat",
+                    "types": ["bug"],
+                    "abilities": ["Illuminate", "Swarm"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1104,
+                    "nationalNo": 314,
+                    "slug": "illumise",
+                    "name": "Illumise",
+                    "types": ["bug"],
+                    "abilities": ["Oblivious", "Tinted Lens"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1105,
+                    "nationalNo": 358,
+                    "slug": "chimecho",
+                    "name": "Chimecho",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1106,
+                    "nationalNo": 363,
+                    "slug": "spheal",
+                    "name": "Spheal",
+                    "types": ["ice", "water"],
+                    "abilities": ["Thick Fat", "Ice Body"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1107,
+                    "nationalNo": 371,
+                    "slug": "bagon",
+                    "name": "Bagon",
+                    "types": ["dragon"],
+                    "abilities": ["Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1108,
+                    "nationalNo": 372,
+                    "slug": "shelgon",
+                    "name": "Shelgon",
+                    "types": ["dragon"],
+                    "abilities": ["Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1109,
+                    "nationalNo": 375,
+                    "slug": "metang",
+                    "name": "Metang",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Clear Body"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1110,
+                    "nationalNo": 404,
+                    "slug": "luxio",
+                    "name": "Luxio",
+                    "types": ["electric"],
+                    "abilities": ["Rivalry", "Intimidate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1111,
+                    "nationalNo": 417,
+                    "slug": "pachirisu",
+                    "name": "Pachirisu",
+                    "types": ["electric"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1112,
+                    "nationalNo": 419,
+                    "slug": "floatzel",
+                    "name": "Floatzel",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1113,
+                    "nationalNo": 437,
+                    "slug": "bronzong",
+                    "name": "Bronzong",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Levitate", "Heatproof"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1114,
+                    "nationalNo": 443,
+                    "slug": "gible",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1115,
+                    "nationalNo": 447,
+                    "slug": "riolu",
+                    "name": "Riolu",
+                    "types": ["fighting"],
+                    "abilities": ["Steadfast", "Inner Focus"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1116,
+                    "nationalNo": 449,
+                    "slug": "hippopotas",
+                    "name": "Hippopotas",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 451,
+                    "slug": "skorupi",
+                    "name": "Skorupi",
+                    "types": ["poison", "bug"],
+                    "abilities": ["Battle Armor", "Sniper"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 453,
+                    "slug": "croagunk",
+                    "name": "Croagunk",
+                    "types": ["poison", "fighting"],
+                    "abilities": ["Anticipation", "Dry Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 364,
+                    "slug": "sealeo",
+                    "name": "Sealeo",
+                    "types": ["ice", "water"],
+                    "abilities": ["Thick Fat", "Ice Body"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the right blocks"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Pokéwalker and fossils",
+            "pokemon": [
+                {
+                    "no": 1120,
+                    "nationalNo": 300,
+                    "slug": "skitty",
+                    "name": "Skitty",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Normalize"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Hoenn Field course, after 5,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 320,
+                    "slug": "wailmer",
+                    "name": "Wailmer",
+                    "types": ["water"],
+                    "abilities": ["Water Veil", "Oblivious"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Warm Beach course, after 7,500 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1122,
+                    "nationalNo": 318,
+                    "slug": "carvanha",
+                    "name": "Carvanha",
+                    "types": ["water", "dark"],
+                    "abilities": ["Rough Skin"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Warm Beach course, after 7,500 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1123,
+                    "nationalNo": 352,
+                    "slug": "kecleon",
+                    "name": "Kecleon",
+                    "types": ["normal"],
+                    "abilities": ["Color Change"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Treehouse course, after 15,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1124,
+                    "nationalNo": 351,
+                    "slug": "castform",
+                    "name": "Castform",
+                    "types": ["normal"],
+                    "abilities": ["Forecast"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Treehouse course, after 15,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1125,
+                    "nationalNo": 439,
+                    "slug": "mime-jr",
+                    "name": "Mime Jr.",
+                    "types": ["psychic"],
+                    "abilities": ["Soundproof", "Filter"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Sinnoh Field course, after 25,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1126,
+                    "nationalNo": 361,
+                    "slug": "snorunt",
+                    "name": "Snorunt",
+                    "types": ["ice"],
+                    "abilities": ["Inner Focus", "Ice Body"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Icy Mountain Road course, after 30,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1127,
+                    "nationalNo": 459,
+                    "slug": "snover",
+                    "name": "Snover",
+                    "types": ["grass", "ice"],
+                    "abilities": ["Snow Warning"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Icy Mountain Road course, after 30,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1128,
+                    "nationalNo": 357,
+                    "slug": "tropius",
+                    "name": "Tropius",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Solar Power"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Big Forest course, after 40,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1129,
+                    "nationalNo": 400,
+                    "slug": "bibarel",
+                    "name": "Bibarel",
+                    "types": ["normal", "water"],
+                    "abilities": ["Simple", "Unaware"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Big Forest course, after 40,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1130,
+                    "nationalNo": 438,
+                    "slug": "bonsly",
+                    "name": "Bonsly",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Big Forest course, after 40,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1131,
+                    "nationalNo": 422,
+                    "slug": "shellos",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Stormy Beach course, after 65,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1132,
+                    "nationalNo": 456,
+                    "slug": "finneon",
+                    "name": "Finneon",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Storm Drain"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Stormy Beach course, after 65,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1133,
+                    "nationalNo": 349,
+                    "slug": "feebas",
+                    "name": "Feebas",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Quiet Cave course, after 100,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1134,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Quiet Cave course, after 100,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1135,
+                    "nationalNo": 446,
+                    "slug": "munchlax",
+                    "name": "Munchlax",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Thick Fat"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Quiet Cave course, after 100,000 watts and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1136,
+                    "nationalNo": 345,
+                    "slug": "lileep",
+                    "name": "Lileep",
+                    "types": ["rock", "grass"],
+                    "abilities": ["Suction Cups"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cliff Cave",
+                            "how": "Root Fossil from Rock Smash with the National Dex, revived in Pewter City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1137,
+                    "nationalNo": 347,
+                    "slug": "anorith",
+                    "name": "Anorith",
+                    "types": ["rock", "bug"],
+                    "abilities": ["Battle Armor"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cliff Cave",
+                            "how": "Claw Fossil from Rock Smash with the National Dex, revived in Pewter City"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -7913,6 +11332,27 @@
                         }
                     ],
                     "note": "He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver."
+                },
+                {
+                    "no": 1138,
+                    "nationalNo": 490,
+                    "slug": "manaphy",
+                    "name": "Manaphy",
+                    "types": ["water"],
+                    "abilities": ["Hydration"],
+                    "source": "ranger",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Any Poké Mart",
+                            "how": "Collect the Manaphy Egg sent from Pokémon Ranger, then hatch it"
+                        }
+                    ],
+                    "note": null
                 }
             ]
         },
@@ -8003,6 +11443,48 @@
                         }
                     ],
                     "note": "Each Arceus gives one of the three."
+                },
+                {
+                    "no": 1139,
+                    "nationalNo": 279,
+                    "slug": "pelipper",
+                    "name": "Pelipper",
+                    "types": ["water", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Sightseeing course from a Nintendo event"
+                        }
+                    ],
+                    "note": "Only Japan and South Korea had this course."
+                },
+                {
+                    "no": 1140,
+                    "nationalNo": 440,
+                    "slug": "happiny",
+                    "name": "Happiny",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokéwalker",
+                            "how": "Amity Meadow course from a Nintendo event"
+                        }
+                    ],
+                    "note": "Only Japan had this course."
                 }
             ]
         }

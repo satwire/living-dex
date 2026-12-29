@@ -116,6 +116,23 @@ export default [
     },
     // Names for several places
     groups: {
+      'Hidden Grottoes': [
+        'Route 2',
+        'Route 3',
+        'Route 5',
+        'Route 6',
+        'Route 7',
+        'Route 9',
+        'Route 13',
+        'Route 18',
+        'Route 22',
+        'Route 23',
+        'Abundant Shrine',
+        'Floccesy Ranch',
+        'Giant Chasm',
+        'Lostlorn Forest',
+        'Pinwheel Forest',
+      ],
       'Roaming Unova': [
         'Route 1',
         'Route 2',

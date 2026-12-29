@@ -70,6 +70,12 @@ const WORDS = {
   heartgold: 'HeartGold',
   soulsilver: 'SoulSilver',
   the: 'the',
+  north: 'north',
+  east: 'east',
+  south: 'south',
+  west: 'west',
+  northeast: 'northeast',
+  southeast: 'southeast',
 };
 /** Slug as words with capitals. */
 const title = (slug) =>
@@ -102,6 +108,12 @@ const TIMES = {
   morning: 'in the morning',
   day: 'during the day',
   night: 'at night',
+};
+// Days of the Bug-Catching Contest
+const DAYS = {
+  tuesday: 'on Tuesdays',
+  thursday: 'on Thursdays',
+  saturday: 'on Saturdays',
 };
 const SEASONS = {
   spring: 'in spring',
@@ -185,6 +197,7 @@ const METHODS = {
   headbutt: 'Shaking trees with Headbutt',
   seaweed: 'Underwater seaweed, requires Dive',
   'devon-scope': 'Invisible, requires the Devon Scope',
+  swarm: 'During a swarm',
   // Gen 5
   'dark-grass': 'Dark grass',
   'grass-spots': 'Rustling grass',
@@ -204,6 +217,7 @@ const METHODS = {
   'ceiling-ambush': 'Ambush from the ceiling',
   'ground-ambush': 'Ambush from the ground',
   'sky-ambush': 'Ambush from the sky',
+  dexnav: 'With the DexNav, after Groudon or Kyogre',
   'trash-can-ambush': 'Trash can',
   // Gen 7
   'bubbling-spots': 'Fishing at a bubbling spot',
@@ -350,6 +364,8 @@ const EXTRAS = {
   'headbutt-tree-rare': '(only some trees)',
   'headbutt-tree-secret': '(only a few special trees)',
   'story-progress-hall-of-fame': 'after the Hall of Fame',
+  'radio-hoenn': 'with the Hoenn Sound on the radio on Wednesdays',
+  'radio-sinnoh': 'with the Sinnoh Sound on the radio on Thursdays',
 };
 
 /** Conditions that ask something extra of the player. */
@@ -363,11 +379,10 @@ function extras(names) {
     out.push('in the daily rotation');
   if (names.includes('story-progress-national-dex'))
     out.push('with the National Dex');
-  const slot2 = names.filter(
-    (n) => n.startsWith('slot2-') && n !== 'slot2-none',
-  );
-  if (slot2.length && !names.includes('slot2-none'))
-    out.push('with a Game Boy Advance game in slot 2');
+  // Game Boy Advance game next to the DS game
+  const slot2 = names.find((n) => n.startsWith('slot2-'))?.slice(6);
+  if (slot2 && slot2 !== 'none')
+    out.push(`with ${title(slot2)} in slot 2 and the National Dex`);
   for (const [name, text] of Object.entries(EXTRAS))
     if (names.includes(name)) out.push(text);
   return out;
@@ -387,12 +402,15 @@ const encountersIn = (table, slug, versions) =>
       encounter_details: Object.entries(methods).flatMap(([method, list]) =>
         list
           .split(', ')
-          .map((entry) => entry.split(' '))
+          // Name with a chance and a game that may be left out
+          .map((entry) =>
+            entry.match(/^(\S+)(?: (\d+))?(?: (\D\S*))?$/).slice(1),
+          )
           .filter(
             ([name, , only]) =>
               name === slug && (!only || only === initials(version)),
           )
-          .map(([, chance]) => ({
+          .map(([, chance = 0]) => ({
             method: { name: method },
             chance: Number(chance),
             condition_values: [],
@@ -404,6 +422,19 @@ const encountersIn = (table, slug, versions) =>
       ? [{ location_area: { name: area }, version_details }]
       : [];
   });
+
+/** Encounters from PokeAPI and the tables in scripts/games. */
+async function encountersOf(species, id, { wild, missing, versions, skip }) {
+  const found = wild
+    ? encountersIn(wild, species.name, versions)
+    : [
+        ...(await get(`pokemon/${id}/encounters`)),
+        ...encountersIn(missing ?? {}, species.name, versions),
+      ];
+  return found.filter(
+    (area) => !skip?.(area.location_area.name, methodsIn(area), species.name),
+  );
+}
 
 /** Trade in words like "trade an Emolga". */
 const tradeFor = (slug) =>
@@ -451,11 +482,13 @@ function wildLocations(
                 : method,
         variants: [],
       };
+      // The National Dex changes the contest on two of its days
+      const daily = contest && names.includes('story-progress-national-dex');
       spot.variants.push({
         extra,
         chance: d.chance,
         times: names
-          .filter((n) => /^(time|season)-/.test(n))
+          .filter((n) => (daily ? /^weekday-/ : /^(time|season)-/).test(n))
           .map((n) => n.replace(/^\w+-/, '')),
       });
       spots.set(key, spot);
@@ -474,9 +507,18 @@ function wildLocations(
         ? some.map((t) => all[t])
         : [];
     };
-    const times = anytime ? [] : [...during(TIMES), ...during(SEASONS)];
+    const times = anytime ? [] : [TIMES, DAYS, SEASONS].flatMap(during);
+    // Several games in slot 2 become one text
+    const extra = easiest[0].extra.map((text) =>
+      easiest.every((v) => v.extra.includes(text))
+        ? text
+        : text.replace(
+            /^with \w+(?= in slot 2)/,
+            'with a Game Boy Advance game',
+          ),
+    );
     const notes = [
-      ...easiest[0].extra,
+      ...extra,
       ...(times.length === 3
         ? ['except in winter']
         : times.length
@@ -573,7 +615,7 @@ async function build(config) {
       : species.id;
     const [pokemon, encounters, chain] = await Promise.all([
       get(`pokemon/${id}`),
-      get(`pokemon/${id}/encounters`),
+      encountersOf(species, id, config),
       get(species.evolution_chain.url),
     ]);
     return {
@@ -584,17 +626,7 @@ async function build(config) {
       slug: id === species.id ? species.name : form,
       species,
       pokemon,
-      encounters: (config.wild
-        ? encountersIn(config.wild, species.name, versions)
-        : encounters
-      ).filter(
-        (area) =>
-          !config.skip?.(
-            area.location_area.name,
-            methodsIn(area),
-            species.name,
-          ),
-      ),
+      encounters,
       chain,
     };
   });
@@ -812,31 +844,39 @@ function romanGen(name) {
 
 /** Entry of an extra box. */
 async function buildEncounter(e, config) {
-  const { game, generation } = config;
+  const { game, generation, versions } = config;
   const species = await get(`pokemon-species/${e.species}`);
   const pokemon = await get(`pokemon/${e.form ?? species.id}`);
   // Places from PokeAPI unless the entry has its own
+  const encounters = e.where
+    ? []
+    : await encountersOf(species, species.id, config);
+  const found = (versions ?? [game]).filter(
+    (v) => wildLocations(encounters, v, config).length,
+  );
+  const only = e.only ?? (found.length < versions?.length ? found[0] : null);
+  const places = versions
+    ? pairLocations(encounters, config, Boolean(only))
+    : wildLocations(encounters, game, config);
   const locations = e.where
     ? [{ where: e.where, how: e.how }]
-    : wildLocations(
-        await get(`pokemon/${species.id}/encounters`),
-        game,
-        config,
-      ).map(({ where, how }) => ({ where, how: tidy(how, species) }));
+    : places.map(({ where, how }) => ({ where, how: tidy(how, species) }));
   if (!locations.length) throw new Error(`${e.species} has no place`);
+  const plain = englishName(species);
+  const name = e.name ?? [plain, e.letter].filter(Boolean).join(' ');
   return {
     no: e.no,
     nationalNo: species.id,
     slug: e.shiny ? `${e.species}-shiny` : (e.sprite ?? e.form ?? e.species),
-    name: [englishName(species), e.letter].filter(Boolean).join(' '),
-    // Name without the letter
-    species: e.letter && englishName(species),
+    name,
+    // Name without the letter or form
+    species: name === plain ? undefined : plain,
     formGeneration: e.formGeneration,
     types: typesIn(generation, pokemon),
     abilities: abilitiesIn(generation, pokemon),
     hiddenAbility: hiddenAbilityIn(generation, pokemon),
-    source: e.event ? 'event' : e.only ? 'only' : (e.source ?? game),
-    tradeFrom: e.only ? [e.only] : [],
+    source: e.event ? 'event' : only ? 'only' : (e.source ?? game),
+    tradeFrom: only ? [only] : [],
     kind: e.kind ?? 'static',
     level: e.level ?? null,
     evolution: null,

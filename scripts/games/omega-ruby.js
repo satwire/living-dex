@@ -1,4 +1,5 @@
-import wild from './omega-ruby-wild.js';
+import { wild } from './entries.js';
+import table from './omega-ruby-wild.js';
 
 const starter = {
   locations: [
@@ -117,8 +118,92 @@ const BEAST = 'requires Ho-Oh or Lugia in the party';
 const LAKE = 'requires three Pokémon at full friendship in the party';
 const SWORD = 'requires three Pokémon with full effort values in the party';
 
+// Wild Pokémon outside the Hoenn dex by how they are found
+const DEXNAV_1 =
+  'kakuna pidgeotto rattata raticate clefairy paras diglett mankey growlithe ponyta seel dewgong hypno krabby eevee aipom misdreavus remoraid octillery delibird mantine tyrogue luxio shellos buneary bronzor chatot gible skorupi finneon';
+const DEXNAV_2 =
+  'mantyke lillipup pidove roggenrola timburr tympole throh sawk sewaddle cottonee sandile dwebble scraggy trubbish zorua gothita deerling frillish alomomola joltik elgyem axew cubchoo druddigon bouffalant deino skrelp clauncher klefki phantump';
+const MIRAGE_1 =
+  'venomoth persian slowpoke onix tangela ditto porygon sunkern unown forretress stantler elekid magby kricketune cherrim glameow purugly happiny';
+const MIRAGE_2 =
+  'munna zebstrika boldore excadrill audino petilil darmanitan maractus crustle cofagrigus minccino klink tynamo rufflet vullaby larvesta binacle';
+/** Flock in the sky. */
+const flock = (no, species) => ({
+  no,
+  species,
+  kind: 'wild',
+  level: 45,
+  where: 'Sky over Hoenn',
+  how: 'In a flock while soaring with the Eon Flute',
+});
+/** Pokémon revived from a fossil. */
+const revived = (no, species, name, only) => ({
+  no,
+  species,
+  only,
+  kind: 'fossil',
+  level: 20,
+  where: 'Mirage spots',
+  how: `${name} from Rock Smash, revived in Rustboro City`,
+});
+/** Cosplay Pikachu in a costume. */
+const costume = (no, form, name) => ({
+  no,
+  species: 'pikachu',
+  form: `pikachu-${form}`,
+  name,
+  formGeneration: 6,
+  kind: 'gift',
+  level: 20,
+  where: 'Contest Halls',
+  how: 'Cosplay Pikachu in this costume from the green room',
+  note: 'Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  { title: 'DexNav 1', entries: wild(1055, DEXNAV_1) },
+  { title: 'DexNav 2', entries: wild(1085, DEXNAV_2) },
+  { title: 'Mirage spots 1', entries: wild(1115, MIRAGE_1) },
+  { title: 'Mirage spots 2', entries: wild(1133, MIRAGE_2) },
+  {
+    title: 'Sky and fossils',
+    entries: [
+      ...wild(1150, 'ariados'),
+      flock(1151, 'murkrow'),
+      flock(1152, 'drifloon'),
+      flock(1153, 'braviary'),
+      revived(1154, 'omanyte', 'Helix Fossil', AS),
+      revived(1155, 'kabuto', 'Dome Fossil', OR),
+      revived(1156, 'aerodactyl', 'Old Amber'),
+      revived(1157, 'cranidos', 'Skull Fossil', AS),
+      revived(1158, 'shieldon', 'Armor Fossil', OR),
+      revived(1159, 'tirtouga', 'Cover Fossil', AS),
+      revived(1160, 'archen', 'Plume Fossil', OR),
+    ],
+  },
+  {
+    title: 'Cosplay Pikachu',
+    entries: [
+      {
+        no: 1021,
+        species: 'pikachu',
+        form: 'pikachu-cosplay',
+        formGeneration: 6,
+        kind: 'gift',
+        level: 20,
+        where: 'Contest Halls',
+        how: 'Gift after a first contest',
+        note: 'It comes in a costume, which the green room takes off. Cosplay Pikachu cannot evolve or breed.',
+      },
+      costume(1161, 'rock-star', 'Pikachu Rock Star'),
+      costume(1162, 'belle', 'Pikachu Belle'),
+      costume(1163, 'pop-star', 'Pikachu Pop Star'),
+      costume(1164, 'phd', 'Pikachu, Ph.D.'),
+      costume(1165, 'libre', 'Pikachu Libre'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [
@@ -166,17 +251,6 @@ const EXTRA_BOXES = [
         level: 1,
         where: 'Lavaridge Town',
         how: 'Egg from the woman at the hot springs, after Groudon or Kyogre',
-      },
-      {
-        no: 1021,
-        species: 'pikachu',
-        form: 'pikachu-cosplay',
-        formGeneration: 6,
-        kind: 'gift',
-        level: 20,
-        where: 'Contest Halls',
-        how: 'Gift after a first contest',
-        note: 'Cosplay Pikachu cannot evolve or breed.',
       },
     ],
   },
@@ -324,7 +398,7 @@ export default {
   pokedex: 'updated-hoenn',
   starters: ['treecko', 'torchic', 'mudkip'],
   // PokeAPI is missing most of these two games
-  wild,
+  wild: table,
   // Places after the Pokémon League
   late: (where) => /^(Sky Pillar|Victory Road|Ever Grande)/.test(where),
   special: SPECIAL,

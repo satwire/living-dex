@@ -1,4 +1,4 @@
-import sun, { islandScan } from './sun.js';
+import sun, { cap, islandScan } from './sun.js';
 
 const [US, UM] = ['ultra-sun', 'ultra-moon'];
 const starter = {
@@ -266,6 +266,22 @@ const wormholes = (first, colours) => ({
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  {
+    title: 'Pikachu in a cap',
+    entries: [
+      cap(1109, 'Original', 1),
+      cap(1110, 'Hoenn', 6),
+      cap(1111, 'Sinnoh', 9),
+      cap(1112, 'Unova', 13),
+      cap(1113, 'Kalos', 17),
+      cap(1114, 'Alola', 19),
+      {
+        ...cap(1115, 'Partner', 21),
+        where: 'Pikachu Valley',
+        how: 'From a deliveryman, requires its QR Code',
+      },
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [

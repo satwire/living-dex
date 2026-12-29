@@ -1,3 +1,5 @@
+import { wild } from './entries.js';
+
 const starter = {
   locations: [
     { where: 'Nuvema Town', how: "Starter from Professor Juniper's gift box" },
@@ -109,8 +111,132 @@ const SPECIAL = {
   ),
 };
 
+// Wild Pokémon outside the Unova dex by how they are found
+const GRASS_1 =
+  'metapod kakuna raticate fearow sandslash clefairy vulpix jigglypuff golbat venomoth golduck graveler rapidash onix marowak lickitung tangela kangaskhan jynx pinsir ditto noctowl ledian ariados sunkern murkrow misdreavus dunsparce';
+const GRASS_2 =
+  'gligar shuckle heracross sneasel piloswine delibird stantler pupitar swellow sableye mawile altaria zangoose seviper lunatone solrock claydol tropius chimecho absol metang bibarel kricketune combee cherrim drifblim bronzong riolu';
+const RUSTLING =
+  'butterfree beedrill clefable ninetales wigglytuff crobat sunflora tyranitar metagross vespiquen mismagius honchkrow tangrowth gliscor mamoswine';
+const SURFING =
+  'slowpoke slowbro seel dewgong staryu starmie lapras slowking corsola mantine wingull pelipper wailmer wailord spheal sealeo walrein buizel floatzel mantyke';
+const FISHING =
+  'poliwag shellder krabby horsea goldeen dratini chinchou remoraid carvanha barboach clamperl finneon';
+const RIPPLES =
+  'poliwhirl poliwrath cloyster kingler seadra seaking dragonair dragonite lanturn politoed qwilfish octillery kingdra sharpedo whiscash feebas milotic huntail gorebyss relicanth luvdisc lumineon';
+const SWARMS =
+  'paras mankey farfetchd doduo exeggcute sentret yanma pineco houndour smeargle tyrogue poochyena shroomish plusle minun volbeat illumise shuppet wynaut hippopotas croagunk';
+// PokeAPI is missing these
+const missing = {
+  'route-1': { swarm: 'farfetchd 40' },
+  'route-2': { swarm: 'wynaut 40' },
+  'route-3': { swarm: 'volbeat 40 B, illumise 40 W' },
+  'route-4': { swarm: 'hippopotas 40' },
+  'route-5': { swarm: 'smeargle 40' },
+  'route-6': { swarm: 'plusle 40 B, minun 40 W' },
+  'route-7': { swarm: 'sentret 40' },
+  'route-8': { swarm: 'croagunk 40' },
+  'route-9': { swarm: 'houndour 40 B, poochyena 40 W' },
+  'route-10': { swarm: 'tyrogue 40' },
+  'route-11': { swarm: 'shroomish 40 B, paras 40 W' },
+  'route-12': { swarm: 'doduo 40' },
+  'route-13': { swarm: 'shuppet 40' },
+  'route-14': { swarm: 'yanma 40' },
+  'route-15': { swarm: 'mankey 40' },
+  'route-16': { swarm: 'pineco 40' },
+  'route-18': { swarm: 'exeggcute 40' },
+};
+// Residents of White Forest who bring a Pokémon
+const RESIDENTS = {
+  pidgey: 'Leo',
+  'nidoran-f': 'Jacques',
+  'nidoran-m': 'Ken',
+  oddish: 'Lynette',
+  abra: 'Collin',
+  machop: 'Ryder',
+  bellsprout: 'Piper',
+  magnemite: 'Marie',
+  gastly: 'Dave',
+  rhyhorn: 'Shane',
+  porygon: 'Herman',
+  togepi: 'Miki',
+  mareep: 'Pierce',
+  hoppip: 'Britney',
+  elekid: 'Robbie',
+  magby: 'Vincent',
+  wurmple: 'Silvia',
+  lotad: 'Ralph',
+  seedot: 'Miho',
+  ralts: 'Lena',
+  slakoth: 'Karenna',
+  whismur: 'Rosa',
+  azurill: 'Molly',
+  aron: 'Gene',
+  trapinch: 'Eliza',
+  bagon: 'Grace',
+  starly: 'Carlos',
+  shinx: 'Doug',
+  budew: 'Frederic',
+  happiny: 'Emi',
+};
+/** Pokémon that only White Forest has. */
+const forest = (no, species, how) => ({
+  no,
+  species,
+  only: 'white',
+  kind: 'wild',
+  level: 5,
+  where: 'White Forest',
+  how,
+  note: 'Only up to 10 of the residents are there at once. The others come from a Black City through the Entralink.',
+});
+/** Pokémon revived from a fossil. */
+const revived = (no, species, name) => ({
+  no,
+  species,
+  kind: 'fossil',
+  level: 25,
+  where: 'Twist Mountain',
+  how: `${name} with the National Dex, revived in Nacrene City`,
+  note: 'A worker there gives one random fossil a day.',
+});
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  // The order must stay because the numbers count up
+  { title: 'Grass and caves 1', entries: wild(1009, GRASS_1) },
+  { title: 'Grass and caves 2', entries: wild(1037, GRASS_2) },
+  { title: 'Rustling grass', entries: wild(1065, RUSTLING) },
+  {
+    title: 'Surfing',
+    entries: [
+      ...wild(1080, SURFING),
+      forest(1100, 'wooper', 'Surfing with some of the residents'),
+      forest(1101, 'surskit', 'Surfing with some of the residents'),
+      forest(1102, 'corphish', 'Surfing with some of the residents'),
+    ],
+  },
+  { title: 'Fishing', entries: wild(1103, FISHING) },
+  { title: 'Fishing in rippling water', entries: wild(1115, RIPPLES) },
+  {
+    title: 'White Forest',
+    entries: Object.entries(RESIDENTS).map(([species, name], i) =>
+      forest(1137 + i, species, `With ${name} as a resident`),
+    ),
+  },
+  {
+    title: 'Swarms and fossils',
+    entries: [
+      ...wild(1167, SWARMS),
+      revived(1188, 'omanyte', 'Helix Fossil'),
+      revived(1189, 'kabuto', 'Dome Fossil'),
+      revived(1190, 'aerodactyl', 'Old Amber'),
+      revived(1191, 'lileep', 'Root Fossil'),
+      revived(1192, 'anorith', 'Claw Fossil'),
+      revived(1193, 'cranidos', 'Skull Fossil'),
+      revived(1194, 'shieldon', 'Armor Fossil'),
+    ],
+  },
   {
     title: 'In-game trades',
     entries: [
@@ -195,6 +321,7 @@ export default {
   generation: 5,
   pokedex: 'original-unova',
   starters: ['snivy', 'tepig', 'oshawott'],
+  missing,
   // Places after the Pokémon League
   late: (where) =>
     /^(Route 1[1-6]|Trial Chamber|Victory Road|Giant Chasm|Challenger's Cave|Undella|Lacunosa|Black City|White Forest|Village Bridge|Marvelous Bridge)/.test(

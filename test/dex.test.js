@@ -21,14 +21,55 @@ const black2 = await load('black-2');
 const omegaRuby = await load('omega-ruby');
 const ultraSun = await load('ultra-sun');
 
-// Boxes of Platinum for wild Pokémon outside its dex
-const WILD_BOXES = [
-  'Grass and caves',
-  'Surfing and fishing',
-  'Swarms',
-  'Poké Radar',
-  'Daily Pokémon and fossils',
-];
+// Boxes for Pokémon outside the dex of each game
+const WILD_BOXES = {
+  emerald: ['Safari Zone and caves'],
+  firered: ['Sevii Islands'],
+  platinum: [
+    'Grass and caves',
+    'Surfing and fishing',
+    'Swarms',
+    'Poké Radar',
+    'Daily Pokémon and fossils',
+    'Game Boy Advance slot',
+  ],
+  heartgold: [
+    'Swarms',
+    'Headbutt and Bug-Catching Contest',
+    'Hoenn and Sinnoh Sounds',
+    'Safari Zone 1',
+    'Safari Zone 2',
+    'Pokéwalker and fossils',
+  ],
+  black: [
+    'Grass and caves 1',
+    'Grass and caves 2',
+    'Rustling grass',
+    'Surfing',
+    'Fishing',
+    'Fishing in rippling water',
+    'White Forest',
+    'Swarms and fossils',
+  ],
+  'black-2': [
+    'Hidden Grottoes and Nature Preserve',
+    'Fishing',
+    'Swarms and fossils',
+  ],
+  x: [
+    'Friend Safari, first slot',
+    'Friend Safari, second slot',
+    'Friend Safari, third slot',
+    'Fossils',
+  ],
+  'omega-ruby': [
+    'DexNav 1',
+    'DexNav 2',
+    'Mirage spots 1',
+    'Mirage spots 2',
+    'Sky and fossils',
+  ],
+};
 
 /** Maps of a game. */
 const loadMaps = async (game) =>
@@ -363,7 +404,7 @@ test('the special sources are the expected ones', () => {
     'Kabutops',
   ]);
   assert.deepEqual(
-    emerald.extraBoxes[1].pokemon
+    emerald.extraBoxes[2].pokemon
       .filter((p) => p.kind === 'gift' && p.source === 'choice')
       .map((p) => p.name),
     ['Chikorita', 'Cyndaquil', 'Totodile'],
@@ -620,18 +661,42 @@ test('Crystal: has every letter of Unown with the right puzzle', () => {
   );
 });
 
-test('FireRed and LeafGreen: have only the two new forms of Unown', () =>
+test('FireRed and LeafGreen: have every form of Unown in its chamber', () => {
+  const { pokemon } = fireRed.extraBoxes.find((b) => b.title === 'Unown');
+  assert.equal(
+    pokemon.map((p) => p.name.replace('Unown ', '')).join(''),
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZ!?',
+  );
+  // Only the two marks are new in Gen 3
   assert.deepEqual(
-    fireRed.extraBoxes[0].pokemon.map((p) => [
-      p.name,
-      p.slug,
-      p.formGeneration,
-    ]),
+    pokemon.filter((p) => p.formGeneration).map((p) => [p.no, p.slug]),
     [
-      ['Unown !', 'unown-exclamation', 3],
-      ['Unown ?', 'unown-question', 3],
+      [1019, 'unown-exclamation'],
+      [1020, 'unown-question'],
     ],
-  ));
+  );
+  const chambers = Object.groupBy(
+    pokemon,
+    (p) => p.locations[0].how.split(' ')[0],
+  );
+  assert.deepEqual(
+    Object.fromEntries(
+      Object.entries(chambers).map(([chamber, forms]) => [
+        chamber,
+        forms.map((p) => p.name.at(-1)).join(''),
+      ]),
+    ),
+    {
+      Monean: 'A?',
+      Rixy: 'BMVWX',
+      Liptoo: 'CDHOU',
+      Weepth: 'EINS',
+      Scufib: 'FGKTY',
+      Dilford: 'JLPQR',
+      Viapois: 'Z!',
+    },
+  );
+});
 
 test('remakes count as their own generation instead of their region', () =>
   assert.deepEqual(
@@ -639,21 +704,31 @@ test('remakes count as their own generation instead of their region', () =>
     [3, 4, 6],
   ));
 
-test('remakes: the Spiky-eared Pichu and Cosplay Pikachu are new forms', () => {
+test('the Spiky-eared Pichu and the special Pikachu are new forms', () => {
   const forms = (dex) =>
     dex.extraBoxes
       .flatMap((b) => b.pokemon)
       .filter((p) => p.formGeneration)
       .map((p) => [p.slug, p.formGeneration]);
   assert.deepEqual(forms(heartGold), [['pichu-spiky-eared', 4]]);
-  assert.deepEqual(forms(omegaRuby), [['pikachu-cosplay', 6]]);
+  assert.deepEqual(
+    forms(omegaRuby),
+    ['cosplay', 'rock-star', 'belle', 'pop-star', 'phd', 'libre'].map(
+      (costume) => [`pikachu-${costume}`, 6],
+    ),
+  );
+  const caps = ['original', 'hoenn', 'sinnoh', 'unova', 'kalos', 'alola'].map(
+    (cap) => [`pikachu-${cap}-cap`, 7],
+  );
+  assert.deepEqual(forms(sun), caps);
+  assert.deepEqual(forms(ultraSun), [...caps, ['pikachu-partner-cap', 7]]);
 });
 
 test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are found', () => {
-  const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.length);
+  const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.platinum.length);
   assert.deepEqual(
     boxes.map((b) => b.pokemon.length),
-    [28, 21, 22, 29, 18],
+    [28, 21, 22, 29, 18, 24],
   );
   const ways = [
     /^$|^(In the morning|At night)/,
@@ -661,6 +736,7 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
     /^During a swarm$/,
     /^With the Poké Radar$/,
     /^In the daily rotation with the National Dex$|, revived in Oreburgh City$/,
+    /^With (Ruby|Sapphire|Emerald|FireRed|LeafGreen) in slot 2 and the National Dex$/,
   ];
   boxes.forEach((box, i) => {
     for (const p of box.pokemon)
@@ -668,11 +744,63 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
   });
   assert.deepEqual(
     boxes
-      .at(-1)
+      .at(-2)
       .pokemon.filter((p) => p.kind === 'fossil')
       .map((p) => p.name),
     ['Omanyte', 'Kabuto', 'Aerodactyl', 'Lileep', 'Anorith'],
   );
+});
+
+test('boxes outside the dex: have every way to find a Pokémon', () => {
+  const count = (dex) =>
+    dex.extraBoxes
+      .filter((b) => WILD_BOXES[dex.game].includes(b.title))
+      .flatMap((b) => b.pokemon).length;
+  assert.deepEqual(
+    [emerald, fireRed, platinum, heartGold, black, black2, x, omegaRuby].map(
+      count,
+    ),
+    [20, 24, 142, 113, 186, 83, 62, 106],
+  );
+});
+
+test('boxes outside the dex: the ones that only one game has', () => {
+  const only = (dex) =>
+    Object.fromEntries(
+      dex.versions.map((version) => [
+        version,
+        dex.extraBoxes
+          .filter((b) => WILD_BOXES[dex.game].includes(b.title))
+          .filter((b) => b.title !== 'White Forest')
+          .flatMap((b) => b.pokemon)
+          .filter((p) => p.source === 'only' && p.tradeFrom[0] === version)
+          .map((p) => p.name)
+          .join(' '),
+      ]),
+    );
+  assert.deepEqual(only(fireRed), {
+    firered: 'Wooper Murkrow Qwilfish Delibird Skarmory',
+    leafgreen: 'Marill Misdreavus Sneasel Remoraid Mantine',
+  });
+  assert.deepEqual(only(heartGold), {
+    heartgold: 'Sableye Baltoy Anorith',
+    soulsilver: 'Mawile Gulpin Lileep',
+  });
+  assert.deepEqual(only(black), {
+    black:
+      'Kakuna Murkrow Beedrill Honchkrow Huntail Houndour Shroomish Plusle Volbeat',
+    white:
+      'Metapod Misdreavus Butterfree Mismagius Wooper Surskit Corphish Gorebyss Paras Poochyena Minun Illumise',
+  });
+  assert.deepEqual(only(black2), {
+    'black-2': 'Beedrill Stunky Huntail Ariados Sudowoodo Plusle Volbeat',
+    'white-2': 'Butterfree Glameow Gorebyss Mr. Mime Ledian Minun Illumise',
+  });
+  assert.deepEqual(only(x), { x: 'Lileep Anorith', y: 'Omanyte Kabuto' });
+  assert.deepEqual(only(omegaRuby), {
+    'omega-ruby': 'Throh Skrelp Kabuto Shieldon Archen',
+    'alpha-sapphire': 'Sawk Clauncher Omanyte Cranidos Tirtouga',
+  });
 });
 
 test('Crystal: places in Johto come before the ones that open late', () => {
@@ -698,8 +826,9 @@ const EVENTS =
 const OFF_MAP = {
   emerald: ['Birth Island', 'Faraway Island', 'Navel Rock'],
   platinum: ['Underground'],
-  heartgold: ['Sinjoh Ruins'],
+  heartgold: ['Pokéwalker', 'Sinjoh Ruins'],
   'black-2': ['Nature Preserve'],
+  'omega-ruby': ['Mirage spots', 'Sky over Hoenn'],
   'ultra-sun': [
     'Ultra Crater',
     'Ultra Deep Sea',
@@ -712,6 +841,8 @@ const OFF_MAP = {
     'Ultra Space Wilds',
   ],
 };
+// The 32 that come and go
+const MIRAGE_SPOT = /^Mirage (Cave|Forest|Island|Mountain) \w+ of /;
 /** Corners of each part of an outline. */
 const partsOf = (outline) =>
   outline
@@ -771,7 +902,7 @@ for (const file of await readdir(new URL('../data/', import.meta.url))) {
       if (!EVENTS.test(where))
         assert.equal(
           maps.some((m) => m.places[where] || m.groups[where]),
-          !off.includes(where),
+          !off.includes(where) && !MIRAGE_SPOT.test(where),
           where,
         );
     for (const { places, groups } of maps)
@@ -853,6 +984,12 @@ test('places of several regions open the page of the right one', async () => {
     ['black', 'Victory Road', 'Victory Road (Black and White)'],
     ['black-2', 'Victory Road', 'Victory Road (Black 2 and White 2)'],
     ['x', 'Berry Fields', 'Berry fields (Kalos)'],
+    [
+      'omega-ruby',
+      'Mirage Cave south of Route 107',
+      'Mirage Cave (south of Route 107)',
+    ],
+    ['omega-ruby', 'Mirage spots', 'Mirage spot'],
     ['sun', 'Berry Fields', 'Berry fields (Alola)'],
   ])
     assert.equal(pageOf(where, game, await loadMaps(game)), page);
@@ -868,12 +1005,18 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     platinum,
     210,
-    [...WILD_BOXES, ...BOXES],
+    [...WILD_BOXES.platinum, ...BOXES],
     4,
     ['Abra', 'Chatot', 'Haunter', 'Magikarp'],
   ],
   // The fourth trade is Meowth from outside the Hoenn dex
-  [emerald, 202, BOXES, 4, ['Seedot', 'Plusle', 'Horsea']],
+  [
+    emerald,
+    202,
+    [...WILD_BOXES.emerald, ...BOXES],
+    4,
+    ['Seedot', 'Plusle', 'Horsea'],
+  ],
   // The Johto dex has every event except the Red Gyarados
   [
     crystal,
@@ -894,7 +1037,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     fireRed,
     151,
-    ['Unown ! and ?', ...BOXES],
+    [...WILD_BOXES.firered, 'Unown', ...BOXES],
     11,
     [
       'Mr. Mime',
@@ -913,7 +1056,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     heartGold,
     256,
-    BOXES,
+    [...WILD_BOXES.heartgold, ...BOXES],
     10,
     [
       'Onix',
@@ -930,14 +1073,14 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     black,
     156,
-    BOXES.slice(0, 2),
+    [...WILD_BOXES.black, ...BOXES.slice(0, 2)],
     7,
     ['Petilil', 'Cottonee', 'Basculin', 'Emolga'],
   ],
   [
     x,
     457,
-    BOXES.slice(0, 1),
+    [...WILD_BOXES.x, ...BOXES.slice(0, 1)],
     9,
     [
       'Farfetch’d',
@@ -954,7 +1097,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     sun,
     302,
-    ['In-game trades', 'Island Scan'],
+    ['Pikachu in a cap', 'In-game trades', 'Island Scan'],
     7,
     [
       'Machop',
@@ -969,14 +1112,20 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     black2,
     301,
-    BOXES.slice(0, 2),
+    [...WILD_BOXES['black-2'], ...BOXES.slice(0, 2)],
     24,
     ['Petilil', 'Cottonee', 'Gigalith', 'Tangrowth'],
   ],
   [
     omegaRuby,
     211,
-    ['In-game trades', 'In-game gifts', 'In-game events'],
+    [
+      ...WILD_BOXES['omega-ruby'],
+      'Cosplay Pikachu',
+      'In-game trades',
+      'In-game gifts',
+      'In-game events',
+    ],
     3,
     ['Makuhita', 'Skitty', 'Corsola'],
   ],
@@ -984,6 +1133,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     ultraSun,
     403,
     [
+      'Pikachu in a cap',
       'In-game trades',
       'Island Scan',
       'In-game events',
@@ -1071,11 +1221,21 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     );
     for (const box of dex.extraBoxes)
       for (const p of box.pokemon) {
-        const kind = [p.kind === 'trade', p.source === 'event'];
-        const expected = [BOXES[0], BOXES[2]].map((t) => t === box.title);
-        assert.deepEqual(kind, expected, p.name);
+        const { title } = box;
+        assert.equal(p.kind === 'trade', title === BOXES[0], p.name);
+        assert.equal(
+          p.source === 'event',
+          [BOXES[2], 'Pikachu in a cap'].includes(title),
+          p.name,
+        );
+        if (WILD_BOXES[dex.game]?.includes(title))
+          assert.ok(['wild', 'fossil'].includes(p.kind), p.name);
         if (titles.includes('In-game gifts'))
-          assert.equal(p.kind === 'gift', box.title === 'In-game gifts');
+          assert.equal(
+            p.kind === 'gift',
+            ['In-game gifts', 'Cosplay Pikachu'].includes(title),
+            p.name,
+          );
       }
   });
 }
