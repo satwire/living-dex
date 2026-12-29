@@ -34,12 +34,12 @@
             "name": "Ivysaur",
             "types": ["grass", "poison"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Bulbasaur at level 16",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Bulbasaur. Trade for another one from Red or Blue."
         },
         {
             "no": 3,
@@ -48,12 +48,12 @@
             "name": "Venusaur",
             "types": ["grass", "poison"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Ivysaur at level 32",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Bulbasaur. Trade for another one from Red or Blue."
         },
         {
             "no": 4,
@@ -81,12 +81,12 @@
             "name": "Charmeleon",
             "types": ["fire"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Charmander at level 16",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Charmander. Trade for another one from Red or Blue."
         },
         {
             "no": 6,
@@ -95,12 +95,12 @@
             "name": "Charizard",
             "types": ["fire", "flying"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Charmeleon at level 36",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Charmander. Trade for another one from Red or Blue."
         },
         {
             "no": 7,
@@ -128,12 +128,12 @@
             "name": "Wartortle",
             "types": ["water"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Squirtle at level 16",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Squirtle. Trade for another one from Red or Blue."
         },
         {
             "no": 9,
@@ -142,12 +142,12 @@
             "name": "Blastoise",
             "types": ["water"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Wartortle at level 36",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Squirtle. Trade for another one from Red or Blue."
         },
         {
             "no": 10,
@@ -2500,7 +2500,7 @@
             "types": ["fighting"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": null,
             "tradeEvolution": false,
             "locations": [
@@ -2519,7 +2519,7 @@
             "types": ["fighting"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": null,
             "tradeEvolution": false,
             "locations": [
@@ -2862,8 +2862,8 @@
             "name": "Mr. Mime",
             "types": ["psychic"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": null,
             "tradeEvolution": false,
             "locations": [
@@ -3094,12 +3094,12 @@
             "name": "Vaporeon",
             "types": ["water"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Eevee with a Water Stone",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Eevee. Trade for another one from Red or Blue."
         },
         {
             "no": 135,
@@ -3108,12 +3108,12 @@
             "name": "Jolteon",
             "types": ["electric"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Eevee with a Thunder Stone",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Eevee. Trade for another one from Red or Blue."
         },
         {
             "no": 136,
@@ -3122,12 +3122,12 @@
             "name": "Flareon",
             "types": ["fire"],
             "abilities": [],
-            "source": "yellow",
-            "tradeFrom": [],
+            "source": "single",
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Eevee with a Fire Stone",
             "tradeEvolution": false,
             "locations": [],
-            "note": null
+            "note": "Each game has only one Eevee. Trade for another one from Red or Blue."
         },
         {
             "no": 137,
@@ -3156,7 +3156,7 @@
             "types": ["rock", "water"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": null,
             "tradeEvolution": false,
             "locations": [
@@ -3175,7 +3175,7 @@
             "types": ["rock", "water"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Omanyte at level 40",
             "tradeEvolution": false,
             "locations": [],
@@ -3189,7 +3189,7 @@
             "types": ["rock", "water"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": null,
             "tradeEvolution": false,
             "locations": [
@@ -3208,7 +3208,7 @@
             "types": ["rock", "water"],
             "abilities": [],
             "source": "pick",
-            "tradeFrom": [],
+            "tradeFrom": ["red", "blue"],
             "evolution": "Evolve Kabuto at level 40",
             "tradeEvolution": false,
             "locations": [],

@@ -251,9 +251,16 @@ button.plate:active {
 }
 .logo {
     display: block;
+    width: fit-content;
+    margin: 0 auto 26px;
+}
+.logo img {
+    display: block;
     width: auto;
     height: 84px;
-    margin: 0 auto 26px;
+}
+.logo:hover {
+    filter: brightness(1.12);
 }
 .icons {
     display: flex;
@@ -1494,8 +1501,10 @@ main .legal {
         padding: 18px 0 8px;
     }
     .logo {
-        height: 72px;
         margin-bottom: 22px;
+    }
+    .logo img {
+        height: 72px;
     }
     .icons {
         row-gap: 34px;
@@ -1635,8 +1644,10 @@ main .legal {
         padding: 20px 0;
     }
     .logo {
-        height: 50px;
         margin-bottom: 22px;
+    }
+    .logo img {
+        height: 50px;
     }
     .icons {
         gap: 40px 44px;

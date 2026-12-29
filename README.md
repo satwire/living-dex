@@ -5,7 +5,9 @@
     <img src="https://img.shields.io/badge/generations-1%E2%80%937-blue" alt="Generations 1 to 7">
 </p>
 
-This is a living dex tracker. It has 12 pages, from Yellow to Ultra Sun and Ultra Moon, each with a regional dex in boxes and its own progress.
+This is a living dex tracker. It has 12 pages, from Yellow to Ultra Sun and Ultra Moon, each with a regional dex in boxes and its own progress, and Bank with the National Dex.
+
+Click the LivingDex logo above the games to open Bank. It has the National Dex up to Gen 7, and a Pokémon that is caught in a game of its own generation is already marked there. Others can be marked by hand. Its extra boxes have the forms of Unown, the Alolan forms, the special Pikachu, the in-game trades, the in-game events, and the event Pokémon of all games.
 
 **Open it at [satwire.github.io/living-dex](https://satwire.github.io/living-dex/).**
 
@@ -22,7 +24,7 @@ The progress is saved in the browser, so there is no login. Each browser has its
 | `letters.js`    | Pixel letters of the marks                                 |
 | `bulbapedia.js` | Bulbapedia pages of the places                             |
 | `assets/icons/` | Game icons in 32×32, 48×48, and 96×96                      |
-| `data/`         | Dex of each game                                           |
+| `data/`         | Dex of each game and of Bank                               |
 | `maps/`         | Maps of each game                                          |
 
 There is no build step. To run it on a computer, start a web server in this folder and open http://localhost:8000:

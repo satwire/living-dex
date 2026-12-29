@@ -65,14 +65,16 @@ try {
 
   // Start on the game of the last page or else the last one used
   const { origin, searchParams } = new URL(document.referrer || location.href);
-  const from = origin === location.origin && find(searchParams.get('game'));
+  const page = origin === location.origin && searchParams.get('game');
+  const from = find(page);
   const start = from || find(localStorage.getItem(`${PREFIX}last`)) || games[0];
 
   $('games').append(...games.map(icon));
   form.elements.game.value = start.game;
   show();
-  if (from) {
-    $('back').href = `dex.html?game=${from.game}`;
+  const back = from || page === 'bank';
+  if (back) {
+    $('back').href = `dex.html?game=${page}`;
     $('back').hidden = false;
   }
 
@@ -86,7 +88,7 @@ try {
   });
   $('games').addEventListener('dblclick', () => form.requestSubmit());
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && from) $('back').click();
+    if (e.key === 'Escape' && back) $('back').click();
   });
 
   $('message').textContent = PROMPT;
