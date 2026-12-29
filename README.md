@@ -26,7 +26,7 @@ This is a local living dex tracker. It has 12 pages, from Yellow to Ultra Sun an
 | `/sun`        |             <img src="public/sprites/icons/sun.png" width="32" alt="Sun and Moon icon">             | Alola  | 302     | Sun and Moon                                          |
 | `/ultra-sun`  |    <img src="public/sprites/icons/ultra-sun.png" width="32" alt="Ultra Sun and Ultra Moon icon">    | Alola  | 403     | Ultra Sun and Ultra Moon                              |
 
-In-game trades, special encounters, event Pokémon, the forms of Unown, and the wild Pokémon that Platinum has outside its dex have their own boxes after the dex.
+In-game trades, special encounters, event Pokémon, the forms of Unown, and the wild Pokémon that Platinum has outside its dex have their own boxes after the dex, shown with **Extras**.
 
 ## Usage
 
@@ -42,6 +42,7 @@ Then open http://localhost:3000. The first build downloads the sprites, and afte
 - Click a route or another place, in the panel or on the large map, to open its page on Bulbapedia.
 - Click the red ball to show every Pokémon in color, with the caught ones on yellow.
 - Click **1×** or **2×** to change the size, and **Dim other gens** to darken Pokémon from older generations.
+- Click **Extras** to show or hide the boxes after the dex.
 
 | Mark           | Meaning                                                           |
 | :------------- | :---------------------------------------------------------------- |
