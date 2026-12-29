@@ -96,11 +96,14 @@ const boxOf = (no) =>
   state.boxes.findIndex((box) => box.some((p) => p.no === Number(no)));
 /** Whether it is in an extra box. */
 const isExtra = (p) => Boolean(p.kind);
-/** Name of the extra box or part of the dex. */
+/** Name of the extra box, part of the dex, or numbers in Bank. */
 const boxTitle = (i) => {
   const { extraBoxes } = state.dex;
   const extra = extraBoxes[i - (state.boxes.length - extraBoxes.length)];
-  return extra?.title ?? state.boxes[i][0].part;
+  if (extra) return extra.title;
+  const box = state.boxes[i];
+  // Like "Dex 001–030"
+  return BANK ? `Dex ${pad(box[0].no)}–${pad(box.at(-1).no)}` : box[0].part;
 };
 /** Game that the details of a Pokémon are from. */
 const gameOf = (p) => (BANK ? Object.keys(p.from)[0] : GAME);
