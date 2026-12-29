@@ -268,8 +268,6 @@ export default {
   versionGroup: 'firered-leafgreen',
   dex: 'Kanto',
   generation: 3,
-  // Kanto is from Gen 1
-  home: 1,
   pokedex: 'kanto',
   starters: ['bulbasaur', 'charmander', 'squirtle'],
   // Most of the Sevii Islands open after the Pokémon League

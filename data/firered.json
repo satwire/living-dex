@@ -4,7 +4,6 @@
     "versions": ["firered", "leafgreen"],
     "dex": "Kanto",
     "generation": 3,
-    "home": 1,
     "box": {
         "columns": 6,
         "rows": 5

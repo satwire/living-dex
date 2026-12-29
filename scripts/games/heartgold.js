@@ -337,6 +337,7 @@ const EXTRA_BOXES = [
         no: 1021,
         species: 'pichu',
         sprite: 'pichu-spiky-eared',
+        formGeneration: 4,
         event: true,
         level: 30,
         where: 'Ilex Forest',
@@ -357,8 +358,6 @@ export default {
   versionGroup: 'heartgold-soulsilver',
   dex: 'Johto',
   generation: 4,
-  // Johto is from Gen 2
-  home: 2,
   pokedex: 'updated-johto',
   starters: [
     'chikorita',

@@ -633,6 +633,20 @@ test('FireRed and LeafGreen: have only the two new forms of Unown', () =>
     ],
   ));
 
+test('FireRed and HeartGold count as their own generation instead of their region', () =>
+  assert.deepEqual(
+    [fireRed, heartGold].map((dex) => dex.home ?? dex.generation),
+    [3, 4],
+  ));
+
+test('HeartGold and SoulSilver: the Spiky-eared Pichu is a new form', () => {
+  const [pichu] = heartGold.extraBoxes.at(-1).pokemon;
+  assert.deepEqual(
+    [pichu.slug, pichu.formGeneration],
+    ['pichu-spiky-eared', 4],
+  );
+});
+
 test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are found', () => {
   const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.length);
   assert.deepEqual(
