@@ -21,7 +21,7 @@
     "dex": "Hoenn",
     "generation": 3,
     "pokemon": 202,
-    "extras": 31
+    "extras": 32
   },
   {
     "game": "firered",
@@ -29,7 +29,7 @@
     "dex": "Kanto",
     "generation": 3,
     "pokemon": 151,
-    "extras": 70
+    "extras": 71
   },
   {
     "game": "platinum",
@@ -37,7 +37,7 @@
     "dex": "Sinnoh",
     "generation": 4,
     "pokemon": 210,
-    "extras": 158
+    "extras": 189
   },
   {
     "game": "heartgold",
@@ -45,7 +45,7 @@
     "dex": "Johto",
     "generation": 4,
     "pokemon": 256,
-    "extras": 139
+    "extras": 167
   },
   {
     "game": "black",
@@ -53,7 +53,7 @@
     "dex": "Unova",
     "generation": 5,
     "pokemon": 156,
-    "extras": 194
+    "extras": 303
   },
   {
     "game": "black-2",
@@ -61,7 +61,7 @@
     "dex": "Unova",
     "generation": 5,
     "pokemon": 301,
-    "extras": 123
+    "extras": 194
   },
   {
     "game": "x",
@@ -77,7 +77,7 @@
     "dex": "Hoenn",
     "generation": 6,
     "pokemon": 211,
-    "extras": 149
+    "extras": 176
   },
   {
     "game": "sun",
@@ -85,7 +85,7 @@
     "dex": "Alola",
     "generation": 7,
     "pokemon": 302,
-    "extras": 41
+    "extras": 42
   },
   {
     "game": "ultra-sun",

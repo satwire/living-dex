@@ -8295,6 +8295,2416 @@
             ]
         },
         {
+            "title": "Dream World 1",
+            "pokemon": [
+                {
+                    "no": 1195,
+                    "nationalNo": 19,
+                    "slug": "rattata",
+                    "name": "Rattata",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Guts"],
+                    "hiddenAbility": "Hustle",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1196,
+                    "nationalNo": 77,
+                    "slug": "ponyta",
+                    "name": "Ponyta",
+                    "types": ["fire"],
+                    "abilities": ["Run Away", "Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1197,
+                    "nationalNo": 399,
+                    "slug": "bidoof",
+                    "name": "Bidoof",
+                    "types": ["normal"],
+                    "abilities": ["Simple", "Unaware"],
+                    "hiddenAbility": "Moody",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1198,
+                    "nationalNo": 431,
+                    "slug": "glameow",
+                    "name": "Glameow",
+                    "types": ["normal"],
+                    "abilities": ["Limber", "Own Tempo"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1199,
+                    "nationalNo": 54,
+                    "slug": "psyduck",
+                    "name": "Psyduck",
+                    "types": ["water"],
+                    "abilities": ["Damp", "Cloud Nine"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1200,
+                    "nationalNo": 58,
+                    "slug": "growlithe",
+                    "name": "Growlithe",
+                    "types": ["fire"],
+                    "abilities": ["Intimidate", "Flash Fire"],
+                    "hiddenAbility": "Justified",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1201,
+                    "nationalNo": 123,
+                    "slug": "scyther",
+                    "name": "Scyther",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm", "Technician"],
+                    "hiddenAbility": "Steadfast",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1202,
+                    "nationalNo": 128,
+                    "slug": "tauros",
+                    "name": "Tauros",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Anger Point"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1203,
+                    "nationalNo": 183,
+                    "slug": "marill",
+                    "name": "Marill",
+                    "types": ["water"],
+                    "abilities": ["Thick Fat", "Huge Power"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1204,
+                    "nationalNo": 185,
+                    "slug": "sudowoodo",
+                    "name": "Sudowoodo",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "hiddenAbility": "Rattled",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1205,
+                    "nationalNo": 203,
+                    "slug": "girafarig",
+                    "name": "Girafarig",
+                    "types": ["normal", "psychic"],
+                    "abilities": ["Inner Focus", "Early Bird"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1206,
+                    "nationalNo": 241,
+                    "slug": "miltank",
+                    "name": "Miltank",
+                    "types": ["normal"],
+                    "abilities": ["Thick Fat", "Scrappy"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1207,
+                    "nationalNo": 263,
+                    "slug": "zigzagoon",
+                    "name": "Zigzagoon",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Gluttony"],
+                    "hiddenAbility": "Quick Feet",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1208,
+                    "nationalNo": 427,
+                    "slug": "buneary",
+                    "name": "Buneary",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Klutz"],
+                    "hiddenAbility": "Limber",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1209,
+                    "nationalNo": 177,
+                    "slug": "natu",
+                    "name": "Natu",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Synchronize", "Early Bird"],
+                    "hiddenAbility": "Magic Bounce",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1210,
+                    "nationalNo": 300,
+                    "slug": "skitty",
+                    "name": "Skitty",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Normalize"],
+                    "hiddenAbility": "Wonder Skin",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1211,
+                    "nationalNo": 174,
+                    "slug": "igglybuff",
+                    "name": "Igglybuff",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1212,
+                    "nationalNo": 309,
+                    "slug": "electrike",
+                    "name": "Electrike",
+                    "types": ["electric"],
+                    "abilities": ["Static", "Lightning Rod"],
+                    "hiddenAbility": "Minus",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1213,
+                    "nationalNo": 351,
+                    "slug": "castform",
+                    "name": "Castform",
+                    "types": ["normal"],
+                    "abilities": ["Forecast"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1214,
+                    "nationalNo": 417,
+                    "slug": "pachirisu",
+                    "name": "Pachirisu",
+                    "types": ["electric"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "hiddenAbility": "Volt Absorb",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1215,
+                    "nationalNo": 276,
+                    "slug": "taillow",
+                    "name": "Taillow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Guts"],
+                    "hiddenAbility": "Scrappy",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Pleasant Forest or Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1216,
+                    "nationalNo": 21,
+                    "slug": "spearow",
+                    "name": "Spearow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "hiddenAbility": "Sniper",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1217,
+                    "nationalNo": 41,
+                    "slug": "zubat",
+                    "name": "Zubat",
+                    "types": ["poison", "flying"],
+                    "abilities": ["Inner Focus"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1218,
+                    "nationalNo": 165,
+                    "slug": "ledyba",
+                    "name": "Ledyba",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm", "Early Bird"],
+                    "hiddenAbility": "Rattled",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1219,
+                    "nationalNo": 397,
+                    "slug": "staravia",
+                    "name": "Staravia",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Intimidate"],
+                    "hiddenAbility": "Reckless",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 14,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1220,
+                    "nationalNo": 227,
+                    "slug": "skarmory",
+                    "name": "Skarmory",
+                    "types": ["steel", "flying"],
+                    "abilities": ["Keen Eye", "Sturdy"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1221,
+                    "nationalNo": 163,
+                    "slug": "hoothoot",
+                    "name": "Hoothoot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Insomnia", "Keen Eye"],
+                    "hiddenAbility": "Tinted Lens",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1222,
+                    "nationalNo": 333,
+                    "slug": "swablu",
+                    "name": "Swablu",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Natural Cure"],
+                    "hiddenAbility": "Cloud Nine",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1223,
+                    "nationalNo": 425,
+                    "slug": "drifloon",
+                    "name": "Drifloon",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Aftermath", "Unburden"],
+                    "hiddenAbility": "Flare Boost",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1224,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "hiddenAbility": "Big Pecks",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Windswept Sky of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                }
+            ]
+        },
+        {
+            "title": "Dream World 2",
+            "pokemon": [
+                {
+                    "no": 1225,
+                    "nationalNo": 72,
+                    "slug": "tentacool",
+                    "name": "Tentacool",
+                    "types": ["water", "poison"],
+                    "abilities": ["Clear Body", "Liquid Ooze"],
+                    "hiddenAbility": "Rain Dish",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Sparkling Sea of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1226,
+                    "nationalNo": 422,
+                    "slug": "shellos",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Sparkling Sea of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1227,
+                    "nationalNo": 96,
+                    "slug": "drowzee",
+                    "name": "Drowzee",
+                    "types": ["psychic"],
+                    "abilities": ["Insomnia", "Forewarn"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1228,
+                    "nationalNo": 122,
+                    "slug": "mr-mime",
+                    "name": "Mr. Mime",
+                    "types": ["psychic"],
+                    "abilities": ["Soundproof", "Filter"],
+                    "hiddenAbility": "Technician",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1229,
+                    "nationalNo": 167,
+                    "slug": "spinarak",
+                    "name": "Spinarak",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm", "Insomnia"],
+                    "hiddenAbility": "Sniper",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1230,
+                    "nationalNo": 325,
+                    "slug": "spoink",
+                    "name": "Spoink",
+                    "types": ["psychic"],
+                    "abilities": ["Thick Fat", "Own Tempo"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1231,
+                    "nationalNo": 355,
+                    "slug": "duskull",
+                    "name": "Duskull",
+                    "types": ["ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1232,
+                    "nationalNo": 434,
+                    "slug": "stunky",
+                    "name": "Stunky",
+                    "types": ["poison", "dark"],
+                    "abilities": ["Stench", "Aftermath"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1233,
+                    "nationalNo": 209,
+                    "slug": "snubbull",
+                    "name": "Snubbull",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Run Away"],
+                    "hiddenAbility": "Rattled",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1234,
+                    "nationalNo": 202,
+                    "slug": "wobbuffet",
+                    "name": "Wobbuffet",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 15,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1235,
+                    "nationalNo": 238,
+                    "slug": "smoochum",
+                    "name": "Smoochum",
+                    "types": ["ice", "psychic"],
+                    "abilities": ["Oblivious", "Forewarn"],
+                    "hiddenAbility": "Hydration",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1236,
+                    "nationalNo": 307,
+                    "slug": "meditite",
+                    "name": "Meditite",
+                    "types": ["fighting", "psychic"],
+                    "abilities": ["Pure Power"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1237,
+                    "nationalNo": 436,
+                    "slug": "bronzor",
+                    "name": "Bronzor",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Levitate", "Heatproof"],
+                    "hiddenAbility": "Heavy Metal",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1238,
+                    "nationalNo": 52,
+                    "slug": "meowth",
+                    "name": "Meowth",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Technician"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1239,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Spooky Manor of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1240,
+                    "nationalNo": 109,
+                    "slug": "koffing",
+                    "name": "Koffing",
+                    "types": ["poison"],
+                    "abilities": ["Levitate"],
+                    "hiddenAbility": "Stench",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1241,
+                    "nationalNo": 218,
+                    "slug": "slugma",
+                    "name": "Slugma",
+                    "types": ["fire"],
+                    "abilities": ["Magma Armor", "Flame Body"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1242,
+                    "nationalNo": 246,
+                    "slug": "larvitar",
+                    "name": "Larvitar",
+                    "types": ["rock", "ground"],
+                    "abilities": ["Guts"],
+                    "hiddenAbility": "Sand Veil",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1243,
+                    "nationalNo": 324,
+                    "slug": "torkoal",
+                    "name": "Torkoal",
+                    "types": ["fire"],
+                    "abilities": ["White Smoke"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1244,
+                    "nationalNo": 331,
+                    "slug": "cacnea",
+                    "name": "Cacnea",
+                    "types": ["grass"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1245,
+                    "nationalNo": 412,
+                    "slug": "burmy",
+                    "name": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1246,
+                    "nationalNo": 322,
+                    "slug": "numel",
+                    "name": "Numel",
+                    "types": ["fire", "ground"],
+                    "abilities": ["Oblivious", "Simple"],
+                    "hiddenAbility": "Own Tempo",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1247,
+                    "nationalNo": 231,
+                    "slug": "phanpy",
+                    "name": "Phanpy",
+                    "types": ["ground"],
+                    "abilities": ["Pickup"],
+                    "hiddenAbility": "Sand Veil",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1248,
+                    "nationalNo": 451,
+                    "slug": "skorupi",
+                    "name": "Skorupi",
+                    "types": ["poison", "bug"],
+                    "abilities": ["Battle Armor", "Sniper"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1249,
+                    "nationalNo": 216,
+                    "slug": "teddiursa",
+                    "name": "Teddiursa",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Quick Feet"],
+                    "hiddenAbility": "Honey Gather",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1250,
+                    "nationalNo": 296,
+                    "slug": "makuhita",
+                    "name": "Makuhita",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1251,
+                    "nationalNo": 327,
+                    "slug": "spinda",
+                    "name": "Spinda",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Tangled Feet"],
+                    "hiddenAbility": "Contrary",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1252,
+                    "nationalNo": 374,
+                    "slug": "beldum",
+                    "name": "Beldum",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Rugged Mountain of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                }
+            ]
+        },
+        {
+            "title": "Dream World 3",
+            "pokemon": [
+                {
+                    "no": 1253,
+                    "nationalNo": 27,
+                    "slug": "sandshrew",
+                    "name": "Sandshrew",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Sand Rush",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1254,
+                    "nationalNo": 74,
+                    "slug": "geodude",
+                    "name": "Geodude",
+                    "types": ["rock", "ground"],
+                    "abilities": ["Rock Head", "Sturdy"],
+                    "hiddenAbility": "Sand Veil",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1255,
+                    "nationalNo": 100,
+                    "slug": "voltorb",
+                    "name": "Voltorb",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "hiddenAbility": "Aftermath",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1256,
+                    "nationalNo": 104,
+                    "slug": "cubone",
+                    "name": "Cubone",
+                    "types": ["ground"],
+                    "abilities": ["Rock Head", "Lightning Rod"],
+                    "hiddenAbility": "Battle Armor",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1257,
+                    "nationalNo": 343,
+                    "slug": "baltoy",
+                    "name": "Baltoy",
+                    "types": ["ground", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1258,
+                    "nationalNo": 459,
+                    "slug": "snover",
+                    "name": "Snover",
+                    "types": ["grass", "ice"],
+                    "abilities": ["Snow Warning"],
+                    "hiddenAbility": "Soundproof",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1259,
+                    "nationalNo": 50,
+                    "slug": "diglett",
+                    "name": "Diglett",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil", "Arena Trap"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1260,
+                    "nationalNo": 361,
+                    "slug": "snorunt",
+                    "name": "Snorunt",
+                    "types": ["ice"],
+                    "abilities": ["Inner Focus", "Ice Body"],
+                    "hiddenAbility": "Moody",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1261,
+                    "nationalNo": 220,
+                    "slug": "swinub",
+                    "name": "Swinub",
+                    "types": ["ice", "ground"],
+                    "abilities": ["Oblivious", "Snow Cloak"],
+                    "hiddenAbility": "Thick Fat",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1262,
+                    "nationalNo": 443,
+                    "slug": "gible",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1263,
+                    "nationalNo": 173,
+                    "slug": "cleffa",
+                    "name": "Cleffa",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Magic Guard"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1264,
+                    "nationalNo": 299,
+                    "slug": "nosepass",
+                    "name": "Nosepass",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Magnet Pull"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Icy Cave of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1265,
+                    "nationalNo": 290,
+                    "slug": "nincada",
+                    "name": "Nincada",
+                    "types": ["bug", "ground"],
+                    "abilities": ["Compound Eyes"],
+                    "hiddenAbility": "Run Away",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1266,
+                    "nationalNo": 316,
+                    "slug": "gulpin",
+                    "name": "Gulpin",
+                    "types": ["poison"],
+                    "abilities": ["Liquid Ooze", "Sticky Hold"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1267,
+                    "nationalNo": 352,
+                    "slug": "kecleon",
+                    "name": "Kecleon",
+                    "types": ["normal"],
+                    "abilities": ["Color Change"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1268,
+                    "nationalNo": 401,
+                    "slug": "kricketot",
+                    "name": "Kricketot",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Run Away",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1269,
+                    "nationalNo": 420,
+                    "slug": "cherubi",
+                    "name": "Cherubi",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1270,
+                    "nationalNo": 455,
+                    "slug": "carnivine",
+                    "name": "Carnivine",
+                    "types": ["grass"],
+                    "abilities": ["Levitate"],
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1271,
+                    "nationalNo": 23,
+                    "slug": "ekans",
+                    "name": "Ekans",
+                    "types": ["poison"],
+                    "abilities": ["Intimidate", "Shed Skin"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1272,
+                    "nationalNo": 190,
+                    "slug": "aipom",
+                    "name": "Aipom",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1273,
+                    "nationalNo": 315,
+                    "slug": "roselia",
+                    "name": "Roselia",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Natural Cure", "Poison Point"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1274,
+                    "nationalNo": 113,
+                    "slug": "chansey",
+                    "name": "Chansey",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Healer",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1275,
+                    "nationalNo": 133,
+                    "slug": "eevee",
+                    "name": "Eevee",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Adaptability"],
+                    "hiddenAbility": "Anticipation",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1276,
+                    "nationalNo": 143,
+                    "slug": "snorlax",
+                    "name": "Snorlax",
+                    "types": ["normal"],
+                    "abilities": ["Immunity", "Thick Fat"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1277,
+                    "nationalNo": 48,
+                    "slug": "venonat",
+                    "name": "Venonat",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Compound Eyes", "Tinted Lens"],
+                    "hiddenAbility": "Run Away",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1278,
+                    "nationalNo": 88,
+                    "slug": "grimer",
+                    "name": "Grimer",
+                    "types": ["poison"],
+                    "abilities": ["Stench", "Sticky Hold"],
+                    "hiddenAbility": "Poison Touch",
+                    "source": "dream-world",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "After meeting it in the Dream Park of the Dream World"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                }
+            ]
+        },
+        {
+            "title": "Dream World promotions",
+            "pokemon": [
+                {
+                    "no": 1279,
+                    "nationalNo": 134,
+                    "slug": "vaporeon",
+                    "name": "Vaporeon",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb"],
+                    "hiddenAbility": "Hydration",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1280,
+                    "nationalNo": 135,
+                    "slug": "jolteon",
+                    "name": "Jolteon",
+                    "types": ["electric"],
+                    "abilities": ["Volt Absorb"],
+                    "hiddenAbility": "Quick Feet",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1281,
+                    "nationalNo": 136,
+                    "slug": "flareon",
+                    "name": "Flareon",
+                    "types": ["fire"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Guts",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1282,
+                    "nationalNo": 196,
+                    "slug": "espeon",
+                    "name": "Espeon",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize"],
+                    "hiddenAbility": "Magic Bounce",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1283,
+                    "nationalNo": 197,
+                    "slug": "umbreon",
+                    "name": "Umbreon",
+                    "types": ["dark"],
+                    "abilities": ["Synchronize"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1284,
+                    "nationalNo": 470,
+                    "slug": "leafeon",
+                    "name": "Leafeon",
+                    "types": ["grass"],
+                    "abilities": ["Leaf Guard"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1285,
+                    "nationalNo": 471,
+                    "slug": "glaceon",
+                    "name": "Glaceon",
+                    "types": ["ice"],
+                    "abilities": ["Snow Cloak"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1286,
+                    "nationalNo": 1,
+                    "slug": "bulbasaur",
+                    "name": "Bulbasaur",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1287,
+                    "nationalNo": 4,
+                    "slug": "charmander",
+                    "name": "Charmander",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Solar Power",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1288,
+                    "nationalNo": 7,
+                    "slug": "squirtle",
+                    "name": "Squirtle",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Rain Dish",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1289,
+                    "nationalNo": 387,
+                    "slug": "turtwig",
+                    "name": "Turtwig",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1290,
+                    "nationalNo": 390,
+                    "slug": "chimchar",
+                    "name": "Chimchar",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1291,
+                    "nationalNo": 393,
+                    "slug": "piplup",
+                    "name": "Piplup",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Defiant",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1292,
+                    "nationalNo": 493,
+                    "slug": "arceus",
+                    "name": "Arceus",
+                    "types": ["normal"],
+                    "abilities": ["Multitype"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 100,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1293,
+                    "nationalNo": 252,
+                    "slug": "treecko",
+                    "name": "Treecko",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Unburden",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1294,
+                    "nationalNo": 255,
+                    "slug": "torchic",
+                    "name": "Torchic",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Speed Boost",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1295,
+                    "nationalNo": 258,
+                    "slug": "mudkip",
+                    "name": "Mudkip",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Damp",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1296,
+                    "nationalNo": 468,
+                    "slug": "togekiss",
+                    "name": "Togekiss",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1297,
+                    "nationalNo": 384,
+                    "slug": "rayquaza",
+                    "name": "Rayquaza",
+                    "types": ["dragon", "flying"],
+                    "abilities": ["Air Lock"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011, only in South Korea"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1298,
+                    "nationalNo": 354,
+                    "slug": "banette",
+                    "name": "Banette",
+                    "types": ["ghost"],
+                    "abilities": ["Insomnia", "Frisk"],
+                    "hiddenAbility": "Cursed Body",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 37,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1299,
+                    "nationalNo": 242,
+                    "slug": "blissey",
+                    "name": "Blissey",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Healer",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1300,
+                    "nationalNo": 448,
+                    "slug": "lucario",
+                    "name": "Lucario",
+                    "types": ["fighting", "steel"],
+                    "abilities": ["Steadfast", "Inner Focus"],
+                    "hiddenAbility": "Justified",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1301,
+                    "nationalNo": 189,
+                    "slug": "jumpluff",
+                    "name": "Jumpluff",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 27,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013, only in South Korea"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1302,
+                    "nationalNo": 212,
+                    "slug": "scizor",
+                    "name": "Scizor",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Swarm", "Technician"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1303,
+                    "nationalNo": 445,
+                    "slug": "garchomp",
+                    "name": "Garchomp",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 48,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

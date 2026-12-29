@@ -6472,6 +6472,27 @@
                         }
                     ],
                     "note": "Every Deoxys has its Attack Forme in FireRed and its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame."
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 251,
+                    "slug": "celebi",
+                    "name": "Celebi",
+                    "types": ["psychic", "grass"],
+                    "abilities": ["Natural Cure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Colosseum Bonus Disc",
+                            "how": "Sends one to a Japanese game in the Hall of Fame, after purifying all 48 Shadow Pokémon in Pokémon Colosseum"
+                        }
+                    ],
+                    "note": "The disc came with early orders of Pokémon Colosseum in Japan. The American one only has Jirachi for Ruby and Sapphire."
                 }
             ]
         }

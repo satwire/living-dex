@@ -15,6 +15,10 @@ const SOURCE = {
   trade: (p) => `Trade from ${versions(p)}`,
   only: (p) => `Only in ${versions(p)}`,
   ranger: () => 'Egg from Pokémon Ranger',
+  'pokemon-ranch': () => 'From My Pokémon Ranch',
+  'dream-world': () => 'Needed the Pokémon Dream World',
+  'dream-radar': () => 'From Pokémon Dream Radar',
+  'special-demo': () => 'From the Special Demo Version',
   event: () => 'Needed a Nintendo event',
 };
 // Versions with a capital inside a word
@@ -139,12 +143,16 @@ const genMark = (p) => {
       )
     : null;
 };
-/** Initials of each version, Ranger egg, or event that it needs. */
+/** Initials of each version, other game, or event that it needs. */
 const needMark = (p) => {
   const needs = {
     trade: p.tradeFrom,
     only: p.tradeFrom,
     ranger: ['ranger'],
+    'pokemon-ranch': ['pokemon-ranch'],
+    'dream-world': ['dream-world'],
+    'dream-radar': ['dream-radar'],
+    'special-demo': ['special-demo'],
     event: ['event'],
   }[p.source];
   return needs

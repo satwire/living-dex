@@ -6857,7 +6857,7 @@
     ],
     "extraBoxes": [
         {
-            "title": "Pikachu in a cap",
+            "title": "Special Pikachu and Greninja",
             "pokemon": [
                 {
                     "no": 1039,
@@ -7002,6 +7002,29 @@
                         }
                     ],
                     "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 658,
+                    "slug": "greninja-ash",
+                    "name": "Ash-Greninja",
+                    "species": "Greninja",
+                    "formGeneration": 7,
+                    "types": ["water", "dark"],
+                    "abilities": ["Battle Bond"],
+                    "source": "special-demo",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 36,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Special Demo Version",
+                            "how": "Sent over by Professor Kukui in the demo of Sun and Moon"
+                        }
+                    ],
+                    "note": "It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo."
                 }
             ]
         },

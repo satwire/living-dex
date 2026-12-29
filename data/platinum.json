@@ -8730,6 +8730,697 @@
             ]
         },
         {
+            "title": "Unown",
+            "pokemon": [
+                {
+                    "no": 1176,
+                    "nationalNo": 201,
+                    "slug": "unown",
+                    "name": "Unown A",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1177,
+                    "nationalNo": 201,
+                    "slug": "unown-b",
+                    "name": "Unown B",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1178,
+                    "nationalNo": 201,
+                    "slug": "unown-c",
+                    "name": "Unown C",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1179,
+                    "nationalNo": 201,
+                    "slug": "unown-d",
+                    "name": "Unown D",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the last room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1180,
+                    "nationalNo": 201,
+                    "slug": "unown-e",
+                    "name": "Unown E",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the fourth room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1181,
+                    "nationalNo": 201,
+                    "slug": "unown-f",
+                    "name": "Unown F",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the first room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1182,
+                    "nationalNo": 201,
+                    "slug": "unown-g",
+                    "name": "Unown G",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1183,
+                    "nationalNo": 201,
+                    "slug": "unown-h",
+                    "name": "Unown H",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1184,
+                    "nationalNo": 201,
+                    "slug": "unown-i",
+                    "name": "Unown I",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the third room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1185,
+                    "nationalNo": 201,
+                    "slug": "unown-j",
+                    "name": "Unown J",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1186,
+                    "nationalNo": 201,
+                    "slug": "unown-k",
+                    "name": "Unown K",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1187,
+                    "nationalNo": 201,
+                    "slug": "unown-l",
+                    "name": "Unown L",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1188,
+                    "nationalNo": 201,
+                    "slug": "unown-m",
+                    "name": "Unown M",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1189,
+                    "nationalNo": 201,
+                    "slug": "unown-n",
+                    "name": "Unown N",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the fifth room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1190,
+                    "nationalNo": 201,
+                    "slug": "unown-o",
+                    "name": "Unown O",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1191,
+                    "nationalNo": 201,
+                    "slug": "unown-p",
+                    "name": "Unown P",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1192,
+                    "nationalNo": 201,
+                    "slug": "unown-q",
+                    "name": "Unown Q",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1193,
+                    "nationalNo": 201,
+                    "slug": "unown-r",
+                    "name": "Unown R",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Only in the second room of the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1194,
+                    "nationalNo": 201,
+                    "slug": "unown-s",
+                    "name": "Unown S",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1195,
+                    "nationalNo": 201,
+                    "slug": "unown-t",
+                    "name": "Unown T",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1196,
+                    "nationalNo": 201,
+                    "slug": "unown-u",
+                    "name": "Unown U",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1197,
+                    "nationalNo": 201,
+                    "slug": "unown-v",
+                    "name": "Unown V",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1198,
+                    "nationalNo": 201,
+                    "slug": "unown-w",
+                    "name": "Unown W",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1199,
+                    "nationalNo": 201,
+                    "slug": "unown-x",
+                    "name": "Unown X",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1200,
+                    "nationalNo": 201,
+                    "slug": "unown-y",
+                    "name": "Unown Y",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1201,
+                    "nationalNo": 201,
+                    "slug": "unown-z",
+                    "name": "Unown Z",
+                    "species": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "In the dead ends beside the path that spells “friend”"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1202,
+                    "nationalNo": 201,
+                    "slug": "unown-exclamation",
+                    "name": "Unown !",
+                    "species": "Unown",
+                    "formGeneration": 3,
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Room at the end of Maniac Tunnel, after seeing 26 forms of Unown"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1203,
+                    "nationalNo": 201,
+                    "slug": "unown-question",
+                    "name": "Unown ?",
+                    "species": "Unown",
+                    "formGeneration": 3,
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Solaceon Ruins",
+                            "how": "Room at the end of Maniac Tunnel, after seeing 26 forms of Unown"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "My Pokémon Ranch",
+            "pokemon": [
+                {
+                    "no": 1204,
+                    "nationalNo": 360,
+                    "slug": "wynaut",
+                    "name": "Wynaut",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Pokémon that Hayley wants"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                },
+                {
+                    "no": 1205,
+                    "nationalNo": 489,
+                    "slug": "phione",
+                    "name": "Phione",
+                    "types": ["water"],
+                    "abilities": ["Hydration"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Leafeon to Hayley once the ranch has 250 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                },
+                {
+                    "no": 1206,
+                    "nationalNo": 151,
+                    "slug": "mew",
+                    "name": "Mew",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade an Egg to Hayley once the ranch has 999 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

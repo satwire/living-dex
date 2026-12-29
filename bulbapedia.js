@@ -25,6 +25,7 @@ const PAGES = {
   'Sky near Dewford Town': 'Soaring in the sky',
   'Sky near Fortree City': 'Soaring in the sky',
   'Sky over Hoenn': 'Soaring in the sky',
+  'Special Demo Version': 'Pokémon Sun and Pokémon Moon Special Demo Version',
   'Thrifty Megamart Abandoned Site': 'Thrifty Megamart (Abandoned Site)',
 };
 // Unova has two of them
