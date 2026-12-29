@@ -114,8 +114,7 @@ const generation = (p) =>
 /** Generation of a Pokémon that is not from the game's own or null. */
 const otherGen = (p) => {
   const gen = generation(p);
-  const home = state.dex.home ?? state.dex.generation;
-  return GENERATIONS.indexOf(gen) + 1 === home ? null : gen;
+  return GENERATIONS.indexOf(gen) + 1 === state.dex.generation ? null : gen;
 };
 /** Pixel letters of a mark. */
 const drawLetters = (text) => {

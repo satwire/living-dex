@@ -4,7 +4,6 @@
     "versions": ["omega-ruby", "alpha-sapphire"],
     "dex": "Hoenn",
     "generation": 6,
-    "home": 3,
     "box": {
         "columns": 6,
         "rows": 5
@@ -5480,6 +5479,7 @@
                     "nationalNo": 25,
                     "slug": "pikachu-cosplay",
                     "name": "Pikachu",
+                    "formGeneration": 6,
                     "types": ["electric"],
                     "abilities": ["Static"],
                     "hiddenAbility": "Lightning Rod",
