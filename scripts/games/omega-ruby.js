@@ -171,6 +171,7 @@ const EXTRA_BOXES = [
         no: 1021,
         species: 'pikachu',
         form: 'pikachu-cosplay',
+        formGeneration: 6,
         kind: 'gift',
         level: 20,
         where: 'Contest Halls',
@@ -320,8 +321,6 @@ export default {
   versionGroup: 'omega-ruby-alpha-sapphire',
   dex: 'Hoenn',
   generation: 6,
-  // Hoenn is Gen 3 so only other Pokémon get a generation mark
-  home: 3,
   pokedex: 'updated-hoenn',
   starters: ['treecko', 'torchic', 'mudkip'],
   // PokeAPI is missing most of these two games

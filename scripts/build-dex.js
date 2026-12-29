@@ -704,7 +704,6 @@ async function build(config) {
     versions,
     dex: config.dex,
     generation,
-    home: config.home,
     box: config.box ?? { columns: 6, rows: 5 },
     pokemon,
     extraBoxes,
