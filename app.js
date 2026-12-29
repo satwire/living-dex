@@ -62,6 +62,7 @@ const state = {
   filter: 'all',
   query: '',
   mapOpen: false,
+  extras: false,
 };
 
 /** Name like "Black 2" of "black-2". */
@@ -77,6 +78,8 @@ const versions = (p) => p.tradeFrom.map(versionName).join(' or ');
 const initials = (version) => versionName(version).replace(/[^A-Z0-9]/g, '');
 /** Pokémon in every box. */
 const allPokemon = () => state.boxes.flat();
+/** Pokémon in the boxes that are not hidden. */
+const shown = () => allPokemon().filter((p) => state.extras || !isExtra(p));
 /** Pokémon with a saved number. */
 const byNo = (no) => allPokemon().find((p) => p.no === Number(no));
 /** Index of the box it is in. */
@@ -318,6 +321,19 @@ function renderBoxes() {
 function setDim(on) {
   document.body.classList.toggle('dim', on);
   $('dim').setAttribute('aria-pressed', on);
+}
+
+/** Show the extra boxes after the dex or hide them. */
+function setExtras(on) {
+  state.extras = on;
+  $('extras').setAttribute('aria-pressed', on);
+  for (const box of $('boxes').children)
+    box.hidden = !on && isExtra(state.boxes[box.dataset.box][0]);
+  // Yellow never has other generations and Black only in the extra boxes
+  $('dim').hidden = !shown().some(otherGen);
+  if (!on && isExtra(byNo(state.selected))) select(1);
+  if (state.view === 'list') renderList();
+  else highlight();
 }
 
 /** Show every Pokémon in color or the missing ones as silhouettes. */
@@ -743,9 +759,7 @@ let lastTyped = 0;
 
 /** Pokémon in the current view. */
 const listed = () =>
-  state.view === 'list'
-    ? allPokemon().filter(FILTERS[state.filter].test)
-    : allPokemon();
+  state.view === 'list' ? shown().filter(FILTERS[state.filter].test) : shown();
 
 /** Matches in the current view with names that start with the search first. */
 function findMatches() {
@@ -820,9 +834,7 @@ function renderList() {
   $('filters').replaceChildren(
     ...Object.entries(FILTERS)
       // Ways that this game does not need are left out
-      .filter(
-        ([key]) => !SOURCE[key] || allPokemon().some((p) => p.source === key),
-      )
+      .filter(([key]) => !SOURCE[key] || shown().some((p) => p.source === key))
       .map(([key, f]) =>
         el(
           'button',
@@ -832,7 +844,7 @@ function renderList() {
             dataset: { filter: key },
             'aria-pressed': key === state.filter,
           },
-          `${f.label} (${allPokemon().filter(f.test).length})`,
+          `${f.label} (${shown().filter(f.test).length})`,
         ),
       ),
   );
@@ -998,6 +1010,15 @@ function listen() {
         : 'Pokémon from every generation are shown in full.',
     );
   });
+  $('extras').addEventListener('click', () => {
+    setExtras(!state.extras);
+    localStorage.setItem(`${PREFIX}extras`, state.extras);
+    say(
+      state.extras
+        ? 'The extra boxes are shown after the dex.'
+        : 'The extra boxes are hidden.',
+    );
+  });
 
   // List
   $('filters').addEventListener('click', (e) => {
@@ -1110,7 +1131,7 @@ function listen() {
     // From slot to slot
     if (slot) {
       e.preventDefault();
-      const all = allPokemon();
+      const all = shown();
       const next = all[all.indexOf(byNo(slot.dataset.no)) + step];
       if (next) slotOf(next.no).focus();
     }
@@ -1150,8 +1171,7 @@ try {
   renderViewButton();
   renderCaught();
   select(1);
-  // Kanto in Yellow only has its own
-  $('dim').hidden = !allPokemon().some(otherGen);
+  setExtras(localStorage.getItem(`${PREFIX}extras`) === 'true');
   $('colors').append(el('img', { src: BALL, alt: '' }));
   setColors(localStorage.getItem(`${PREFIX}colors`) === 'true');
   setSmall(localStorage.getItem(`${PREFIX}small`) === 'true');

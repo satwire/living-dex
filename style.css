@@ -1383,7 +1383,8 @@ main .legal {
     text-underline-offset: 3px;
 }
 #size,
-#dim {
+#dim,
+#extras {
     flex: none;
     height: 32px;
     padding-inline: 10px;
@@ -1430,15 +1431,25 @@ main .legal {
 #size[aria-pressed="false"] span:last-child {
     background: var(--plate-on);
 }
-/* Tile with a dark half */
-#dim i {
+#dim i,
+#extras i {
     display: inline-block;
     width: 16px;
     height: 16px;
     margin-right: 8px;
     vertical-align: -2px;
     border: 1px solid #14301f;
+}
+/* Tile with a dark half */
+#dim i {
     background: linear-gradient(90deg, #fff 50%, #14301f 0);
+}
+/* Tile with a plus */
+#extras i {
+    background:
+        linear-gradient(#14301f, #14301f) center / 8px 2px no-repeat,
+        linear-gradient(#14301f, #14301f) center / 2px 8px no-repeat,
+        #fff;
 }
 
 /* Compact info panel on short screens and over the small map */
@@ -1686,6 +1697,17 @@ main .legal {
         display: none;
     }
 }
+@media (max-width: 700px) {
+    /* Room for the message */
+    #dim span,
+    #extras span {
+        display: none;
+    }
+    #dim i,
+    #extras i {
+        margin: 0;
+    }
+}
 @media (max-width: 560px) {
     /* Less space so the page fits on the screen */
     .choose main {
@@ -1737,12 +1759,6 @@ main .legal {
     .boxes {
         --width: calc(var(--columns) * var(--slot));
     }
-    #dim span {
-        display: none;
-    }
-    #dim i {
-        margin: 0;
-    }
     /* Only the chosen size */
     #size[aria-pressed="true"] span:last-child,
     #size[aria-pressed="false"] span:first-child {
@@ -1767,7 +1783,8 @@ main .legal {
         gap: 6px;
         font-size: min(15px, 3.6vw);
     }
-    #dim {
+    #dim,
+    #extras {
         padding-inline: 6px;
     }
 }
