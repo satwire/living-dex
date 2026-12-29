@@ -1440,6 +1440,10 @@ main .legal {
     vertical-align: -2px;
     border: 1px solid #14301f;
 }
+#dim:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
 /* Tile with a dark half */
 #dim i {
     background: linear-gradient(90deg, #fff 50%, #14301f 0);
