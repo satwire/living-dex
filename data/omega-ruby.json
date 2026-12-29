@@ -5181,6 +5181,2981 @@
     ],
     "extraBoxes": [
         {
+            "title": "DexNav 1",
+            "pokemon": [
+                {
+                    "no": 1055,
+                    "nationalNo": 14,
+                    "slug": "kakuna",
+                    "name": "Kakuna",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shed Skin"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1056,
+                    "nationalNo": 17,
+                    "slug": "pidgeotto",
+                    "name": "Pidgeotto",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "hiddenAbility": "Big Pecks",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1057,
+                    "nationalNo": 19,
+                    "slug": "rattata",
+                    "name": "Rattata",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Guts"],
+                    "hiddenAbility": "Hustle",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 117",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1058,
+                    "nationalNo": 20,
+                    "slug": "raticate",
+                    "name": "Raticate",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Guts"],
+                    "hiddenAbility": "Hustle",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 118",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1059,
+                    "nationalNo": 35,
+                    "slug": "clefairy",
+                    "name": "Clefairy",
+                    "types": ["fairy"],
+                    "abilities": ["Cute Charm", "Magic Guard"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 115",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Meteor Falls",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1060,
+                    "nationalNo": 46,
+                    "slug": "paras",
+                    "name": "Paras",
+                    "types": ["bug", "grass"],
+                    "abilities": ["Effect Spore", "Dry Skin"],
+                    "hiddenAbility": "Damp",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Petalburg Woods",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1061,
+                    "nationalNo": 50,
+                    "slug": "diglett",
+                    "name": "Diglett",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil", "Arena Trap"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fiery Path",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1062,
+                    "nationalNo": 56,
+                    "slug": "mankey",
+                    "name": "Mankey",
+                    "types": ["fighting"],
+                    "abilities": ["Vital Spirit", "Anger Point"],
+                    "hiddenAbility": "Defiant",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Jagged Pass",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1063,
+                    "nationalNo": 58,
+                    "slug": "growlithe",
+                    "name": "Growlithe",
+                    "types": ["fire"],
+                    "abilities": ["Intimidate", "Flash Fire"],
+                    "hiddenAbility": "Justified",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Pyre",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1064,
+                    "nationalNo": 77,
+                    "slug": "ponyta",
+                    "name": "Ponyta",
+                    "types": ["fire"],
+                    "abilities": ["Run Away", "Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 112",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Jagged Pass",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1065,
+                    "nationalNo": 86,
+                    "slug": "seel",
+                    "name": "Seel",
+                    "types": ["water"],
+                    "abilities": ["Thick Fat", "Hydration"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 125",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1066,
+                    "nationalNo": 87,
+                    "slug": "dewgong",
+                    "name": "Dewgong",
+                    "types": ["water", "ice"],
+                    "abilities": ["Thick Fat", "Hydration"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Shoal Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1067,
+                    "nationalNo": 97,
+                    "slug": "hypno",
+                    "name": "Hypno",
+                    "types": ["psychic"],
+                    "abilities": ["Insomnia", "Forewarn"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 121",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1068,
+                    "nationalNo": 98,
+                    "slug": "krabby",
+                    "name": "Krabby",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 105",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 106",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 107",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 108",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 109",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1069,
+                    "nationalNo": 133,
+                    "slug": "eevee",
+                    "name": "Eevee",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Adaptability"],
+                    "hiddenAbility": "Anticipation",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 116",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1070,
+                    "nationalNo": 190,
+                    "slug": "aipom",
+                    "name": "Aipom",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 118",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 121",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 200,
+                    "slug": "misdreavus",
+                    "name": "Misdreavus",
+                    "types": ["ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 114",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 115",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1072,
+                    "nationalNo": 223,
+                    "slug": "remoraid",
+                    "name": "Remoraid",
+                    "types": ["water"],
+                    "abilities": ["Hustle", "Sniper"],
+                    "hiddenAbility": "Moody",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Resort",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1073,
+                    "nationalNo": 224,
+                    "slug": "octillery",
+                    "name": "Octillery",
+                    "types": ["water"],
+                    "abilities": ["Suction Cups", "Sniper"],
+                    "hiddenAbility": "Moody",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Resort",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1074,
+                    "nationalNo": 225,
+                    "slug": "delibird",
+                    "name": "Delibird",
+                    "types": ["ice", "flying"],
+                    "abilities": ["Vital Spirit", "Hustle"],
+                    "hiddenAbility": "Insomnia",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Shoal Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1075,
+                    "nationalNo": 226,
+                    "slug": "mantine",
+                    "name": "Mantine",
+                    "types": ["water", "flying"],
+                    "abilities": ["Swift Swim", "Water Absorb"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Resort",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1076,
+                    "nationalNo": 236,
+                    "slug": "tyrogue",
+                    "name": "Tyrogue",
+                    "types": ["fighting"],
+                    "abilities": ["Guts", "Steadfast"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 112",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Fiery Path",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Jagged Pass",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1077,
+                    "nationalNo": 404,
+                    "slug": "luxio",
+                    "name": "Luxio",
+                    "types": ["electric"],
+                    "abilities": ["Rivalry", "Intimidate"],
+                    "hiddenAbility": "Guts",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 118",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1078,
+                    "nationalNo": 422,
+                    "slug": "shellos",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 103",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 110",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1079,
+                    "nationalNo": 427,
+                    "slug": "buneary",
+                    "name": "Buneary",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Klutz"],
+                    "hiddenAbility": "Limber",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Safari Zone",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1080,
+                    "nationalNo": 436,
+                    "slug": "bronzor",
+                    "name": "Bronzor",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Levitate", "Heatproof"],
+                    "hiddenAbility": "Heavy Metal",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Pyre",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1081,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "hiddenAbility": "Big Pecks",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 103",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 104",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 110",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1082,
+                    "nationalNo": 443,
+                    "slug": "gible",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 111",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1083,
+                    "nationalNo": 451,
+                    "slug": "skorupi",
+                    "name": "Skorupi",
+                    "types": ["poison", "bug"],
+                    "abilities": ["Battle Armor", "Sniper"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 114",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1084,
+                    "nationalNo": 456,
+                    "slug": "finneon",
+                    "name": "Finneon",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Storm Drain"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 122",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 124",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 125",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 126",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 127",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 128",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 129",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 130",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 131",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 132",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 133",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 134",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "DexNav 2",
+            "pokemon": [
+                {
+                    "no": 1085,
+                    "nationalNo": 458,
+                    "slug": "mantyke",
+                    "name": "Mantyke",
+                    "types": ["water", "flying"],
+                    "abilities": ["Swift Swim", "Water Absorb"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Resort",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1086,
+                    "nationalNo": 506,
+                    "slug": "lillipup",
+                    "name": "Lillipup",
+                    "types": ["normal"],
+                    "abilities": ["Vital Spirit", "Pickup"],
+                    "hiddenAbility": "Run Away",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 102",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 103",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1087,
+                    "nationalNo": 519,
+                    "slug": "pidove",
+                    "name": "Pidove",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Big Pecks", "Super Luck"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 104",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 115",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 116",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1088,
+                    "nationalNo": 524,
+                    "slug": "roggenrola",
+                    "name": "Roggenrola",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fiery Path",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1089,
+                    "nationalNo": 532,
+                    "slug": "timburr",
+                    "name": "Timburr",
+                    "types": ["fighting"],
+                    "abilities": ["Guts", "Sheer Force"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Granite Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1090,
+                    "nationalNo": 535,
+                    "slug": "tympole",
+                    "name": "Tympole",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Hydration"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 102",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 114",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 117",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1091,
+                    "nationalNo": 538,
+                    "slug": "throh",
+                    "name": "Throh",
+                    "types": ["fighting"],
+                    "abilities": ["Guts", "Inner Focus"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 112",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1092,
+                    "nationalNo": 539,
+                    "slug": "sawk",
+                    "name": "Sawk",
+                    "types": ["fighting"],
+                    "abilities": ["Sturdy", "Inner Focus"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 112",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1093,
+                    "nationalNo": 540,
+                    "slug": "sewaddle",
+                    "name": "Sewaddle",
+                    "types": ["bug", "grass"],
+                    "abilities": ["Swarm", "Chlorophyll"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 104",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1094,
+                    "nationalNo": 546,
+                    "slug": "cottonee",
+                    "name": "Cottonee",
+                    "types": ["grass", "fairy"],
+                    "abilities": ["Prankster", "Infiltrator"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Petalburg Woods",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1095,
+                    "nationalNo": 551,
+                    "slug": "sandile",
+                    "name": "Sandile",
+                    "types": ["ground", "dark"],
+                    "abilities": ["Intimidate", "Moxie"],
+                    "hiddenAbility": "Anger Point",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 111",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1096,
+                    "nationalNo": 557,
+                    "slug": "dwebble",
+                    "name": "Dwebble",
+                    "types": ["bug", "rock"],
+                    "abilities": ["Sturdy", "Shell Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 111",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1097,
+                    "nationalNo": 559,
+                    "slug": "scraggy",
+                    "name": "Scraggy",
+                    "types": ["dark", "fighting"],
+                    "abilities": ["Shed Skin", "Moxie"],
+                    "hiddenAbility": "Intimidate",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 113",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1098,
+                    "nationalNo": 568,
+                    "slug": "trubbish",
+                    "name": "Trubbish",
+                    "types": ["poison"],
+                    "abilities": ["Stench", "Sticky Hold"],
+                    "hiddenAbility": "Aftermath",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 110",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1099,
+                    "nationalNo": 570,
+                    "slug": "zorua",
+                    "name": "Zorua",
+                    "types": ["dark"],
+                    "abilities": ["Illusion"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1100,
+                    "nationalNo": 574,
+                    "slug": "gothita",
+                    "name": "Gothita",
+                    "types": ["psychic"],
+                    "abilities": ["Frisk", "Competitive"],
+                    "hiddenAbility": "Shadow Tag",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 102",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1101,
+                    "nationalNo": 585,
+                    "slug": "deerling",
+                    "name": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 117",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1102,
+                    "nationalNo": 592,
+                    "slug": "frillish",
+                    "name": "Frillish",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 105",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 106",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 107",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 108",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 109",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 122",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 124",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 125",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 126",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 127",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 128",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 129",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 130",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 131",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 132",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 133",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 134",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1103,
+                    "nationalNo": 594,
+                    "slug": "alomomola",
+                    "name": "Alomomola",
+                    "types": ["water"],
+                    "abilities": ["Healer", "Hydration"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 122",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 124",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 126",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 127",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 128",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 129",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 130",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 131",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 132",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 133",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 134",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1104,
+                    "nationalNo": 595,
+                    "slug": "joltik",
+                    "name": "Joltik",
+                    "types": ["bug", "electric"],
+                    "abilities": ["Compound Eyes", "Unnerve"],
+                    "hiddenAbility": "Swarm",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 116",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1105,
+                    "nationalNo": 605,
+                    "slug": "elgyem",
+                    "name": "Elgyem",
+                    "types": ["psychic"],
+                    "abilities": ["Telepathy", "Synchronize"],
+                    "hiddenAbility": "Analytic",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 121",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Mt. Pyre",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1106,
+                    "nationalNo": 610,
+                    "slug": "axew",
+                    "name": "Axew",
+                    "types": ["dragon"],
+                    "abilities": ["Rivalry", "Mold Breaker"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Granite Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1107,
+                    "nationalNo": 613,
+                    "slug": "cubchoo",
+                    "name": "Cubchoo",
+                    "types": ["ice"],
+                    "abilities": ["Snow Cloak"],
+                    "hiddenAbility": "Rattled",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Shoal Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1108,
+                    "nationalNo": 621,
+                    "slug": "druddigon",
+                    "name": "Druddigon",
+                    "types": ["dragon"],
+                    "abilities": ["Rough Skin", "Sheer Force"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Meteor Falls",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1109,
+                    "nationalNo": 626,
+                    "slug": "bouffalant",
+                    "name": "Bouffalant",
+                    "types": ["normal"],
+                    "abilities": ["Reckless", "Sap Sipper"],
+                    "hiddenAbility": "Soundproof",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 113",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1110,
+                    "nationalNo": 633,
+                    "slug": "deino",
+                    "name": "Deino",
+                    "types": ["dark", "dragon"],
+                    "abilities": ["Hustle"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Meteor Falls",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1111,
+                    "nationalNo": 690,
+                    "slug": "skrelp",
+                    "name": "Skrelp",
+                    "types": ["poison", "water"],
+                    "abilities": ["Poison Point", "Poison Touch"],
+                    "hiddenAbility": "Adaptability",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 105",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 106",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 107",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 108",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 109",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1112,
+                    "nationalNo": 692,
+                    "slug": "clauncher",
+                    "name": "Clauncher",
+                    "types": ["water"],
+                    "abilities": ["Mega Launcher"],
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 105",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 106",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 107",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 108",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        },
+                        {
+                            "where": "Route 109",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1113,
+                    "nationalNo": 707,
+                    "slug": "klefki",
+                    "name": "Klefki",
+                    "types": ["steel", "fairy"],
+                    "abilities": ["Prankster"],
+                    "hiddenAbility": "Magician",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 113",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1114,
+                    "nationalNo": 708,
+                    "slug": "phantump",
+                    "name": "Phantump",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Natural Cure", "Frisk"],
+                    "hiddenAbility": "Harvest",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Petalburg Woods",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Mirage spots 1",
+            "pokemon": [
+                {
+                    "no": 1115,
+                    "nationalNo": 49,
+                    "slug": "venomoth",
+                    "name": "Venomoth",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shield Dust", "Tinted Lens"],
+                    "hiddenAbility": "Wonder Skin",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island south of Route 134",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Route 104",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Dewford Town",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1116,
+                    "nationalNo": 53,
+                    "slug": "persian",
+                    "name": "Persian",
+                    "types": ["normal"],
+                    "abilities": ["Limber", "Technician"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island north of Route 124",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 79,
+                    "slug": "slowpoke",
+                    "name": "Slowpoke",
+                    "types": ["water", "psychic"],
+                    "abilities": ["Oblivious", "Own Tempo"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Fallarbor Town",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave south of Route 131",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 95,
+                    "slug": "onix",
+                    "name": "Onix",
+                    "types": ["rock", "ground"],
+                    "abilities": ["Rock Head", "Sturdy"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave southeast of Route 129",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave north of Fortree City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Granite Cave",
+                            "how": "With the DexNav, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 114,
+                    "slug": "tangela",
+                    "name": "Tangela",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest east of Mossdeep City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Lilycove City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest west of Route 114",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Dewford Town",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain north of Route 125",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1120,
+                    "nationalNo": 132,
+                    "slug": "ditto",
+                    "name": "Ditto",
+                    "types": ["normal"],
+                    "abilities": ["Limber"],
+                    "hiddenAbility": "Imposter",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Route 132",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island south of Route 132",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 137,
+                    "slug": "porygon",
+                    "name": "Porygon",
+                    "types": ["normal"],
+                    "abilities": ["Trace", "Download"],
+                    "hiddenAbility": "Analytic",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island north of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain southeast of Route 129",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1122,
+                    "nationalNo": 191,
+                    "slug": "sunkern",
+                    "name": "Sunkern",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Solar Power"],
+                    "hiddenAbility": "Early Bird",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest south of Route 132",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest east of Mossdeep City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Lilycove City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest west of Route 114",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest south of Route 109",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1123,
+                    "nationalNo": 201,
+                    "slug": "unown",
+                    "name": "Unown",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave south of Route 107",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1124,
+                    "nationalNo": 205,
+                    "slug": "forretress",
+                    "name": "Forretress",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest west of Route 105",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain north of Lilycove City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain northeast of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain south of Route 131",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain west of Route 104",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1125,
+                    "nationalNo": 234,
+                    "slug": "stantler",
+                    "name": "Stantler",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Frisk"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain west of Route 104",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1126,
+                    "nationalNo": 239,
+                    "slug": "elekid",
+                    "name": "Elekid",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain south of Route 129",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1127,
+                    "nationalNo": 240,
+                    "slug": "magby",
+                    "name": "Magby",
+                    "types": ["fire"],
+                    "abilities": ["Flame Body"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain east of Route 125",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1128,
+                    "nationalNo": 402,
+                    "slug": "kricketune",
+                    "name": "Kricketune",
+                    "types": ["bug"],
+                    "abilities": ["Swarm"],
+                    "hiddenAbility": "Technician",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest north of Route 111",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain north of Lilycove City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain northeast of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain south of Route 131",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain west of Route 104",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1129,
+                    "nationalNo": 421,
+                    "slug": "cherrim",
+                    "name": "Cherrim",
+                    "types": ["grass"],
+                    "abilities": ["Flower Gift"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest north of Lilycove City",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1130,
+                    "nationalNo": 431,
+                    "slug": "glameow",
+                    "name": "Glameow",
+                    "types": ["normal"],
+                    "abilities": ["Limber", "Own Tempo"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest east of Mossdeep City",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1131,
+                    "nationalNo": 432,
+                    "slug": "purugly",
+                    "name": "Purugly",
+                    "types": ["normal"],
+                    "abilities": ["Thick Fat", "Own Tempo"],
+                    "hiddenAbility": "Defiant",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island north of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Lilycove City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest west of Route 114",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1132,
+                    "nationalNo": 440,
+                    "slug": "happiny",
+                    "name": "Happiny",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest west of Route 105",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain north of Route 125",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Mirage spots 2",
+            "pokemon": [
+                {
+                    "no": 1133,
+                    "nationalNo": 517,
+                    "slug": "munna",
+                    "name": "Munna",
+                    "types": ["psychic"],
+                    "abilities": ["Forewarn", "Synchronize"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island south of Route 132",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain southeast of Route 129",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1134,
+                    "nationalNo": 523,
+                    "slug": "zebstrika",
+                    "name": "Zebstrika",
+                    "types": ["electric"],
+                    "abilities": ["Lightning Rod", "Motor Drive"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain south of Route 129",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island south of Route 134",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Dewford Town",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Route 104",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1135,
+                    "nationalNo": 525,
+                    "slug": "boldore",
+                    "name": "Boldore",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Route 124",
+                            "how": "Breaking rocks with Rock Smash"
+                        },
+                        {
+                            "where": "Mirage Cave southeast of Route 129",
+                            "how": "Breaking rocks with Rock Smash"
+                        },
+                        {
+                            "where": "Mirage Cave west of Route 115",
+                            "how": "Breaking rocks with Rock Smash"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1136,
+                    "nationalNo": 530,
+                    "slug": "excadrill",
+                    "name": "Excadrill",
+                    "types": ["ground", "steel"],
+                    "abilities": ["Sand Rush", "Sand Force"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Fortree City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave north of Route 132",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1137,
+                    "nationalNo": 531,
+                    "slug": "audino",
+                    "name": "Audino",
+                    "types": ["normal"],
+                    "abilities": ["Healer", "Regenerator"],
+                    "hiddenAbility": "Klutz",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest south of Route 109",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island south of Pacifidlog Town",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain north of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest south of Route 132",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1138,
+                    "nationalNo": 548,
+                    "slug": "petilil",
+                    "name": "Petilil",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Own Tempo"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest south of Route 132",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Forest west of Route 114",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1139,
+                    "nationalNo": 555,
+                    "slug": "darmanitan",
+                    "name": "Darmanitan",
+                    "types": ["fire"],
+                    "abilities": ["Sheer Force"],
+                    "hiddenAbility": "Zen Mode",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island north of Route 113",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Mountain east of Route 125",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island west of Route 104",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1140,
+                    "nationalNo": 556,
+                    "slug": "maractus",
+                    "name": "Maractus",
+                    "types": ["grass"],
+                    "abilities": ["Water Absorb", "Chlorophyll"],
+                    "hiddenAbility": "Storm Drain",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island south of Route 134",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1141,
+                    "nationalNo": 558,
+                    "slug": "crustle",
+                    "name": "Crustle",
+                    "types": ["bug", "rock"],
+                    "abilities": ["Sturdy", "Shell Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain southeast of Route 129",
+                            "how": "Breaking rocks with Rock Smash"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1142,
+                    "nationalNo": 563,
+                    "slug": "cofagrigus",
+                    "name": "Cofagrigus",
+                    "types": ["ghost"],
+                    "abilities": ["Mummy"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave south of Route 131",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1143,
+                    "nationalNo": 572,
+                    "slug": "minccino",
+                    "name": "Minccino",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Technician"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest east of Mossdeep City",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1144,
+                    "nationalNo": 599,
+                    "slug": "klink",
+                    "name": "Klink",
+                    "types": ["steel"],
+                    "abilities": ["Plus", "Minus"],
+                    "hiddenAbility": "Clear Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Route 124",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave west of Route 115",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave north of Fortree City",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1145,
+                    "nationalNo": 602,
+                    "slug": "tynamo",
+                    "name": "Tynamo",
+                    "types": ["electric"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Cave north of Fallarbor Town",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave south of Route 131",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave southeast of Route 129",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave west of Route 115",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave north of Fortree City",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Cave north of Route 132",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1146,
+                    "nationalNo": 627,
+                    "slug": "rufflet",
+                    "name": "Rufflet",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Sheer Force"],
+                    "hiddenAbility": "Hustle",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain north of Lilycove City",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1147,
+                    "nationalNo": 629,
+                    "slug": "vullaby",
+                    "name": "Vullaby",
+                    "types": ["dark", "flying"],
+                    "abilities": ["Big Pecks", "Overcoat"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Mountain northeast of Route 125",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1148,
+                    "nationalNo": 636,
+                    "slug": "larvesta",
+                    "name": "Larvesta",
+                    "types": ["bug", "fire"],
+                    "abilities": ["Flame Body"],
+                    "hiddenAbility": "Swarm",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Forest north of Route 111",
+                            "how": ""
+                        },
+                        {
+                            "where": "Mirage Island north of Route 113",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1149,
+                    "nationalNo": 688,
+                    "slug": "binacle",
+                    "name": "Binacle",
+                    "types": ["rock", "water"],
+                    "abilities": ["Tough Claws", "Sniper"],
+                    "hiddenAbility": "Pickpocket",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage Island south of Pacifidlog Town",
+                            "how": "Breaking rocks with Rock Smash"
+                        },
+                        {
+                            "where": "Mirage Island south of Route 134",
+                            "how": "Breaking rocks with Rock Smash"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Sky and fossils",
+            "pokemon": [
+                {
+                    "no": 1150,
+                    "nationalNo": 168,
+                    "slug": "ariados",
+                    "name": "Ariados",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm", "Insomnia"],
+                    "hiddenAbility": "Sniper",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky Pillar",
+                            "how": "Horde Encounter"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1151,
+                    "nationalNo": 198,
+                    "slug": "murkrow",
+                    "name": "Murkrow",
+                    "types": ["dark", "flying"],
+                    "abilities": ["Insomnia", "Super Luck"],
+                    "hiddenAbility": "Prankster",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 45,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky over Hoenn",
+                            "how": "In a flock while soaring with the Eon Flute"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1152,
+                    "nationalNo": 425,
+                    "slug": "drifloon",
+                    "name": "Drifloon",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Aftermath", "Unburden"],
+                    "hiddenAbility": "Flare Boost",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 45,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky over Hoenn",
+                            "how": "In a flock while soaring with the Eon Flute"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1153,
+                    "nationalNo": 628,
+                    "slug": "braviary",
+                    "name": "Braviary",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Sheer Force"],
+                    "hiddenAbility": "Defiant",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 45,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky over Hoenn",
+                            "how": "In a flock while soaring with the Eon Flute"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1154,
+                    "nationalNo": 138,
+                    "slug": "omanyte",
+                    "name": "Omanyte",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Shell Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Helix Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1155,
+                    "nationalNo": 140,
+                    "slug": "kabuto",
+                    "name": "Kabuto",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Battle Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Dome Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1156,
+                    "nationalNo": 142,
+                    "slug": "aerodactyl",
+                    "name": "Aerodactyl",
+                    "types": ["rock", "flying"],
+                    "abilities": ["Rock Head", "Pressure"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Old Amber from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1157,
+                    "nationalNo": 408,
+                    "slug": "cranidos",
+                    "name": "Cranidos",
+                    "types": ["rock"],
+                    "abilities": ["Mold Breaker"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Skull Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1158,
+                    "nationalNo": 410,
+                    "slug": "shieldon",
+                    "name": "Shieldon",
+                    "types": ["rock", "steel"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Soundproof",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Armor Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1159,
+                    "nationalNo": 564,
+                    "slug": "tirtouga",
+                    "name": "Tirtouga",
+                    "types": ["water", "rock"],
+                    "abilities": ["Solid Rock", "Sturdy"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Cover Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1160,
+                    "nationalNo": 566,
+                    "slug": "archen",
+                    "name": "Archen",
+                    "types": ["rock", "flying"],
+                    "abilities": ["Defeatist"],
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mirage spots",
+                            "how": "Plume Fossil from Rock Smash, revived in Rustboro City"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Cosplay Pikachu",
+            "pokemon": [
+                {
+                    "no": 1021,
+                    "nationalNo": 25,
+                    "slug": "pikachu-cosplay",
+                    "name": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Gift after a first contest"
+                        }
+                    ],
+                    "note": "It comes in a costume, which the green room takes off. Cosplay Pikachu cannot evolve or breed."
+                },
+                {
+                    "no": 1161,
+                    "nationalNo": 25,
+                    "slug": "pikachu-rock-star",
+                    "name": "Pikachu Rock Star",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed."
+                },
+                {
+                    "no": 1162,
+                    "nationalNo": 25,
+                    "slug": "pikachu-belle",
+                    "name": "Pikachu Belle",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed."
+                },
+                {
+                    "no": 1163,
+                    "nationalNo": 25,
+                    "slug": "pikachu-pop-star",
+                    "name": "Pikachu Pop Star",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed."
+                },
+                {
+                    "no": 1164,
+                    "nationalNo": 25,
+                    "slug": "pikachu-phd",
+                    "name": "Pikachu, Ph.D.",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed."
+                },
+                {
+                    "no": 1165,
+                    "nationalNo": 25,
+                    "slug": "pikachu-libre",
+                    "name": "Pikachu Libre",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -5473,29 +8448,6 @@
                         }
                     ],
                     "note": null
-                },
-                {
-                    "no": 1021,
-                    "nationalNo": 25,
-                    "slug": "pikachu-cosplay",
-                    "name": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Gift after a first contest"
-                        }
-                    ],
-                    "note": "Cosplay Pikachu cannot evolve or breed."
                 }
             ]
         },

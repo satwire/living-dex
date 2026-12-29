@@ -94,6 +94,7 @@ export default [
     },
     // Names for several places
     groups: {
+      'Friend Safari': ['Kiloude City'],
       Hotels: [
         'Camphrier Town',
         'Cyllage City',

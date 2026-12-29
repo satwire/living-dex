@@ -97,6 +97,8 @@ export default [
     },
     // Names for several places
     groups: {
+      'Undella Bay': ['Undella Town'],
+      'White Forest': ['Black City'],
       'Roaming Unova': [
         'Route 1',
         'Route 2',

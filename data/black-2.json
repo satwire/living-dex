@@ -7603,6 +7603,2172 @@
     ],
     "extraBoxes": [
         {
+            "title": "Hidden Grottoes and Nature Preserve",
+            "pokemon": [
+                {
+                    "no": 1047,
+                    "nationalNo": 12,
+                    "slug": "butterfree",
+                    "name": "Butterfree",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Compound Eyes"],
+                    "hiddenAbility": "Tinted Lens",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 15,
+                    "slug": "beedrill",
+                    "name": "Beedrill",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm"],
+                    "hiddenAbility": "Sniper",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 29,
+                    "slug": "nidoran-f",
+                    "name": "Nidoran♀",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "hiddenAbility": "Hustle",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 32,
+                    "slug": "nidoran-m",
+                    "name": "Nidoran♂",
+                    "types": ["poison"],
+                    "abilities": ["Poison Point", "Rivalry"],
+                    "hiddenAbility": "Hustle",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1051,
+                    "nationalNo": 48,
+                    "slug": "venonat",
+                    "name": "Venonat",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Compound Eyes", "Tinted Lens"],
+                    "hiddenAbility": "Run Away",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1052,
+                    "nationalNo": 149,
+                    "slug": "dragonite",
+                    "name": "Dragonite",
+                    "types": ["dragon", "flying"],
+                    "abilities": ["Inner Focus"],
+                    "hiddenAbility": "Multiscale",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 18",
+                            "how": "Hidden Grotto"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1053,
+                    "nationalNo": 198,
+                    "slug": "murkrow",
+                    "name": "Murkrow",
+                    "types": ["dark", "flying"],
+                    "abilities": ["Insomnia", "Super Luck"],
+                    "hiddenAbility": "Prankster",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1054,
+                    "nationalNo": 210,
+                    "slug": "granbull",
+                    "name": "Granbull",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Quick Feet"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1055,
+                    "nationalNo": 271,
+                    "slug": "lombre",
+                    "name": "Lombre",
+                    "types": ["water", "grass"],
+                    "abilities": ["Swift Swim", "Rain Dish"],
+                    "hiddenAbility": "Own Tempo",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1056,
+                    "nationalNo": 286,
+                    "slug": "breloom",
+                    "name": "Breloom",
+                    "types": ["grass", "fighting"],
+                    "abilities": ["Effect Spore", "Poison Heal"],
+                    "hiddenAbility": "Technician",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1057,
+                    "nationalNo": 297,
+                    "slug": "hariyama",
+                    "name": "Hariyama",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1058,
+                    "nationalNo": 308,
+                    "slug": "medicham",
+                    "name": "Medicham",
+                    "types": ["fighting", "psychic"],
+                    "abilities": ["Pure Power"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1059,
+                    "nationalNo": 310,
+                    "slug": "manectric",
+                    "name": "Manectric",
+                    "types": ["electric"],
+                    "abilities": ["Static", "Lightning Rod"],
+                    "hiddenAbility": "Minus",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1060,
+                    "nationalNo": 371,
+                    "slug": "bagon",
+                    "name": "Bagon",
+                    "types": ["dragon"],
+                    "abilities": ["Rock Head"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1061,
+                    "nationalNo": 400,
+                    "slug": "bibarel",
+                    "name": "Bibarel",
+                    "types": ["normal", "water"],
+                    "abilities": ["Simple", "Unaware"],
+                    "hiddenAbility": "Moody",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1062,
+                    "nationalNo": 417,
+                    "slug": "pachirisu",
+                    "name": "Pachirisu",
+                    "types": ["electric"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "hiddenAbility": "Volt Absorb",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1063,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "hiddenAbility": "Big Pecks",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 18",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1064,
+                    "nationalNo": 431,
+                    "slug": "glameow",
+                    "name": "Glameow",
+                    "types": ["normal"],
+                    "abilities": ["Limber", "Own Tempo"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Hidden Grottoes",
+                            "how": "During the Funfest Mission “Quiet Hidden Grottoes!”"
+                        }
+                    ],
+                    "note": "The mission opens after the one called “Search Hidden Grottoes!”."
+                },
+                {
+                    "no": 1065,
+                    "nationalNo": 434,
+                    "slug": "stunky",
+                    "name": "Stunky",
+                    "types": ["poison", "dark"],
+                    "abilities": ["Stench", "Aftermath"],
+                    "hiddenAbility": "Keen Eye",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Hidden Grottoes",
+                            "how": "During the Funfest Mission “Noisy Hidden Grottoes!”"
+                        }
+                    ],
+                    "note": "The mission opens after the one called “Search Hidden Grottoes!”."
+                },
+                {
+                    "no": 1066,
+                    "nationalNo": 130,
+                    "slug": "gyarados",
+                    "name": "Gyarados",
+                    "types": ["water", "flying"],
+                    "abilities": ["Intimidate"],
+                    "hiddenAbility": "Moxie",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1067,
+                    "nationalNo": 164,
+                    "slug": "noctowl",
+                    "name": "Noctowl",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Insomnia", "Keen Eye"],
+                    "hiddenAbility": "Tinted Lens",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Dark grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1068,
+                    "nationalNo": 203,
+                    "slug": "girafarig",
+                    "name": "Girafarig",
+                    "types": ["normal", "psychic"],
+                    "abilities": ["Inner Focus", "Early Bird"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Dark grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1069,
+                    "nationalNo": 274,
+                    "slug": "nuzleaf",
+                    "name": "Nuzleaf",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "hiddenAbility": "Pickpocket",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Dark grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1070,
+                    "nationalNo": 275,
+                    "slug": "shiftry",
+                    "name": "Shiftry",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "hiddenAbility": "Pickpocket",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Rustling grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 352,
+                    "slug": "kecleon",
+                    "name": "Kecleon",
+                    "types": ["normal"],
+                    "abilities": ["Color Change"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "Dark grass"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Fishing",
+            "pokemon": [
+                {
+                    "no": 1072,
+                    "nationalNo": 60,
+                    "slug": "poliwag",
+                    "name": "Poliwag",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Floccesy Ranch",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Relic Passage",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 19",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 20",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 23",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Clay Tunnel",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1073,
+                    "nationalNo": 61,
+                    "slug": "poliwhirl",
+                    "name": "Poliwhirl",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Floccesy Ranch",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Relic Passage",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 19",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 20",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 23",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Clay Tunnel",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1074,
+                    "nationalNo": 62,
+                    "slug": "poliwrath",
+                    "name": "Poliwrath",
+                    "types": ["water", "fighting"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Relic Passage",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 23",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Clay Tunnel",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1075,
+                    "nationalNo": 90,
+                    "slug": "shellder",
+                    "name": "Shellder",
+                    "types": ["water"],
+                    "abilities": ["Shell Armor", "Skill Link"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 13",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Seaside Cave",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1076,
+                    "nationalNo": 91,
+                    "slug": "cloyster",
+                    "name": "Cloyster",
+                    "types": ["water", "ice"],
+                    "abilities": ["Shell Armor", "Skill Link"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 13",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Seaside Cave",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1077,
+                    "nationalNo": 98,
+                    "slug": "krabby",
+                    "name": "Krabby",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Virbank City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1078,
+                    "nationalNo": 99,
+                    "slug": "kingler",
+                    "name": "Kingler",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Virbank City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Hidden Grotto"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1079,
+                    "nationalNo": 116,
+                    "slug": "horsea",
+                    "name": "Horsea",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Sniper"],
+                    "hiddenAbility": "Damp",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1080,
+                    "nationalNo": 117,
+                    "slug": "seadra",
+                    "name": "Seadra",
+                    "types": ["water"],
+                    "abilities": ["Poison Point", "Sniper"],
+                    "hiddenAbility": "Damp",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1081,
+                    "nationalNo": 118,
+                    "slug": "goldeen",
+                    "name": "Goldeen",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Water Veil"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Aspertia City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Striaton City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1082,
+                    "nationalNo": 119,
+                    "slug": "seaking",
+                    "name": "Seaking",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Water Veil"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Aspertia City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 22",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Striaton City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1083,
+                    "nationalNo": 148,
+                    "slug": "dragonair",
+                    "name": "Dragonair",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Marvel Scale",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1084,
+                    "nationalNo": 170,
+                    "slug": "chinchou",
+                    "name": "Chinchou",
+                    "types": ["water", "electric"],
+                    "abilities": ["Volt Absorb", "Illuminate"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Undella Bay",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1085,
+                    "nationalNo": 171,
+                    "slug": "lanturn",
+                    "name": "Lanturn",
+                    "types": ["water", "electric"],
+                    "abilities": ["Volt Absorb", "Illuminate"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Undella Bay",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1086,
+                    "nationalNo": 186,
+                    "slug": "politoed",
+                    "name": "Politoed",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb", "Damp"],
+                    "hiddenAbility": "Drizzle",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Floccesy Ranch",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 19",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 20",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1087,
+                    "nationalNo": 211,
+                    "slug": "qwilfish",
+                    "name": "Qwilfish",
+                    "types": ["water", "poison"],
+                    "abilities": ["Poison Point", "Swift Swim"],
+                    "hiddenAbility": "Intimidate",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1088,
+                    "nationalNo": 230,
+                    "slug": "kingdra",
+                    "name": "Kingdra",
+                    "types": ["water", "dragon"],
+                    "abilities": ["Swift Swim", "Sniper"],
+                    "hiddenAbility": "Damp",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1089,
+                    "nationalNo": 318,
+                    "slug": "carvanha",
+                    "name": "Carvanha",
+                    "types": ["water", "dark"],
+                    "abilities": ["Rough Skin"],
+                    "hiddenAbility": "Speed Boost",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Village Bridge",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1090,
+                    "nationalNo": 319,
+                    "slug": "sharpedo",
+                    "name": "Sharpedo",
+                    "types": ["water", "dark"],
+                    "abilities": ["Rough Skin"],
+                    "hiddenAbility": "Speed Boost",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Village Bridge",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1091,
+                    "nationalNo": 339,
+                    "slug": "barboach",
+                    "name": "Barboach",
+                    "types": ["water", "ground"],
+                    "abilities": ["Oblivious", "Anticipation"],
+                    "hiddenAbility": "Hydration",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Icirrus City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Moor of Icirrus",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1092,
+                    "nationalNo": 340,
+                    "slug": "whiscash",
+                    "name": "Whiscash",
+                    "types": ["water", "ground"],
+                    "abilities": ["Oblivious", "Anticipation"],
+                    "hiddenAbility": "Hydration",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Icirrus City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 8",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Moor of Icirrus",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1093,
+                    "nationalNo": 349,
+                    "slug": "feebas",
+                    "name": "Feebas",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Adaptability",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 1",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1094,
+                    "nationalNo": 350,
+                    "slug": "milotic",
+                    "name": "Milotic",
+                    "types": ["water"],
+                    "abilities": ["Marvel Scale"],
+                    "hiddenAbility": "Cute Charm",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 1",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1095,
+                    "nationalNo": 366,
+                    "slug": "clamperl",
+                    "name": "Clamperl",
+                    "types": ["water"],
+                    "abilities": ["Shell Armor"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1096,
+                    "nationalNo": 367,
+                    "slug": "huntail",
+                    "name": "Huntail",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1097,
+                    "nationalNo": 368,
+                    "slug": "gorebyss",
+                    "name": "Gorebyss",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Hydration",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1098,
+                    "nationalNo": 369,
+                    "slug": "relicanth",
+                    "name": "Relicanth",
+                    "types": ["water", "rock"],
+                    "abilities": ["Swift Swim", "Rock Head"],
+                    "hiddenAbility": "Sturdy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1099,
+                    "nationalNo": 370,
+                    "slug": "luvdisc",
+                    "name": "Luvdisc",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Hydration",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 13",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Undella Town",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Humilau City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Seaside Cave",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 21",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1100,
+                    "nationalNo": 456,
+                    "slug": "finneon",
+                    "name": "Finneon",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Storm Drain"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank City",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Fishing with the Super Rod"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Fishing with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1101,
+                    "nationalNo": 457,
+                    "slug": "lumineon",
+                    "name": "Lumineon",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim", "Storm Drain"],
+                    "hiddenAbility": "Water Veil",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank City",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Virbank Complex",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Fishing in rippling water with the Super Rod"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Swarms and fossils",
+            "pokemon": [
+                {
+                    "no": 1102,
+                    "nationalNo": 22,
+                    "slug": "fearow",
+                    "name": "Fearow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye"],
+                    "hiddenAbility": "Sniper",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 15",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1103,
+                    "nationalNo": 79,
+                    "slug": "slowpoke",
+                    "name": "Slowpoke",
+                    "types": ["water", "psychic"],
+                    "abilities": ["Oblivious", "Own Tempo"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1104,
+                    "nationalNo": 83,
+                    "slug": "farfetchd",
+                    "name": "Farfetch’d",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Inner Focus"],
+                    "hiddenAbility": "Defiant",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 1",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1105,
+                    "nationalNo": 84,
+                    "slug": "doduo",
+                    "name": "Doduo",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Run Away", "Early Bird"],
+                    "hiddenAbility": "Tangled Feet",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 12",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1106,
+                    "nationalNo": 97,
+                    "slug": "hypno",
+                    "name": "Hypno",
+                    "types": ["psychic"],
+                    "abilities": ["Insomnia", "Forewarn"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1107,
+                    "nationalNo": 122,
+                    "slug": "mr-mime",
+                    "name": "Mr. Mime",
+                    "types": ["psychic"],
+                    "abilities": ["Soundproof", "Filter"],
+                    "hiddenAbility": "Technician",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 20",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1108,
+                    "nationalNo": 162,
+                    "slug": "furret",
+                    "name": "Furret",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Keen Eye"],
+                    "hiddenAbility": "Frisk",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 7",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1109,
+                    "nationalNo": 166,
+                    "slug": "ledian",
+                    "name": "Ledian",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm", "Early Bird"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 22",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1110,
+                    "nationalNo": 168,
+                    "slug": "ariados",
+                    "name": "Ariados",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Swarm", "Insomnia"],
+                    "hiddenAbility": "Sniper",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 22",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1111,
+                    "nationalNo": 177,
+                    "slug": "natu",
+                    "name": "Natu",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Synchronize", "Early Bird"],
+                    "hiddenAbility": "Magic Bounce",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 5",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1112,
+                    "nationalNo": 185,
+                    "slug": "sudowoodo",
+                    "name": "Sudowoodo",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "hiddenAbility": "Rattled",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 20",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1113,
+                    "nationalNo": 187,
+                    "slug": "hoppip",
+                    "name": "Hoppip",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 18",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1114,
+                    "nationalNo": 195,
+                    "slug": "quagsire",
+                    "name": "Quagsire",
+                    "types": ["water", "ground"],
+                    "abilities": ["Damp", "Water Absorb"],
+                    "hiddenAbility": "Unaware",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 8",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1115,
+                    "nationalNo": 204,
+                    "slug": "pineco",
+                    "name": "Pineco",
+                    "types": ["bug"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1116,
+                    "nationalNo": 277,
+                    "slug": "swellow",
+                    "name": "Swellow",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Guts"],
+                    "hiddenAbility": "Scrappy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 13",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 284,
+                    "slug": "masquerain",
+                    "name": "Masquerain",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Intimidate"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 11",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 311,
+                    "slug": "plusle",
+                    "name": "Plusle",
+                    "types": ["electric"],
+                    "abilities": ["Plus"],
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 312,
+                    "slug": "minun",
+                    "name": "Minun",
+                    "types": ["electric"],
+                    "abilities": ["Minus"],
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1120,
+                    "nationalNo": 313,
+                    "slug": "volbeat",
+                    "name": "Volbeat",
+                    "types": ["bug"],
+                    "abilities": ["Illuminate", "Swarm"],
+                    "hiddenAbility": "Prankster",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 314,
+                    "slug": "illumise",
+                    "name": "Illumise",
+                    "types": ["bug"],
+                    "abilities": ["Oblivious", "Tinted Lens"],
+                    "hiddenAbility": "Prankster",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 3",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1122,
+                    "nationalNo": 317,
+                    "slug": "swalot",
+                    "name": "Swalot",
+                    "types": ["poison"],
+                    "abilities": ["Liquid Ooze", "Sticky Hold"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 9",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1123,
+                    "nationalNo": 332,
+                    "slug": "cacturne",
+                    "name": "Cacturne",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Reversal Mountain",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1124,
+                    "nationalNo": 450,
+                    "slug": "hippowdon",
+                    "name": "Hippowdon",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Desert Resort",
+                            "how": "During a swarm"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1125,
+                    "nationalNo": 138,
+                    "slug": "omanyte",
+                    "name": "Omanyte",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Shell Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Helix Fossil with the National Dex, revived in Nacrene City"
+                        }
+                    ],
+                    "note": "A worker there gives one random fossil a day."
+                },
+                {
+                    "no": 1126,
+                    "nationalNo": 140,
+                    "slug": "kabuto",
+                    "name": "Kabuto",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Battle Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Dome Fossil with the National Dex, revived in Nacrene City"
+                        }
+                    ],
+                    "note": "A worker there gives one random fossil a day."
+                },
+                {
+                    "no": 1127,
+                    "nationalNo": 142,
+                    "slug": "aerodactyl",
+                    "name": "Aerodactyl",
+                    "types": ["rock", "flying"],
+                    "abilities": ["Rock Head", "Pressure"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Old Amber with the National Dex, revived in Nacrene City"
+                        }
+                    ],
+                    "note": "A worker there gives one random fossil a day."
+                },
+                {
+                    "no": 1128,
+                    "nationalNo": 345,
+                    "slug": "lileep",
+                    "name": "Lileep",
+                    "types": ["rock", "grass"],
+                    "abilities": ["Suction Cups"],
+                    "hiddenAbility": "Storm Drain",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Root Fossil with the National Dex, revived in Nacrene City"
+                        }
+                    ],
+                    "note": "A worker there gives one random fossil a day."
+                },
+                {
+                    "no": 1129,
+                    "nationalNo": 347,
+                    "slug": "anorith",
+                    "name": "Anorith",
+                    "types": ["rock", "bug"],
+                    "abilities": ["Battle Armor"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 25,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Claw Fossil with the National Dex, revived in Nacrene City"
+                        }
+                    ],
+                    "note": "A worker there gives one random fossil a day."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

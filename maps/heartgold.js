@@ -72,6 +72,15 @@ export default [
     },
     // Names for several places
     groups: {
+      'Any Poké Mart': [
+        'Cherrygrove City',
+        'Violet City',
+        'Azalea Town',
+        'Goldenrod City',
+        'Ecruteak City',
+        'Olivine City',
+        'Blackthorn City',
+      ],
       'Roaming Johto': [
         'Route 29',
         'Route 30',
@@ -149,6 +158,17 @@ export default [
     inside: {},
     // Names for several places
     groups: {
+      'Any Poké Mart': [
+        'Viridian City',
+        'Pewter City',
+        'Cerulean City',
+        'Vermilion City',
+        'Lavender Town',
+        'Celadon City',
+        'Fuchsia City',
+        'Saffron City',
+        'Indigo Plateau',
+      ],
       'Roaming Kanto': [
         'Route 1',
         'Route 2',

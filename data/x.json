@@ -9726,6 +9726,1388 @@
     ],
     "extraBoxes": [
         {
+            "title": "Friend Safari, first slot",
+            "pokemon": [
+                {
+                    "no": 1010,
+                    "nationalNo": 190,
+                    "slug": "aipom",
+                    "name": "Aipom",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Pickup"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Normal-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1011,
+                    "nationalNo": 506,
+                    "slug": "lillipup",
+                    "name": "Lillipup",
+                    "types": ["normal"],
+                    "abilities": ["Vital Spirit", "Pickup"],
+                    "hiddenAbility": "Run Away",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Normal-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1012,
+                    "nationalNo": 58,
+                    "slug": "growlithe",
+                    "name": "Growlithe",
+                    "types": ["fire"],
+                    "abilities": ["Intimidate", "Flash Fire"],
+                    "hiddenAbility": "Justified",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fire-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 77,
+                    "slug": "ponyta",
+                    "name": "Ponyta",
+                    "types": ["fire"],
+                    "abilities": ["Run Away", "Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fire-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 126,
+                    "slug": "magmar",
+                    "name": "Magmar",
+                    "types": ["fire"],
+                    "abilities": ["Flame Body"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fire-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 56,
+                    "slug": "mankey",
+                    "name": "Mankey",
+                    "types": ["fighting"],
+                    "abilities": ["Vital Spirit", "Anger Point"],
+                    "hiddenAbility": "Defiant",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fighting-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1016,
+                    "nationalNo": 98,
+                    "slug": "krabby",
+                    "name": "Krabby",
+                    "types": ["water"],
+                    "abilities": ["Hyper Cutter", "Shell Armor"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Water-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 114,
+                    "slug": "tangela",
+                    "name": "Tangela",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 191,
+                    "slug": "sunkern",
+                    "name": "Sunkern",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Solar Power"],
+                    "hiddenAbility": "Early Bird",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1019,
+                    "nationalNo": 268,
+                    "slug": "cascoon",
+                    "name": "Cascoon",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Poison-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1020,
+                    "nationalNo": 231,
+                    "slug": "phanpy",
+                    "name": "Phanpy",
+                    "types": ["ground"],
+                    "abilities": ["Pickup"],
+                    "hiddenAbility": "Sand Veil",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ground-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1021,
+                    "nationalNo": 96,
+                    "slug": "drowzee",
+                    "name": "Drowzee",
+                    "types": ["psychic"],
+                    "abilities": ["Insomnia", "Forewarn"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Psychic-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1022,
+                    "nationalNo": 517,
+                    "slug": "munna",
+                    "name": "Munna",
+                    "types": ["psychic"],
+                    "abilities": ["Forewarn", "Synchronize"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Psychic-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1023,
+                    "nationalNo": 46,
+                    "slug": "paras",
+                    "name": "Paras",
+                    "types": ["bug", "grass"],
+                    "abilities": ["Effect Spore", "Dry Skin"],
+                    "hiddenAbility": "Damp",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Bug-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1024,
+                    "nationalNo": 274,
+                    "slug": "nuzleaf",
+                    "name": "Nuzleaf",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "hiddenAbility": "Pickpocket",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Dark-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1025,
+                    "nationalNo": 629,
+                    "slug": "vullaby",
+                    "name": "Vullaby",
+                    "types": ["dark", "flying"],
+                    "abilities": ["Big Pecks", "Overcoat"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Dark-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1026,
+                    "nationalNo": 361,
+                    "slug": "snorunt",
+                    "name": "Snorunt",
+                    "types": ["ice"],
+                    "abilities": ["Inner Focus", "Ice Body"],
+                    "hiddenAbility": "Moody",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ice-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1027,
+                    "nationalNo": 363,
+                    "slug": "spheal",
+                    "name": "Spheal",
+                    "types": ["ice", "water"],
+                    "abilities": ["Thick Fat", "Ice Body"],
+                    "hiddenAbility": "Oblivious",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ice-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1028,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["fairy"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fairy-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                }
+            ]
+        },
+        {
+            "title": "Friend Safari, second slot",
+            "pokemon": [
+                {
+                    "no": 1029,
+                    "nationalNo": 572,
+                    "slug": "minccino",
+                    "name": "Minccino",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Technician"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Normal-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1030,
+                    "nationalNo": 636,
+                    "slug": "larvesta",
+                    "name": "Larvesta",
+                    "types": ["bug", "fire"],
+                    "abilities": ["Flame Body"],
+                    "hiddenAbility": "Swarm",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fire-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1031,
+                    "nationalNo": 541,
+                    "slug": "swadloon",
+                    "name": "Swadloon",
+                    "types": ["bug", "grass"],
+                    "abilities": ["Leaf Guard", "Chlorophyll"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1032,
+                    "nationalNo": 548,
+                    "slug": "petilil",
+                    "name": "Petilil",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Own Tempo"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1033,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck",
+                    "name": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1034,
+                    "nationalNo": 125,
+                    "slug": "electabuzz",
+                    "name": "Electabuzz",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Electric-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 49,
+                    "slug": "venomoth",
+                    "name": "Venomoth",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shield Dust", "Tinted Lens"],
+                    "hiddenAbility": "Wonder Skin",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Poison-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 323,
+                    "slug": "camerupt",
+                    "name": "Camerupt",
+                    "types": ["fire", "ground"],
+                    "abilities": ["Magma Armor", "Solid Rock"],
+                    "hiddenAbility": "Anger Point",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ground-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 520,
+                    "slug": "tranquill",
+                    "name": "Tranquill",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Big Pecks", "Super Luck"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Flying-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 267,
+                    "slug": "beautifly",
+                    "name": "Beautifly",
+                    "types": ["bug", "flying"],
+                    "abilities": ["Swarm"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Bug-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1039,
+                    "nationalNo": 332,
+                    "slug": "cacturne",
+                    "name": "Cacturne",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Dark-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 205,
+                    "slug": "forretress",
+                    "name": "Forretress",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Overcoat",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Steel-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 375,
+                    "slug": "metang",
+                    "name": "Metang",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Steel-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 600,
+                    "slug": "klang",
+                    "name": "Klang",
+                    "types": ["steel"],
+                    "abilities": ["Plus", "Minus"],
+                    "hiddenAbility": "Clear Body",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Steel-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS."
+                }
+            ]
+        },
+        {
+            "title": "Friend Safari, third slot",
+            "pokemon": [
+                {
+                    "no": 1043,
+                    "nationalNo": 113,
+                    "slug": "chansey",
+                    "name": "Chansey",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Healer",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Normal-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 38,
+                    "slug": "ninetales",
+                    "name": "Ninetales",
+                    "types": ["fire"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Drought",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fire-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 236,
+                    "slug": "tyrogue",
+                    "name": "Tyrogue",
+                    "types": ["fighting"],
+                    "abilities": ["Guts", "Steadfast"],
+                    "hiddenAbility": "Vital Spirit",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fighting-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 286,
+                    "slug": "breloom",
+                    "name": "Breloom",
+                    "types": ["grass", "fighting"],
+                    "abilities": ["Effect Spore", "Poison Heal"],
+                    "hiddenAbility": "Technician",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fighting-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1047,
+                    "nationalNo": 556,
+                    "slug": "maractus",
+                    "name": "Maractus",
+                    "types": ["grass"],
+                    "abilities": ["Water Absorb", "Chlorophyll"],
+                    "hiddenAbility": "Storm Drain",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Grass-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1048,
+                    "nationalNo": 404,
+                    "slug": "luxio",
+                    "name": "Luxio",
+                    "types": ["electric"],
+                    "abilities": ["Rivalry", "Intimidate"],
+                    "hiddenAbility": "Guts",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Electric-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1049,
+                    "nationalNo": 523,
+                    "slug": "zebstrika",
+                    "name": "Zebstrika",
+                    "types": ["electric"],
+                    "abilities": ["Lightning Rod", "Motor Drive"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Electric-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1050,
+                    "nationalNo": 596,
+                    "slug": "galvantula",
+                    "name": "Galvantula",
+                    "types": ["bug", "electric"],
+                    "abilities": ["Compound Eyes", "Unnerve"],
+                    "hiddenAbility": "Swarm",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Electric-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1051,
+                    "nationalNo": 89,
+                    "slug": "muk",
+                    "name": "Muk",
+                    "types": ["poison"],
+                    "abilities": ["Stench", "Sticky Hold"],
+                    "hiddenAbility": "Poison Touch",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Poison-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1052,
+                    "nationalNo": 423,
+                    "slug": "gastrodon",
+                    "name": "Gastrodon",
+                    "types": ["water", "ground"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ground-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1053,
+                    "nationalNo": 536,
+                    "slug": "palpitoad",
+                    "name": "Palpitoad",
+                    "types": ["water", "ground"],
+                    "abilities": ["Swift Swim", "Hydration"],
+                    "hiddenAbility": "Water Absorb",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ground-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1054,
+                    "nationalNo": 357,
+                    "slug": "tropius",
+                    "name": "Tropius",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Solar Power"],
+                    "hiddenAbility": "Harvest",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Flying-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1055,
+                    "nationalNo": 627,
+                    "slug": "rufflet",
+                    "name": "Rufflet",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Sheer Force"],
+                    "hiddenAbility": "Hustle",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Flying-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1056,
+                    "nationalNo": 178,
+                    "slug": "xatu",
+                    "name": "Xatu",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Synchronize", "Early Bird"],
+                    "hiddenAbility": "Magic Bounce",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Psychic-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1057,
+                    "nationalNo": 203,
+                    "slug": "girafarig",
+                    "name": "Girafarig",
+                    "types": ["normal", "psychic"],
+                    "abilities": ["Inner Focus", "Early Bird"],
+                    "hiddenAbility": "Sap Sipper",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Psychic-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1058,
+                    "nationalNo": 356,
+                    "slug": "dusclops",
+                    "name": "Dusclops",
+                    "types": ["ghost"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Frisk",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ghost-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1059,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ghost-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1060,
+                    "nationalNo": 87,
+                    "slug": "dewgong",
+                    "name": "Dewgong",
+                    "types": ["water", "ice"],
+                    "abilities": ["Thick Fat", "Hydration"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Ice-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1061,
+                    "nationalNo": 437,
+                    "slug": "bronzong",
+                    "name": "Bronzong",
+                    "types": ["steel", "psychic"],
+                    "abilities": ["Levitate", "Heatproof"],
+                    "hiddenAbility": "Heavy Metal",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Steel-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1062,
+                    "nationalNo": 530,
+                    "slug": "excadrill",
+                    "name": "Excadrill",
+                    "types": ["ground", "steel"],
+                    "abilities": ["Sand Rush", "Sand Force"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Steel-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                },
+                {
+                    "no": 1063,
+                    "nationalNo": 35,
+                    "slug": "clefairy",
+                    "name": "Clefairy",
+                    "types": ["fairy"],
+                    "abilities": ["Cute Charm", "Magic Guard"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Friend Safari",
+                            "how": "Fairy-type Safari, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "The type and the Pokémon of each Safari depend on the friend code of a friend on the 3DS. The third Pokémon only comes after that friend beat the game and played at the same time."
+                }
+            ]
+        },
+        {
+            "title": "Fossils",
+            "pokemon": [
+                {
+                    "no": 1064,
+                    "nationalNo": 138,
+                    "slug": "omanyte",
+                    "name": "Omanyte",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Shell Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "only",
+                    "tradeFrom": ["y"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Helix Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1065,
+                    "nationalNo": 140,
+                    "slug": "kabuto",
+                    "name": "Kabuto",
+                    "types": ["rock", "water"],
+                    "abilities": ["Swift Swim", "Battle Armor"],
+                    "hiddenAbility": "Weak Armor",
+                    "source": "only",
+                    "tradeFrom": ["y"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Dome Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1066,
+                    "nationalNo": 345,
+                    "slug": "lileep",
+                    "name": "Lileep",
+                    "types": ["rock", "grass"],
+                    "abilities": ["Suction Cups"],
+                    "hiddenAbility": "Storm Drain",
+                    "source": "only",
+                    "tradeFrom": ["x"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Root Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1067,
+                    "nationalNo": 347,
+                    "slug": "anorith",
+                    "name": "Anorith",
+                    "types": ["rock", "bug"],
+                    "abilities": ["Battle Armor"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "only",
+                    "tradeFrom": ["x"],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Claw Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1068,
+                    "nationalNo": 408,
+                    "slug": "cranidos",
+                    "name": "Cranidos",
+                    "types": ["rock"],
+                    "abilities": ["Mold Breaker"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Skull Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1069,
+                    "nationalNo": 410,
+                    "slug": "shieldon",
+                    "name": "Shieldon",
+                    "types": ["rock", "steel"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Soundproof",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Armor Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1070,
+                    "nationalNo": 564,
+                    "slug": "tirtouga",
+                    "name": "Tirtouga",
+                    "types": ["water", "rock"],
+                    "abilities": ["Solid Rock", "Sturdy"],
+                    "hiddenAbility": "Swift Swim",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Cover Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1071,
+                    "nationalNo": 566,
+                    "slug": "archen",
+                    "name": "Archen",
+                    "types": ["rock", "flying"],
+                    "abilities": ["Defeatist"],
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "fossil",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Glittering Cave",
+                            "how": "Plume Fossil from Rock Smash after the Hall of Fame, revived in Ambrette Town"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

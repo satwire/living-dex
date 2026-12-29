@@ -14,14 +14,17 @@ const PAGES = {
   'Berry Fields': 'Berry fields',
   'Contest Halls': 'Contest Hall',
   'Honey trees': 'Honey Tree',
+  'Hidden Grottoes': 'Hidden Grotto',
   Hotels: 'Hotel',
   // Cosmog is there in Ultra Sun
   'Lake of the Sunne or Moone': 'Lake of the Sunne',
   'Magma Hideout': 'Magma Hideout (Jagged Pass)',
+  'Mirage spots': 'Mirage spot',
   'Power Plant': 'Kanto Power Plant',
   'Safari Zone extension': 'Safari Zone',
   'Sky near Dewford Town': 'Soaring in the sky',
   'Sky near Fortree City': 'Soaring in the sky',
+  'Sky over Hoenn': 'Soaring in the sky',
   'Thrifty Megamart Abandoned Site': 'Thrifty Megamart (Abandoned Site)',
 };
 // Unova has two of them
@@ -46,6 +49,9 @@ export function pageOf(where, game, maps) {
   // Route 27 is on two maps and belongs to Kanto
   const region = maps.findLast((map) => map.places[where])?.region;
   if (/^Route \d+$/.test(where)) return `${region} ${where}`;
+  // Each of the 32 has a page like "Mirage Cave (south of Route 107)"
+  const spot = where.match(/^(Mirage \w+) ((?:north|east|south|west).+)$/);
+  if (spot) return `${spot[1]} (${spot[2]})`;
   const page = PAGES[where] ?? where;
   return SHARED.includes(page) ? `${page} (${region})` : page;
 }

@@ -6857,6 +6857,155 @@
     ],
     "extraBoxes": [
         {
+            "title": "Pikachu in a cap",
+            "pokemon": [
+                {
+                    "no": 1039,
+                    "nationalNo": 25,
+                    "slug": "pikachu-original-cap",
+                    "name": "Pikachu (Original Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 25,
+                    "slug": "pikachu-hoenn-cap",
+                    "name": "Pikachu (Hoenn Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 6,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 25,
+                    "slug": "pikachu-sinnoh-cap",
+                    "name": "Pikachu (Sinnoh Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 9,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 25,
+                    "slug": "pikachu-unova-cap",
+                    "name": "Pikachu (Unova Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 13,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 25,
+                    "slug": "pikachu-kalos-cap",
+                    "name": "Pikachu (Kalos Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 17,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 25,
+                    "slug": "pikachu-alola-cap",
+                    "name": "Pikachu (Alola Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 19,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {

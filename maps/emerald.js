@@ -94,6 +94,7 @@ export default [
     },
     // Names for several places
     groups: {
+      'Artisan Cave': ['Battle Frontier'],
       'Terra Cave': ['Route 114', 'Route 115', 'Route 116', 'Route 118'],
       'Marine Cave': ['Route 105', 'Route 125', 'Route 127', 'Route 129'],
       'Roaming Hoenn': [
