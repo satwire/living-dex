@@ -1,4 +1,4 @@
-import { dreamWorld, promotion, wild } from './entries.js';
+import { dreamWorld, look, promotion, seasons, wild } from './entries.js';
 
 const starter = {
   locations: [{ where: 'Aspertia City', how: 'Starter from Bianca' }],
@@ -50,6 +50,7 @@ const SPECIAL = {
   carracosta: { source: 'pick' },
   archen: fossil('Plume'),
   archeops: { source: 'pick' },
+  jellicent: { days: 'On Mondays (Black 2 only)' },
   zorua: {
     locations: [
       { where: 'Driftveil City', how: "N's Zorua, a gift from Rood" },
@@ -187,6 +188,15 @@ const radar = (no, species, how) => ({
   note: 'Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.',
 });
 
+/** One of the three from the sky as it is in Pokémon Dream Radar. */
+const therian = (no, species, how) =>
+  look(no, species, 'therian', 'Therian Forme', {
+    source: 'dream-radar',
+    where: 'Pokémon Dream Radar',
+    how,
+    note: 'The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it.',
+  });
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -209,6 +219,31 @@ const EXTRA_BOXES = [
       revived(1127, 'aerodactyl', 'Old Amber'),
       revived(1128, 'lileep', 'Root Fossil'),
       revived(1129, 'anorith', 'Claw Fossil'),
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      look(1201, 'unfezant', 'female', 'Female', {
+        evolution: 'Evolve a female Tranquill at level 32',
+      }),
+      look(1202, 'basculin', 'blue-striped', 'Blue-Striped Form'),
+      ...seasons(1203),
+      look(1209, 'frillish', 'female', 'Female'),
+      look(1210, 'jellicent', 'female', 'Female', {
+        days: 'On Thursdays (White 2 only)',
+        evolution: 'Evolve a female Frillish at level 40',
+      }),
+      therian(1211, 'tornadus', 'After collecting 400 Dream Orbs'),
+      therian(1212, 'thundurus', 'After catching Tornadus'),
+      therian(1213, 'landorus', 'After catching Thundurus'),
+      look(1214, 'keldeo', 'resolute', 'Resolute Form', {
+        event: true,
+        kind: 'change',
+        where: 'Floccesy Town',
+        how: 'Let Keldeo learn Secret Sword at the rock in the Pledge Grove',
+        note: 'Keldeo itself needed a Nintendo event in 2012 and 2013.',
+      }),
     ],
   },
   { title: 'Dream World 1', entries: dreamWorld(1130, DREAM_1) },

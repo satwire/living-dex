@@ -17,8 +17,14 @@ const ORDER = [
   'sun',
   'ultra-sun',
 ];
-// Pokémon that games only have in a box for something else
-const PLACES = {
+// Boxes with other looks that do not count for the National Dex
+const FORM_BOXES = /^(Other forms|Vivillon)$/;
+export const isFormBox = ({ title }) => FORM_BOXES.test(title);
+// What the National Dex does not take from the games
+const CHANGES = {
+  deoxys: {
+    note: 'Only Ruby and Sapphire have its Normal Forme in Gen 3, so any Forme counts here.',
+  },
   phione: {
     source: 'platinum',
     locations: [{ where: 'Day Care', how: 'Breed Manaphy with Ditto' }],
@@ -31,6 +37,8 @@ const generationOf = (nationalNo) =>
   GENERATIONS.findIndex((last) => nationalNo <= last) + 1;
 /** Pokémon of a game with the ID of the game. */
 const withGame = ({ game }, list) => list.map((p) => ({ game, p }));
+const isDeoxys = (p) => p.nationalNo === 386;
+const isVivillon = (p) => p.nationalNo === 666;
 /** Numbers in each game that fill a slot. */
 const fromOf = (slots) => {
   const from = {};
@@ -39,7 +47,7 @@ const fromOf = (slots) => {
 };
 
 /** Bank with the National Dex and the special boxes of the games. */
-export function makeBank(dexes, species) {
+export function makeBank(dexes, species, looks) {
   /** Slots in the extra boxes with some titles. */
   const inBoxes = (titles) =>
     dexes.flatMap((dex) =>
@@ -48,6 +56,14 @@ export function makeBank(dexes, species) {
         dex.extraBoxes
           .filter((box) => titles.test(box.title))
           .flatMap((box) => box.pokemon),
+      ),
+    );
+  /** Slots in the dexes for a look. */
+  const inDexes = (test) =>
+    dexes.flatMap((dex) =>
+      withGame(
+        dex,
+        dex.pokemon.filter((p) => test.test(p.slug)),
       ),
     );
   /** Slot in Bank for the same Pokémon in one or more games. */
@@ -73,7 +89,9 @@ export function makeBank(dexes, species) {
   const boxesOf = (title, titles) => {
     const boxes = [];
     for (const dex of dexes) {
-      const slots = inBoxes(titles).filter(({ game }) => game === dex.game);
+      const slots = inBoxes(titles).filter(
+        ({ game, p }) => game === dex.game && !isDeoxys(p),
+      );
       if (!slots.length) continue;
       if (!boxes.length || boxes.at(-1).slots.length + slots.length > BOX)
         boxes.push({ names: [], slots: [] });
@@ -96,7 +114,7 @@ export function makeBank(dexes, species) {
       .flatMap((dex) =>
         withGame(
           dex,
-          [dex, ...dex.extraBoxes]
+          [dex, ...dex.extraBoxes.filter((box) => !isFormBox(box))]
             .flatMap((box) => box.pokemon)
             .filter((p) => p.nationalNo === no),
         ),
@@ -115,16 +133,26 @@ export function makeBank(dexes, species) {
       tradeEvolution,
       locations,
       note,
-      ...PLACES[now.slug],
+      ...CHANGES[now.slug],
     };
   });
 
-  const alolan = dexes.flatMap((dex) =>
-    withGame(
-      dex,
-      dex.pokemon.filter((p) => p.slug.endsWith('-alola')),
-    ),
-  );
+  // Deoxys has one look in each game of Gen 3
+  const deoxys = [
+    ...inBoxes(/^Event-exclusive$/).filter(({ p }) => isDeoxys(p)),
+    ...inDexes(/^deoxys-/),
+  ];
+  const forms = [
+    ...onePerLook(deoxys, (p) => ({
+      name: `Deoxys (${p.slug[7].toUpperCase()}${p.slug.slice(8)} Forme)`,
+      species: p.species ?? p.name,
+      kind: 'static',
+      level: 30,
+      number: undefined,
+      part: undefined,
+    })),
+    ...onePerLook(inBoxes(FORM_BOXES), (p) => looks.get(p.slug)),
+  ].sort((a, b) => a.nationalNo - b.nationalNo);
   const extraBoxes = [
     {
       title: 'Unown',
@@ -138,8 +166,22 @@ export function makeBank(dexes, species) {
       ),
     },
     {
+      title: 'Other forms, Hoenn to Unova',
+      pokemon: forms.filter((p) => generationOf(p.nationalNo) < 6),
+    },
+    {
+      title: 'Vivillon',
+      pokemon: forms.filter(isVivillon),
+    },
+    {
+      title: 'Other forms, Kalos to Alola',
+      pokemon: forms.filter(
+        (p) => generationOf(p.nationalNo) > 5 && !isVivillon(p),
+      ),
+    },
+    {
       title: 'Alolan forms',
-      pokemon: onePerLook(alolan, (p) => ({
+      pokemon: onePerLook(inDexes(/-alola$/), (p) => ({
         name: `Alolan ${p.name}`,
         species: p.name,
         kind: 'form',

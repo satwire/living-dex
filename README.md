@@ -26,9 +26,9 @@ This is a local living dex tracker. It has 12 pages, from Yellow to Ultra Sun an
 | `/sun`        |             <img src="public/sprites/icons/sun.png" width="32" alt="Sun and Moon icon">             | Alola  | 302     | Sun and Moon                                          |
 | `/ultra-sun`  |    <img src="public/sprites/icons/ultra-sun.png" width="32" alt="Ultra Sun and Ultra Moon icon">    | Alola  | 403     | Ultra Sun and Ultra Moon                              |
 
-In-game trades, special encounters, event Pokémon, the forms of Unown, the special Pikachu, and the other Pokémon that a game has outside its dex have their own boxes after the dex, shown with **Extras**.
+In-game trades, special encounters, event Pokémon, the forms of Unown, other forms such as the patterns of Vivillon, the special Pikachu, and the other Pokémon that a game has outside its dex have their own boxes after the dex, shown with **Extras**.
 
-Click the LivingDex logo above the games to open Bank at `/bank`. It has the National Dex up to Gen 7, and a Pokémon that is caught in a game of its own generation is already marked there. Others can be marked by hand. Its extra boxes have the forms of Unown, the Alolan forms, the special Pikachu, the in-game trades, the in-game events, and the event Pokémon of all games.
+Click the LivingDex logo above the games to open Bank at `/bank`. It has the National Dex up to Gen 7, and a Pokémon that is caught in a game of its own generation is already marked there. Others can be marked by hand. Its extra boxes have the forms of Unown, Vivillon, and other Pokémon, the Alolan forms, the special Pikachu, the in-game trades, the in-game events, and the event Pokémon of all games.
 
 ## Usage
 

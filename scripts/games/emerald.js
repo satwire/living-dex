@@ -138,10 +138,12 @@ const SPECIAL = {
     note: 'In Europe and Australia it came from Pokémon Channel instead.',
   },
   deoxys: {
+    look: 'deoxys-speed',
     source: 'event',
     locations: [
       { where: 'Birth Island', how: 'Requires the Aurora Ticket (only one)' },
     ],
+    note: 'Every Deoxys has its Speed Forme in Emerald.',
   },
 };
 

@@ -1,4 +1,4 @@
-import { LETTERS, unown, wild } from './entries.js';
+import { cloaks, LETTERS, look, unown, wild } from './entries.js';
 
 const choice = (where, how) => ({
   locations: [{ where, how }],
@@ -309,6 +309,10 @@ const EXTRA_BOXES = [
         how: hall(letter),
       }),
     ),
+  },
+  {
+    title: 'Other forms',
+    entries: [...cloaks(1169), look(1171, 'hippopotas', 'female', 'Female')],
   },
   {
     title: 'In-game trades',

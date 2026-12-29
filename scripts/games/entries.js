@@ -59,3 +59,49 @@ export const colosseumCelebi = (no) => ({
   how: 'Sends one to a Japanese game in the Hall of Fame, after purifying all 48 Shadow Pokémon in Pokémon Colosseum',
   note: 'The disc came with early orders of Pokémon Colosseum in Japan. The American one only has Jirachi for Ruby and Sapphire.',
 });
+
+const CLOAK =
+  'Burmy changes its cloak after every battle that it takes part in.';
+/** Another look of a Pokémon with its name in brackets. */
+export const look = (no, species, form, label, more) => ({
+  no,
+  species,
+  sprite: `${species}-${form}`,
+  label,
+  kind: 'wild',
+  ...more,
+});
+/** Look that only comes by evolving another one. */
+export const evolved = (no, species, form, label, evolution, note) =>
+  look(no, species, form, label, { kind: 'evolution', evolution, note });
+/** Burmy in the two cloaks that it does not have in the grass. */
+export const cloaks = (first) => [
+  look(first, 'burmy', 'sandy', 'Sandy Cloak', {
+    kind: 'change',
+    evolution: 'Battle with a Burmy in a cave or on a beach',
+    note: CLOAK,
+  }),
+  look(first + 1, 'burmy', 'trash', 'Trash Cloak', {
+    kind: 'change',
+    evolution: 'Battle with a Burmy in a building',
+    note: CLOAK,
+  }),
+];
+
+/** Deerling and Sawsbuck in the seasons other than spring. */
+export const seasons = (first) =>
+  ['deerling', 'sawsbuck'].flatMap((species, i) =>
+    ['summer', 'autumn', 'winter'].map((season, j) =>
+      look(
+        first + 3 * i + j,
+        species,
+        season,
+        `${season[0].toUpperCase()}${season.slice(1)} Form`,
+        {
+          when: `in ${season}`,
+          evolution: i ? 'Evolve Deerling at level 34' : undefined,
+          note: `The season changes every month, from spring in January to winter in April, and then starts over. ${i ? 'Sawsbuck' : 'Deerling'} changes along until it moves to a newer game.`,
+        },
+      ),
+    ),
+  );

@@ -26,12 +26,15 @@ const slugs = new Set(
     .map((p) => p.slug),
 );
 /** File of a sprite and its place in PokéSprite. */
-const spriteFile = (slug) => [
-  `gen7/${slug}.png`,
-  slug.endsWith('-shiny')
-    ? `pokemon-gen7x/shiny/${slug.replace('-shiny', '')}.png`
-    : `pokemon-gen7x/regular/${slug}.png`,
-];
+const spriteFile = (slug) => {
+  // Shiny and female ones have a folder of their own
+  const [, name, look] = slug.match(/^(.+)-(shiny|female)$/) ?? [];
+  const folder = { shiny: 'shiny', female: 'regular/female' }[look];
+  return [
+    `gen7/${slug}.png`,
+    `pokemon-gen7x/${folder ?? 'regular'}/${name ?? slug}.png`,
+  ];
+};
 const queue = [
   ['cherish-ball.png', 'items/ball/cherish.png'],
   ...[...slugs].map(spriteFile),

@@ -8295,6 +8295,369 @@
             ]
         },
         {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1304,
+                    "nationalNo": 521,
+                    "slug": "unfezant-female",
+                    "name": "Unfezant (Female)",
+                    "species": "Unfezant",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Big Pecks", "Super Luck"],
+                    "hiddenAbility": "Rivalry",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Tranquill at level 32",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Rustling grass"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "Rustling grass except in winter"
+                        },
+                        {
+                            "where": "Route 12",
+                            "how": "Rustling grass"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1305,
+                    "nationalNo": 550,
+                    "slug": "basculin-blue-striped",
+                    "name": "Basculin (Blue-Striped Form)",
+                    "species": "Basculin",
+                    "types": ["water"],
+                    "abilities": ["Rock Head", "Adaptability"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Striaton City",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Pinwheel Forest",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 1",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 3",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Wellspring Cave",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Lostlorn Forest",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Abundant Shrine",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Victory Road",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Village Bridge",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Challenger's Cave",
+                            "how": "Surfing in rippling water (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Giant Chasm",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 11",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        },
+                        {
+                            "where": "Route 14",
+                            "how": "Fishing in rippling water with the Super Rod (Black), Surfing (White)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1306,
+                    "nationalNo": 585,
+                    "slug": "deerling-summer",
+                    "name": "Deerling (Summer Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In summer"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In summer"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1307,
+                    "nationalNo": 585,
+                    "slug": "deerling-autumn",
+                    "name": "Deerling (Autumn Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In autumn"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In autumn"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1308,
+                    "nationalNo": 585,
+                    "slug": "deerling-winter",
+                    "name": "Deerling (Winter Form)",
+                    "species": "Deerling",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "In winter"
+                        },
+                        {
+                            "where": "Route 6",
+                            "how": "In winter"
+                        },
+                        {
+                            "where": "Route 7",
+                            "how": "In winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Deerling changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1309,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-summer",
+                    "name": "Sawsbuck (Summer Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in summer"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1310,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-autumn",
+                    "name": "Sawsbuck (Autumn Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in autumn"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1311,
+                    "nationalNo": 586,
+                    "slug": "sawsbuck-winter",
+                    "name": "Sawsbuck (Winter Form)",
+                    "species": "Sawsbuck",
+                    "types": ["normal", "grass"],
+                    "abilities": ["Chlorophyll", "Sap Sipper"],
+                    "hiddenAbility": "Serene Grace",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Deerling at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dragonspiral Tower",
+                            "how": "Dark grass in winter"
+                        }
+                    ],
+                    "note": "The season changes every month, from spring in January to winter in April, and then starts over. Sawsbuck changes along until it moves to a newer game."
+                },
+                {
+                    "no": 1312,
+                    "nationalNo": 592,
+                    "slug": "frillish-female",
+                    "name": "Frillish (Female)",
+                    "species": "Frillish",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1313,
+                    "nationalNo": 593,
+                    "slug": "jellicent-female",
+                    "name": "Jellicent (Female)",
+                    "species": "Jellicent",
+                    "types": ["water", "ghost"],
+                    "abilities": ["Water Absorb", "Cursed Body"],
+                    "hiddenAbility": "Damp",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Frillish at level 40",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "P2 Laboratory",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 4",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 18",
+                            "how": "Surfing in rippling water"
+                        },
+                        {
+                            "where": "Route 17",
+                            "how": "Surfing in rippling water"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "Dream World 1",
             "pokemon": [
                 {

@@ -1,3 +1,5 @@
+import { evolved, look } from './entries.js';
+
 const choice = (where, how) => ({
   locations: [{ where, how }],
   note: 'Each game gives one of the three. The third takes another save, then breed.',
@@ -67,6 +69,11 @@ const SPECIAL = {
   moltres: bird('Froakie'),
   snorlax: {
     locations: [{ where: 'Route 7', how: 'Asleep, requires the Poké Flute' }],
+  },
+  // The other colors have their own box
+  flabebe: { locations: [{ where: 'Route 4', how: 'Red flowers' }] },
+  vivillon: {
+    note: 'This is the Meadow Pattern, from a 3DS set to most of France or northern Italy.',
   },
   munchlax: incense('Snorlax', 'Full'),
   wynaut: incense('Wobbuffet', 'Lax'),
@@ -161,6 +168,79 @@ const revived = (no, species, name, only) => ({
   where: 'Glittering Cave',
   how: `${name} from Rock Smash after the Hall of Fame, revived in Ambrette Town`,
 });
+// Where a 3DS has to be set to for each pattern
+const PATTERNS = {
+  'icy-snow': 'northern Canada, Finland, or the far north of Russia',
+  polar: 'Alaska, most of Canada, or the northeastern United States',
+  tundra: 'Iceland, Norway, or Hokkaido',
+  continental: 'Germany, Poland, South Korea, or central China',
+  garden: 'the United Kingdom, Ireland, or New Zealand',
+  elegant: 'most of Japan',
+  modern: 'the central or southeastern United States',
+  marine: 'Spain, Portugal, southern Italy, or Chile',
+  archipelago: 'Puerto Rico, Haiti, or the Dominican Republic',
+  'high-plains': 'the western United States or northern Mexico',
+  sandstorm: 'Saudi Arabia or the United Arab Emirates',
+  river: 'most of Australia or South Africa',
+  monsoon: 'India, Hong Kong, Taiwan, or Okinawa',
+  savanna: 'most of Brazil, Bolivia, Paraguay, or Uruguay',
+  sun: 'southern Mexico, Guatemala, or Honduras',
+  ocean: 'Hawaii or Réunion',
+  jungle: 'Malaysia, Singapore, Colombia, or Costa Rica',
+};
+/** Words with capitals like "High Plains". */
+const words = (slug) =>
+  slug
+    .split('-')
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join(' ');
+/** Vivillon in a pattern that Nintendo gave out. */
+const given = (no, form, name, how) =>
+  look(no, 'vivillon', form, `${name} Pattern`, {
+    event: true,
+    kind: 'gift',
+    level: 12,
+    where: 'Nintendo events in 2014',
+    how,
+  });
+/** Flabébé and what it evolves into with flowers of each color. */
+const flowers = (first) => {
+  const at = (color) =>
+    ({
+      yellow: [
+        { where: 'Route 4', how: 'Yellow flowers' },
+        { where: 'Route 7', how: 'Yellow flowers' },
+      ],
+      blue: [{ where: 'Route 7', how: 'Purple flowers' }],
+    })[color] ?? [
+      { where: 'Route 4', how: 'Red or yellow flowers' },
+      { where: 'Route 7', how: 'Yellow or purple flowers' },
+    ];
+  const colors = ['yellow', 'orange', 'blue', 'white'];
+  return [
+    ...colors.map((color) => ['flabebe', color, { locations: at(color) }]),
+    ...colors.map((color) => [
+      'floette',
+      color,
+      {
+        kind: 'evolution',
+        evolution: `Evolve Flabébé (${words(color)} Flower) at level 19`,
+      },
+    ]),
+    ...colors.map((color) => [
+      'florges',
+      color,
+      {
+        kind: 'evolution',
+        evolution: `Evolve Floette (${words(color)} Flower) with a Shiny Stone`,
+      },
+    ]),
+  ].map(([species, color, more], i) =>
+    look(first + i, species, color, `${words(color)} Flower`, more),
+  );
+};
+const SIZES = ['small', 'large', 'super'];
+
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
   {
@@ -190,6 +270,63 @@ const EXTRA_BOXES = [
       revived(1069, 'shieldon', 'Armor Fossil'),
       revived(1070, 'tirtouga', 'Cover Fossil'),
       revived(1071, 'archen', 'Plume Fossil'),
+    ],
+  },
+  {
+    title: 'Vivillon',
+    entries: [
+      ...Object.entries(PATTERNS).map(([form, region], i) =>
+        look(1072 + i, 'vivillon', form, `${words(form)} Pattern`, {
+          source: 'region',
+          kind: 'evolution',
+          evolution: 'Evolve Spewpa at level 12',
+          note: `Only from a 3DS set to ${region} at the start of the game. A traded Scatterbug or Spewpa keeps its pattern.`,
+        }),
+      ),
+      given(
+        1089,
+        'fancy',
+        'Fancy',
+        'Given out online in July, after 100 million trades on the GTS',
+      ),
+      given(
+        1090,
+        'poke-ball',
+        'Poké Ball',
+        'Given out in Pokémon Centers and online from June to September',
+      ),
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      ...flowers(1091),
+      evolved(
+        1103,
+        'pyroar',
+        'female',
+        'Female',
+        'Evolve a female Litleo at level 35',
+      ),
+      evolved(
+        1104,
+        'meowstic',
+        'female',
+        'Female',
+        'Evolve a female Espurr at level 25',
+      ),
+      ...SIZES.map((size, i) =>
+        look(1105 + i, 'pumpkaboo', size, `${words(size)} Size`),
+      ),
+      ...SIZES.map((size, i) =>
+        evolved(
+          1108 + i,
+          'gourgeist',
+          size,
+          `${words(size)} Size`,
+          `Evolve Pumpkaboo (${words(size)} Size) by trading it`,
+        ),
+      ),
     ],
   },
   {

@@ -1,4 +1,5 @@
-import sun, { cap, islandScan } from './sun.js';
+import { evolved } from './entries.js';
+import sun, { alolaForms, cap, eastSea, islandScan } from './sun.js';
 
 const [US, UM] = ['ultra-sun', 'ultra-moon'];
 const starter = {
@@ -51,10 +52,12 @@ const SPECIAL = {
     ],
   },
   lycanroc: {
-    evolution:
-      'Evolve Rockruff at level 25 during the day in Ultra Sun or at night in Ultra Moon',
+    how: 'During the day',
+    evolution: 'Evolve Rockruff at level 25 during the day in Ultra Sun',
   },
+  gastrodon: eastSea('gastrodon'),
   shellos: {
+    ...eastSea('shellos'),
     locations: [{ where: 'Pokémon Nursery', how: 'Breed Gastrodon' }],
   },
   pikachu: {
@@ -266,6 +269,28 @@ const wormholes = (first, colours) => ({
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  {
+    title: 'Other forms',
+    entries: [
+      ...alolaForms(
+        1116,
+        'Ultra Moon',
+        63,
+        'Gift from Dexio, after catching the one in Resolution Cave',
+      ),
+      {
+        ...evolved(
+          1121,
+          'lycanroc',
+          'dusk',
+          'Dusk Form',
+          'Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.',
+          'Nintendo gave out this Rockruff online from November 2017 to January 2018.',
+        ),
+        event: true,
+      },
+    ],
+  },
   {
     title: 'Pikachu in a cap',
     entries: [

@@ -4695,7 +4695,7 @@
         {
             "no": 202,
             "nationalNo": 386,
-            "slug": "deoxys",
+            "slug": "deoxys-speed",
             "name": "Deoxys",
             "types": ["psychic"],
             "abilities": ["Pressure"],
@@ -4709,7 +4709,7 @@
                     "how": "Requires the Aurora Ticket (only one)"
                 }
             ],
-            "note": null
+            "note": "Every Deoxys has its Speed Forme in Emerald."
         }
     ],
     "extraBoxes": [

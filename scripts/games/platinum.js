@@ -1,10 +1,14 @@
-import { LETTERS, unown, wild } from './entries.js';
+import { cloaks, evolved, LETTERS, look, unown, wild } from './entries.js';
 
 const STARTER_NOTE =
   'Choose one starter in Platinum. Trade for the other two from Diamond or Pearl, then breed.';
 const honey = (how = 'Slather honey, then check back after 6 hours') => [
   { where: 'Honey trees', how },
 ];
+// Shellos and Gastrodon look different on each side of Sinnoh
+const WEST_SEA =
+  /^(Route (205|218)|Valley Windworks|Canalave City|Fuego Ironworks)$/;
+const EAST_SEA = /^(Route (212|213|224)|Pastoria City)$/;
 
 const SPECIAL = {
   turtwig: {
@@ -120,6 +124,8 @@ const SPECIAL = {
       { where: 'Old Chateau', how: 'Inside the TV at night (only one)' },
     ],
   },
+  shellos: { places: WEST_SEA },
+  gastrodon: { places: WEST_SEA },
   unown: { locations: [{ where: 'Solaceon Ruins', how: 'Any letter counts' }] },
   elekid: {
     locations: [{ where: 'Day Care', how: 'Breed Electabuzz or Electivire' }],
@@ -197,6 +203,17 @@ const ranch = (no, species, level, how) => ({
   note: 'Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.',
 });
 
+/** Rotom inside an appliance. */
+const appliance = (no, form, name) =>
+  look(no, 'rotom', form, null, {
+    name: `${form[0].toUpperCase()}${form.slice(1)} Rotom`,
+    event: true,
+    kind: 'change',
+    where: 'Eterna City',
+    how: `Inside the ${name} in the Team Galactic Eterna Building, requires the Secret Key`,
+    note: 'Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto.',
+  });
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
   // The order must stay because the numbers count up
@@ -221,6 +238,40 @@ const EXTRA_BOXES = [
     entries: LETTERS.map((letter, i) =>
       unown(1176 + i, letter, { where: 'Solaceon Ruins', how: room(letter) }),
     ),
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      ...cloaks(1207),
+      evolved(
+        1209,
+        'wormadam',
+        'sandy',
+        'Sandy Cloak',
+        'Evolve a female Burmy (Sandy Cloak) at level 20',
+      ),
+      evolved(
+        1210,
+        'wormadam',
+        'trash',
+        'Trash Cloak',
+        'Evolve a female Burmy (Trash Cloak) at level 20',
+      ),
+      look(1211, 'shellos', 'east', 'East Sea', { places: EAST_SEA }),
+      look(1212, 'gastrodon', 'east', 'East Sea', {
+        places: EAST_SEA,
+        evolution: 'Evolve Shellos (East Sea) at level 30',
+      }),
+      look(1213, 'hippopotas', 'female', 'Female'),
+      look(1214, 'hippowdon', 'female', 'Female', {
+        evolution: 'Evolve a female Hippopotas at level 34',
+      }),
+      appliance(1215, 'heat', 'microwave oven'),
+      appliance(1216, 'wash', 'washing machine'),
+      appliance(1217, 'frost', 'refrigerator'),
+      appliance(1218, 'fan', 'fan'),
+      appliance(1219, 'mow', 'lawn mower'),
+    ],
   },
   {
     title: 'My Pokémon Ranch',

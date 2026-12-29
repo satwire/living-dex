@@ -1,5 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { LAST, makeBank } from './games/bank.js';
+import { LAST, isFormBox, makeBank } from './games/bank.js';
 import black from './games/black.js';
 import black2 from './games/black-2.js';
 import crystal from './games/crystal.js';
@@ -554,7 +554,8 @@ function wildLocations(
 const capital = (text) => text && text[0].toUpperCase() + text.slice(1);
 
 /** Way to get it without the word for walking and with "only one" for legendaries. */
-function tidy(how, species) {
+function tidy(how, species, days) {
+  if (how === 'Static encounter' && days) return days;
   const [, still] = how.match(/^Static encounter,? ?(.*)$/) ?? [];
   if (still !== undefined && species.is_legendary)
     return still ? `${capital(still)} (only one)` : 'Only one';
@@ -697,13 +698,14 @@ async function build(config) {
             r.encounters,
             source === 'trade' ? tradeFrom[0] : game,
             config,
-          ));
+          )
+      ).filter(({ where }) => !special.places || special.places.test(where));
     return {
       no: r.no,
       number: r.number === r.no ? undefined : r.number,
       part: r.part,
       nationalNo: r.species.id,
-      slug: r.slug,
+      slug: special.look ?? r.slug,
       name: names.get(slug),
       types: typesIn(generation, r.pokemon),
       abilities: abilitiesIn(generation, r.pokemon),
@@ -715,7 +717,11 @@ async function build(config) {
       // Places in the partner's game for trades
       locations: locations.map(({ where, how }) => ({
         where,
-        how: tidy(special.how ?? config.reword?.(how, r) ?? how, r.species),
+        how: tidy(
+          special.how ?? config.reword?.(how, r) ?? how,
+          r.species,
+          special.days,
+        ),
       })),
       note: special.note ?? null,
     };
@@ -851,15 +857,25 @@ function romanGen(name) {
   ];
 }
 
+/** Name in PokeAPI of a form or the number of a species if it only looks different. */
+const formOf = (species, slug) =>
+  species.varieties.some((v) => v.pokemon.name === slug) ? slug : species.id;
+
+/** What a Pokémon is like in Gen 7. */
+const inGen7 = (pokemon) => ({
+  types: typesIn(7, pokemon),
+  abilities: abilitiesIn(7, pokemon),
+  hiddenAbility: hiddenAbilityIn(7, pokemon),
+});
+
 /** Entry of an extra box. */
 async function buildEncounter(e, config) {
   const { game, generation, versions } = config;
   const species = await get(`pokemon-species/${e.species}`);
-  const pokemon = await get(`pokemon/${e.form ?? species.id}`);
+  const pokemon = await get(`pokemon/${e.form ?? formOf(species, e.sprite)}`);
   // Places from PokeAPI unless the entry has its own
-  const encounters = e.where
-    ? []
-    : await encountersOf(species, species.id, config);
+  const own = e.locations ?? (e.where && [{ where: e.where, how: e.how }]);
+  const encounters = own ? [] : await encountersOf(species, pokemon.id, config);
   const found = (versions ?? [game]).filter(
     (v) => wildLocations(encounters, v, config).length,
   );
@@ -867,12 +883,21 @@ async function buildEncounter(e, config) {
   const places = versions
     ? pairLocations(encounters, config, Boolean(only))
     : wildLocations(encounters, game, config);
-  const locations = e.where
-    ? [{ where: e.where, how: e.how }]
-    : places.map(({ where, how }) => ({ where, how: tidy(how, species) }));
-  if (!locations.length) throw new Error(`${e.species} has no place`);
+  const locations =
+    own ??
+    places
+      .filter(({ where }) => !e.places || e.places.test(where))
+      .map(({ where, how }) => ({
+        where,
+        how: capital(
+          [tidy(how, species, e.days), e.when].filter(Boolean).join(' '),
+        ),
+      }));
+  if (!locations.length && !e.evolution)
+    throw new Error(`${e.species} has no place`);
   const plain = englishName(species);
-  const name = e.name ?? [plain, e.letter].filter(Boolean).join(' ');
+  const label = e.letter ?? (e.label && `(${e.label})`);
+  const name = e.name ?? [plain, label].filter(Boolean).join(' ');
   return {
     no: e.no,
     nationalNo: species.id,
@@ -888,7 +913,7 @@ async function buildEncounter(e, config) {
     tradeFrom: only ? [only] : [],
     kind: e.kind ?? 'static',
     level: e.level ?? null,
-    evolution: null,
+    evolution: e.evolution ?? null,
     tradeEvolution: false,
     locations,
     note: e.note ?? null,
@@ -926,10 +951,20 @@ const species = await mapLimit(
     return {
       slug: species.name,
       name: englishName(species),
-      types: typesIn(7, pokemon),
-      abilities: abilitiesIn(7, pokemon),
-      hiddenAbility: hiddenAbilityIn(7, pokemon),
+      ...inGen7(pokemon),
     };
   },
 );
-await save(makeBank(dexes, species));
+const looks = new Map(
+  await mapLimit(
+    dexes
+      .flatMap((dex) => dex.extraBoxes.filter(isFormBox))
+      .flatMap((box) => box.pokemon),
+    6,
+    async ({ nationalNo, slug }) => {
+      const species = await get(`pokemon-species/${nationalNo}`);
+      return [slug, inGen7(await get(`pokemon/${formOf(species, slug)}`))];
+    },
+  ),
+);
+await save(makeBank(dexes, species, looks));

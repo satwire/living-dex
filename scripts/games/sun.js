@@ -1,3 +1,5 @@
+import { look } from './entries.js';
+
 const starter = {
   locations: [{ where: 'Iki Town', how: 'Starter from Hala' }],
   note: 'Each game gives one of the three. The third takes another save, then breed.',
@@ -16,6 +18,9 @@ const ULTRA_BEAST = {
 };
 const COSMOG = 'Each game has only one Cosmog, so the line takes both.';
 
+// Alola only has Shellos and Gastrodon of the East Sea
+export const eastSea = (species) => ({ look: `${species}-east` });
+
 const SPECIAL = {
   rowlet: starter,
   litten: starter,
@@ -24,9 +29,11 @@ const SPECIAL = {
   tirtouga: fossil('Cover', 'sun'),
   shieldon: fossil('Armor', 'moon'),
   archen: fossil('Plume', 'moon'),
+  shellos: eastSea('shellos'),
+  gastrodon: eastSea('gastrodon'),
   lycanroc: {
-    evolution:
-      'Evolve Rockruff at level 25 during the day in Sun or at night in Moon',
+    how: 'During the day',
+    evolution: 'Evolve Rockruff at level 25 during the day in Sun',
   },
   milotic: {
     evolution: 'Evolve Feebas by trading it while it holds a Prism Scale',
@@ -52,7 +59,7 @@ const SPECIAL = {
   necrozma: { how: 'After all the Ultra Beast missions (only one)' },
   zygarde: {
     locations: [
-      { where: 'Route 16', how: 'Assembled from at least 10 Zygarde Cells' },
+      { where: 'Route 16', how: 'Assembled from at least 50 Zygarde Cells' },
     ],
   },
   magearna: {
@@ -142,8 +149,36 @@ export const cap = (no, name, level) => ({
   note: 'Pikachu in a cap cannot evolve or breed.',
 });
 
+/** Oricorio, Lycanroc, and Zygarde in their other forms. */
+export const alolaForms = (first, night, level, zygarde) => [
+  ...[
+    ['pom-pom', 'Pom-Pom Style', 'Yellow'],
+    ['pau', "Pa'u Style", 'Pink'],
+    ['sensu', 'Sensu Style', 'Purple'],
+  ].map(([form, label, nectar], i) =>
+    look(first + i, 'oricorio', form, label, {
+      note: `${nectar} Nectar gives any Oricorio this form.`,
+    }),
+  ),
+  look(first + 3, 'lycanroc', 'midnight', 'Midnight Form', {
+    when: 'at night',
+    evolution: `Evolve Rockruff at level 25 at night in ${night}`,
+  }),
+  look(first + 4, 'zygarde', '10', '10% Forme', {
+    formGeneration: 7,
+    kind: 'gift',
+    level,
+    where: 'Route 16',
+    how: zygarde,
+  }),
+];
+
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  {
+    title: 'Other forms',
+    entries: alolaForms(1046, 'Moon', 30, 'Assembled from 10 Zygarde Cells'),
+  },
   {
     title: 'Special Pikachu and Greninja',
     entries: [

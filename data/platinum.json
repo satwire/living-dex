@@ -2027,19 +2027,7 @@
                     "how": ""
                 },
                 {
-                    "where": "Route 212",
-                    "how": ""
-                },
-                {
-                    "where": "Route 213",
-                    "how": ""
-                },
-                {
                     "where": "Canalave City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Pastoria City",
                     "how": "Surfing"
                 },
                 {
@@ -2074,10 +2062,6 @@
                     "how": ""
                 },
                 {
-                    "where": "Route 224",
-                    "how": ""
-                },
-                {
                     "where": "Valley Windworks",
                     "how": "Surfing"
                 },
@@ -2086,19 +2070,7 @@
                     "how": "Surfing"
                 },
                 {
-                    "where": "Route 212",
-                    "how": "Surfing"
-                },
-                {
                     "where": "Canalave City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Pastoria City",
-                    "how": "Surfing"
-                },
-                {
-                    "where": "Route 213",
                     "how": "Surfing"
                 }
             ],
@@ -9349,6 +9321,311 @@
                         }
                     ],
                     "note": null
+                }
+            ]
+        },
+        {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1207,
+                    "nationalNo": 412,
+                    "slug": "burmy-sandy",
+                    "name": "Burmy (Sandy Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a cave or on a beach",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Honey trees",
+                            "how": "Slather honey, then check back after 6 hours"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in."
+                },
+                {
+                    "no": 1208,
+                    "nationalNo": 412,
+                    "slug": "burmy-trash",
+                    "name": "Burmy (Trash Cloak)",
+                    "species": "Burmy",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": "Battle with a Burmy in a building",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Honey trees",
+                            "how": "Slather honey, then check back after 6 hours"
+                        }
+                    ],
+                    "note": "Burmy changes its cloak after every battle that it takes part in."
+                },
+                {
+                    "no": 1209,
+                    "nationalNo": 413,
+                    "slug": "wormadam-sandy",
+                    "name": "Wormadam (Sandy Cloak)",
+                    "species": "Wormadam",
+                    "types": ["bug", "ground"],
+                    "abilities": ["Anticipation"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Burmy (Sandy Cloak) at level 20",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null
+                },
+                {
+                    "no": 1210,
+                    "nationalNo": 413,
+                    "slug": "wormadam-trash",
+                    "name": "Wormadam (Trash Cloak)",
+                    "species": "Wormadam",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Anticipation"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve a female Burmy (Trash Cloak) at level 20",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": null
+                },
+                {
+                    "no": 1211,
+                    "nationalNo": 422,
+                    "slug": "shellos-east",
+                    "name": "Shellos (East Sea)",
+                    "species": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 212",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 213",
+                            "how": ""
+                        },
+                        {
+                            "where": "Pastoria City",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1212,
+                    "nationalNo": 423,
+                    "slug": "gastrodon-east",
+                    "name": "Gastrodon (East Sea)",
+                    "species": "Gastrodon",
+                    "types": ["water", "ground"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Shellos (East Sea) at level 30",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": ""
+                        },
+                        {
+                            "where": "Route 212",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Pastoria City",
+                            "how": "Surfing"
+                        },
+                        {
+                            "where": "Route 213",
+                            "how": "Surfing"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1213,
+                    "nationalNo": 449,
+                    "slug": "hippopotas-female",
+                    "name": "Hippopotas (Female)",
+                    "species": "Hippopotas",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Maniac Tunnel",
+                            "how": ""
+                        },
+                        {
+                            "where": "Ruin Maniac Cave",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1214,
+                    "nationalNo": 450,
+                    "slug": "hippowdon-female",
+                    "name": "Hippowdon (Female)",
+                    "species": "Hippowdon",
+                    "types": ["ground"],
+                    "abilities": ["Sand Stream"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve a female Hippopotas at level 34",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": ""
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1215,
+                    "nationalNo": 479,
+                    "slug": "rotom-heat",
+                    "name": "Heat Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the microwave oven in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
+                },
+                {
+                    "no": 1216,
+                    "nationalNo": 479,
+                    "slug": "rotom-wash",
+                    "name": "Wash Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the washing machine in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
+                },
+                {
+                    "no": 1217,
+                    "nationalNo": 479,
+                    "slug": "rotom-frost",
+                    "name": "Frost Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the refrigerator in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
+                },
+                {
+                    "no": 1218,
+                    "nationalNo": 479,
+                    "slug": "rotom-fan",
+                    "name": "Fan Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the fan in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
+                },
+                {
+                    "no": 1219,
+                    "nationalNo": 479,
+                    "slug": "rotom-mow",
+                    "name": "Mow Rotom",
+                    "species": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Inside the lawn mower in the Team Galactic Eterna Building, requires the Secret Key"
+                        }
+                    ],
+                    "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
                 }
             ]
         },

@@ -6456,7 +6456,8 @@
                     "no": 1018,
                     "nationalNo": 386,
                     "slug": "deoxys-attack",
-                    "name": "Deoxys",
+                    "name": "Deoxys (Attack Forme)",
+                    "species": "Deoxys",
                     "types": ["psychic"],
                     "abilities": ["Pressure"],
                     "source": "event",
@@ -6471,7 +6472,29 @@
                             "how": "Requires the Aurora Ticket (only one)"
                         }
                     ],
-                    "note": "Every Deoxys has its Attack Forme in FireRed and its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame."
+                    "note": "Every Deoxys has its Attack Forme in FireRed. The Nintendo Switch version gives the ticket after the Hall of Fame."
+                },
+                {
+                    "no": 1072,
+                    "nationalNo": 386,
+                    "slug": "deoxys-defense",
+                    "name": "Deoxys (Defense Forme)",
+                    "species": "Deoxys",
+                    "types": ["psychic"],
+                    "abilities": ["Pressure"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Birth Island",
+                            "how": "Requires the Aurora Ticket (only one)"
+                        }
+                    ],
+                    "note": "Every Deoxys has its Defense Forme in LeafGreen. The Nintendo Switch version gives the ticket after the Hall of Fame."
                 },
                 {
                     "no": 1071,
