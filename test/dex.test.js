@@ -905,10 +905,8 @@ test('Unown: every form has its own slot in the games that have them', () => {
 /** Pokémon in the boxes with other forms. */
 const formsOf = (dex) =>
   dex.extraBoxes
-    .filter((b) => FORM_BOXES.includes(b.title.split(',')[0]))
-    .flatMap((b) => b.pokemon)
-    // HeartGold has its events and trades in the same box
-    .filter((p) => dex !== heartGold || ['wild', 'change'].includes(p.kind));
+    .filter((b) => FORM_BOXES.includes(b.title))
+    .flatMap((b) => b.pokemon);
 
 test('other forms: the games have the ones from their generation', () => {
   const slugs = (dex) => formsOf(dex).map((p) => p.slug);
@@ -1005,7 +1003,8 @@ test('other forms: places and types are the ones of the form', () => {
   const find = (dex, slug) =>
     [dex, ...dex.extraBoxes]
       .flatMap((b) => b.pokemon)
-      .find((p) => p.slug === slug);
+      // Trades can be the same form
+      .find((p) => p.slug === slug && p.kind !== 'trade');
   // Mt. Coronet parts the two seas
   for (const species of ['shellos', 'gastrodon']) {
     const [west, east] = [species, `${species}-east`].map((slug) =>
@@ -1312,8 +1311,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     210,
     [
       ...WILD_BOXES.platinum,
-      'Other forms',
       'In-game events and trades',
+      'Other forms',
       'Event-exclusive',
       'Game Boy Advance slot and Ranch',
     ],
@@ -1369,7 +1368,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     256,
     [
       ...WILD_BOXES.heartgold,
-      'Other forms, events, and trades',
+      'In-game events and trades',
+      'Other forms',
       'Event-exclusive',
     ],
     10,
@@ -1390,8 +1390,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     156,
     [
       ...WILD_BOXES.black,
-      'Other forms',
       ...BOXES.slice(0, 2),
+      'Other forms',
       'Dream World promotions',
       'Dream World 1',
       'Dream World 2',
@@ -1403,7 +1403,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     x,
     457,
-    [...WILD_BOXES.x, 'Vivillon', 'Other forms', 'In-game trades'],
+    [...WILD_BOXES.x, 'In-game trades', 'Vivillon', 'Other forms'],
     9,
     [
       'Farfetch’d',
@@ -1422,8 +1422,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     302,
     [
       'Island Scan',
-      'Other forms',
       'In-game trades',
+      'Other forms',
       'Special Pikachu and Greninja',
     ],
     7,
@@ -1442,8 +1442,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     301,
     [
       ...WILD_BOXES['black-2'],
-      'Other forms',
       ...BOXES.slice(0, 2),
+      'Other forms',
       'Dream World promotions',
       'Dream World 1',
       'Dream World 2',
@@ -1472,9 +1472,9 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
       'Island Scan',
       'Red and Blue Ultra Wormholes',
       'Green and Yellow Ultra Wormholes',
-      'Other forms',
       'In-game events',
       'In-game trades',
+      'Other forms',
       'Pikachu in a cap',
     ],
     7,

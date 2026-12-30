@@ -260,20 +260,6 @@ const EXTRA_BOXES = [
     ],
   },
   {
-    title: 'Other forms',
-    entries: [
-      look(1304, 'unfezant', 'female', 'Female', {
-        evolution: 'Evolve a female Tranquill at level 32',
-      }),
-      look(1305, 'basculin', 'blue-striped', 'Blue-Striped Form'),
-      ...seasons(1306),
-      look(1312, 'frillish', 'female', 'Female'),
-      look(1313, 'jellicent', 'female', 'Female', {
-        evolution: 'Evolve a female Frillish at level 40',
-      }),
-    ],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -345,6 +331,20 @@ const EXTRA_BOXES = [
         where: 'Undella Town',
         how: 'Trade a Cinccino for Gorge, in summer',
       },
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      look(1304, 'unfezant', 'female', 'Female', {
+        evolution: 'Evolve a female Tranquill at level 32',
+      }),
+      look(1305, 'basculin', 'blue-striped', 'Blue-Striped Form'),
+      ...seasons(1306),
+      look(1312, 'frillish', 'female', 'Female'),
+      look(1313, 'jellicent', 'female', 'Female', {
+        evolution: 'Evolve a female Frillish at level 40',
+      }),
     ],
   },
   {

@@ -165,6 +165,9 @@ export function makeBank(dexes, species, looks) {
         ),
       ),
     },
+    ...boxesOf('In-game gifts', /^In-game gifts$/),
+    ...boxesOf('In-game events', /^(In-game events|Pokémon Ranger)$/),
+    ...boxesOf('In-game trades', /^In-game trades$/),
     {
       title: 'Other forms, Hoenn to Unova',
       pokemon: forms.filter((p) => generationOf(p.nationalNo) < 6),
@@ -189,9 +192,6 @@ export function makeBank(dexes, species, looks) {
         part: undefined,
       })).sort((a, b) => a.nationalNo - b.nationalNo),
     },
-    ...boxesOf('In-game gifts', /^In-game gifts$/),
-    ...boxesOf('In-game events', /^(In-game events|Pokémon Ranger)$/),
-    ...boxesOf('In-game trades', /^In-game trades$/),
     ...boxesOf('Event-exclusive', /^Event-exclusive$/),
     {
       title: 'Special Pikachu and Greninja',

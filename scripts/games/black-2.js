@@ -222,31 +222,6 @@ const EXTRA_BOXES = [
     ],
   },
   {
-    title: 'Other forms',
-    entries: [
-      look(1201, 'unfezant', 'female', 'Female', {
-        evolution: 'Evolve a female Tranquill at level 32',
-      }),
-      look(1202, 'basculin', 'blue-striped', 'Blue-Striped Form'),
-      ...seasons(1203),
-      look(1209, 'frillish', 'female', 'Female'),
-      look(1210, 'jellicent', 'female', 'Female', {
-        days: 'On Thursdays (White 2 only)',
-        evolution: 'Evolve a female Frillish at level 40',
-      }),
-      look(1214, 'keldeo', 'resolute', 'Resolute Form', {
-        event: true,
-        kind: 'change',
-        where: 'Floccesy Town',
-        how: 'Let Keldeo learn Secret Sword at the rock in the Pledge Grove',
-        note: 'Keldeo itself needed a Nintendo event in 2012 and 2013.',
-      }),
-      therian(1211, 'tornadus', 'After collecting 400 Dream Orbs'),
-      therian(1212, 'thundurus', 'After catching Tornadus'),
-      therian(1213, 'landorus', 'After catching Thundurus'),
-    ],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -450,6 +425,31 @@ const EXTRA_BOXES = [
       calls(1022, 'Curtis', 'phanpy'),
       calls(1023, EITHER, 'spinda'),
       calls(1024, EITHER, 'togepi'),
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      look(1201, 'unfezant', 'female', 'Female', {
+        evolution: 'Evolve a female Tranquill at level 32',
+      }),
+      look(1202, 'basculin', 'blue-striped', 'Blue-Striped Form'),
+      ...seasons(1203),
+      look(1209, 'frillish', 'female', 'Female'),
+      look(1210, 'jellicent', 'female', 'Female', {
+        days: 'On Thursdays (White 2 only)',
+        evolution: 'Evolve a female Frillish at level 40',
+      }),
+      look(1214, 'keldeo', 'resolute', 'Resolute Form', {
+        event: true,
+        kind: 'change',
+        where: 'Floccesy Town',
+        how: 'Let Keldeo learn Secret Sword at the rock in the Pledge Grove',
+        note: 'Keldeo itself needed a Nintendo event in 2012 and 2013.',
+      }),
+      therian(1211, 'tornadus', 'After collecting 400 Dream Orbs'),
+      therian(1212, 'thundurus', 'After catching Tornadus'),
+      therian(1213, 'landorus', 'After catching Thundurus'),
     ],
   },
   {

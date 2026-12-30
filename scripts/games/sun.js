@@ -177,10 +177,6 @@ export const alolaForms = (first, night, level, zygarde) => [
 const EXTRA_BOXES = [
   islandScan(ISLAND_SCAN),
   {
-    title: 'Other forms',
-    entries: alolaForms(1046, 'Moon', 30, 'Assembled from 10 Zygarde Cells'),
-  },
-  {
     title: 'In-game trades',
     entries: [
       {
@@ -236,6 +232,10 @@ const EXTRA_BOXES = [
         note: 'It has its Hidden Ability.',
       },
     ],
+  },
+  {
+    title: 'Other forms',
+    entries: alolaForms(1046, 'Moon', 30, 'Assembled from 10 Zygarde Cells'),
   },
   {
     title: 'Special Pikachu and Greninja',

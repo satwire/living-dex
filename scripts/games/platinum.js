@@ -239,40 +239,6 @@ const EXTRA_BOXES = [
     ),
   },
   {
-    title: 'Other forms',
-    entries: [
-      ...cloaks(1207),
-      evolved(
-        1209,
-        'wormadam',
-        'sandy',
-        'Sandy Cloak',
-        'Evolve a female Burmy (Sandy Cloak) at level 20',
-      ),
-      evolved(
-        1210,
-        'wormadam',
-        'trash',
-        'Trash Cloak',
-        'Evolve a female Burmy (Trash Cloak) at level 20',
-      ),
-      look(1211, 'shellos', 'east', 'East Sea', { places: EAST_SEA }),
-      look(1212, 'gastrodon', 'east', 'East Sea', {
-        places: EAST_SEA,
-        evolution: 'Evolve Shellos (East Sea) at level 30',
-      }),
-      look(1213, 'hippopotas', 'female', 'Female'),
-      look(1214, 'hippowdon', 'female', 'Female', {
-        evolution: 'Evolve a female Hippopotas at level 34',
-      }),
-      appliance(1215, 'heat', 'microwave oven'),
-      appliance(1216, 'wash', 'washing machine'),
-      appliance(1217, 'frost', 'refrigerator'),
-      appliance(1218, 'fan', 'fan'),
-      appliance(1219, 'mow', 'lawn mower'),
-    ],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -352,6 +318,40 @@ const EXTRA_BOXES = [
         where: 'Route 226',
         how: 'Trade a Finneon for Foppa',
       },
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      ...cloaks(1207),
+      evolved(
+        1209,
+        'wormadam',
+        'sandy',
+        'Sandy Cloak',
+        'Evolve a female Burmy (Sandy Cloak) at level 20',
+      ),
+      evolved(
+        1210,
+        'wormadam',
+        'trash',
+        'Trash Cloak',
+        'Evolve a female Burmy (Trash Cloak) at level 20',
+      ),
+      look(1211, 'shellos', 'east', 'East Sea', { places: EAST_SEA }),
+      look(1212, 'gastrodon', 'east', 'East Sea', {
+        places: EAST_SEA,
+        evolution: 'Evolve Shellos (East Sea) at level 30',
+      }),
+      look(1213, 'hippopotas', 'female', 'Female'),
+      look(1214, 'hippowdon', 'female', 'Female', {
+        evolution: 'Evolve a female Hippopotas at level 34',
+      }),
+      appliance(1215, 'heat', 'microwave oven'),
+      appliance(1216, 'wash', 'washing machine'),
+      appliance(1217, 'frost', 'refrigerator'),
+      appliance(1218, 'fan', 'fan'),
+      appliance(1219, 'mow', 'lawn mower'),
     ],
   },
   {

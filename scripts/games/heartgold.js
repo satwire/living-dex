@@ -311,10 +311,6 @@ const EXTRA_BOXES = [
     ),
   },
   {
-    title: 'Other forms',
-    entries: [...cloaks(1169), look(1171, 'hippopotas', 'female', 'Female')],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -461,6 +457,10 @@ const EXTRA_BOXES = [
     ],
   },
   {
+    title: 'Other forms',
+    entries: [...cloaks(1169), look(1171, 'hippopotas', 'female', 'Female')],
+  },
+  {
     title: 'Event-exclusive',
     entries: [
       {
@@ -527,8 +527,7 @@ export default {
       'Swarms',
       'Headbutt and Bug-Catching Contest',
     ],
-    'Other forms, events, and trades': [
-      'Other forms',
+    'In-game events and trades': [
       'In-game events',
       'In-game trades',
       'Pokémon Ranger',

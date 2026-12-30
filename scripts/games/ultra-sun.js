@@ -273,28 +273,6 @@ const EXTRA_BOXES = [
   wormholes(1051, ['Red', 'Blue']),
   wormholes(1081, ['Green', 'Yellow']),
   {
-    title: 'Other forms',
-    entries: [
-      ...alolaForms(
-        1116,
-        'Ultra Moon',
-        63,
-        'Gift from Dexio, after catching the one in Resolution Cave',
-      ),
-      {
-        ...evolved(
-          1121,
-          'lycanroc',
-          'dusk',
-          'Dusk Form',
-          'Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.',
-          'Nintendo gave out this Rockruff online from November 2017 to January 2018.',
-        ),
-        event: true,
-      },
-    ],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -359,6 +337,28 @@ const EXTRA_BOXES = [
         kind: 'trade',
         where: 'Poni Gauntlet',
         how: 'Trade a Bewear for Professor',
+      },
+    ],
+  },
+  {
+    title: 'Other forms',
+    entries: [
+      ...alolaForms(
+        1116,
+        'Ultra Moon',
+        63,
+        'Gift from Dexio, after catching the one in Resolution Cave',
+      ),
+      {
+        ...evolved(
+          1121,
+          'lycanroc',
+          'dusk',
+          'Dusk Form',
+          'Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.',
+          'Nintendo gave out this Rockruff online from November 2017 to January 2018.',
+        ),
+        event: true,
       },
     ],
   },
