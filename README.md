@@ -40,7 +40,7 @@ Then open http://localhost:3000. The first build downloads the sprites, and afte
 
 - Click a Pokémon to mark it as caught, or **Fill** to mark a whole box.
 - Type a name to find it, and press Escape to reset.
-- Click **Show on map** to see where it is, and the small map to open the large one.
+- Click **Show on map** to see where it is, and the small map to open the large one. The arrows there turn to the next region or island.
 - Click a route or another place, in the panel or on the large map, to open its page on Bulbapedia.
 - Click the red ball to show every Pokémon in color, with the caught ones on yellow.
 - Click **1×** or **2×** to change the size, and **Dim other gens** to darken Pokémon from older generations.

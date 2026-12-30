@@ -122,6 +122,24 @@
         <dialog id="map" aria-labelledby="map-title">
             <div class="band"><h2 id="map-title"></h2></div>
             <div class="map">
+                <div id="map-turn">
+                    <button
+                        type="button"
+                        id="map-previous"
+                        aria-label="Previous map"
+                        title="Previous map"
+                    ></button>
+                    <p>
+                        <span id="map-name" aria-live="polite"></span>
+                        <span id="map-dots"></span>
+                    </p>
+                    <button
+                        type="button"
+                        id="map-next"
+                        aria-label="Next map"
+                        title="Next map"
+                    ></button>
+                </div>
                 <p id="map-place"></p>
                 <div id="map-view"></div>
                 <div id="map-ways"></div>
