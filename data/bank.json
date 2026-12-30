@@ -24278,671 +24278,6 @@
             ]
         },
         {
-            "title": "Special Pikachu and Greninja",
-            "pokemon": [
-                {
-                    "no": 101021,
-                    "nationalNo": 25,
-                    "slug": "pikachu-cosplay",
-                    "name": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Gift after a first contest"
-                        }
-                    ],
-                    "note": "It comes in a costume, which the green room takes off. Cosplay Pikachu cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1021]
-                    }
-                },
-                {
-                    "no": 101161,
-                    "nationalNo": 25,
-                    "slug": "pikachu-rock-star",
-                    "name": "Pikachu Rock Star",
-                    "species": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Cosplay Pikachu in this costume from the green room"
-                        }
-                    ],
-                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1161]
-                    }
-                },
-                {
-                    "no": 101162,
-                    "nationalNo": 25,
-                    "slug": "pikachu-belle",
-                    "name": "Pikachu Belle",
-                    "species": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Cosplay Pikachu in this costume from the green room"
-                        }
-                    ],
-                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1162]
-                    }
-                },
-                {
-                    "no": 101163,
-                    "nationalNo": 25,
-                    "slug": "pikachu-pop-star",
-                    "name": "Pikachu Pop Star",
-                    "species": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Cosplay Pikachu in this costume from the green room"
-                        }
-                    ],
-                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1163]
-                    }
-                },
-                {
-                    "no": 101164,
-                    "nationalNo": 25,
-                    "slug": "pikachu-phd",
-                    "name": "Pikachu, Ph.D.",
-                    "species": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Cosplay Pikachu in this costume from the green room"
-                        }
-                    ],
-                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1164]
-                    }
-                },
-                {
-                    "no": 101165,
-                    "nationalNo": 25,
-                    "slug": "pikachu-libre",
-                    "name": "Pikachu Libre",
-                    "species": "Pikachu",
-                    "formGeneration": 6,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 20,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Contest Halls",
-                            "how": "Cosplay Pikachu in this costume from the green room"
-                        }
-                    ],
-                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
-                    "from": {
-                        "omega-ruby": [1165]
-                    }
-                },
-                {
-                    "no": 111039,
-                    "nationalNo": 25,
-                    "slug": "pikachu-original-cap",
-                    "name": "Pikachu (Original Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1039],
-                        "ultra-sun": [1109]
-                    }
-                },
-                {
-                    "no": 111040,
-                    "nationalNo": 25,
-                    "slug": "pikachu-hoenn-cap",
-                    "name": "Pikachu (Hoenn Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 6,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1040],
-                        "ultra-sun": [1110]
-                    }
-                },
-                {
-                    "no": 111041,
-                    "nationalNo": 25,
-                    "slug": "pikachu-sinnoh-cap",
-                    "name": "Pikachu (Sinnoh Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 9,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1041],
-                        "ultra-sun": [1111]
-                    }
-                },
-                {
-                    "no": 111042,
-                    "nationalNo": 25,
-                    "slug": "pikachu-unova-cap",
-                    "name": "Pikachu (Unova Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 13,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1042],
-                        "ultra-sun": [1112]
-                    }
-                },
-                {
-                    "no": 111043,
-                    "nationalNo": 25,
-                    "slug": "pikachu-kalos-cap",
-                    "name": "Pikachu (Kalos Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 17,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1043],
-                        "ultra-sun": [1113]
-                    }
-                },
-                {
-                    "no": 111044,
-                    "nationalNo": 25,
-                    "slug": "pikachu-alola-cap",
-                    "name": "Pikachu (Alola Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 19,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "sun": [1044],
-                        "ultra-sun": [1114]
-                    }
-                },
-                {
-                    "no": 121115,
-                    "nationalNo": 25,
-                    "slug": "pikachu-partner-cap",
-                    "name": "Pikachu (Partner Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 21,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pikachu Valley",
-                            "how": "From a deliveryman, requires its QR Code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed.",
-                    "from": {
-                        "ultra-sun": [1115]
-                    }
-                },
-                {
-                    "no": 111045,
-                    "nationalNo": 658,
-                    "slug": "greninja-ash",
-                    "name": "Ash-Greninja",
-                    "species": "Greninja",
-                    "formGeneration": 7,
-                    "types": ["water", "dark"],
-                    "abilities": ["Battle Bond"],
-                    "source": "special-demo",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 36,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Special Demo Version",
-                            "how": "Sent over by Professor Kukui in the demo of Sun and Moon"
-                        }
-                    ],
-                    "note": "It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo.",
-                    "from": {
-                        "sun": [1045]
-                    }
-                }
-            ]
-        },
-        {
-            "title": "My Pokémon Ranch and Dream Radar",
-            "pokemon": [
-                {
-                    "no": 51204,
-                    "nationalNo": 360,
-                    "slug": "wynaut",
-                    "name": "Wynaut",
-                    "types": ["psychic"],
-                    "abilities": ["Shadow Tag"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade a Pokémon that Hayley wants"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
-                    "from": {
-                        "platinum": [1204]
-                    }
-                },
-                {
-                    "no": 51205,
-                    "nationalNo": 489,
-                    "slug": "phione",
-                    "name": "Phione",
-                    "types": ["water"],
-                    "abilities": ["Hydration"],
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade a Leafeon to Hayley once the ranch has 250 Pokémon"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
-                    "from": {
-                        "platinum": [1205]
-                    }
-                },
-                {
-                    "no": 51206,
-                    "nationalNo": 151,
-                    "slug": "mew",
-                    "name": "Mew",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize"],
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade an Egg to Hayley once the ranch has 999 Pokémon"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
-                    "from": {
-                        "platinum": [1206]
-                    }
-                },
-                {
-                    "no": 81187,
-                    "nationalNo": 137,
-                    "slug": "porygon",
-                    "name": "Porygon",
-                    "types": ["normal"],
-                    "abilities": ["Trace", "Download"],
-                    "hiddenAbility": "Analytic",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "Sent over with Nintendo 3DS Link"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1187]
-                    }
-                },
-                {
-                    "no": 81188,
-                    "nationalNo": 163,
-                    "slug": "hoothoot",
-                    "name": "Hoothoot",
-                    "types": ["normal", "flying"],
-                    "abilities": ["Insomnia", "Keen Eye"],
-                    "hiddenAbility": "Tinted Lens",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With Special Extension C, which a button code opens"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1188]
-                    }
-                },
-                {
-                    "no": 81189,
-                    "nationalNo": 238,
-                    "slug": "smoochum",
-                    "name": "Smoochum",
-                    "types": ["ice", "psychic"],
-                    "abilities": ["Oblivious", "Forewarn"],
-                    "hiddenAbility": "Hydration",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "Sent over with Nintendo 3DS Link"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1189]
-                    }
-                },
-                {
-                    "no": 81190,
-                    "nationalNo": 249,
-                    "slug": "lugia",
-                    "name": "Lugia",
-                    "types": ["psychic", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Multiscale",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With a SoulSilver cartridge in the Nintendo 3DS, after catching Landorus"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1190]
-                    }
-                },
-                {
-                    "no": 81191,
-                    "nationalNo": 250,
-                    "slug": "ho-oh",
-                    "name": "Ho-Oh",
-                    "types": ["fire", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Regenerator",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With a HeartGold cartridge in the Nintendo 3DS, after catching Landorus"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1191]
-                    }
-                },
-                {
-                    "no": 81192,
-                    "nationalNo": 483,
-                    "slug": "dialga",
-                    "name": "Dialga",
-                    "types": ["steel", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With a Diamond cartridge in the Nintendo 3DS, after catching Landorus"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1192]
-                    }
-                },
-                {
-                    "no": 81193,
-                    "nationalNo": 484,
-                    "slug": "palkia",
-                    "name": "Palkia",
-                    "types": ["water", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With a Pearl cartridge in the Nintendo 3DS, after catching Landorus"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1193]
-                    }
-                },
-                {
-                    "no": 81194,
-                    "nationalNo": 487,
-                    "slug": "giratina",
-                    "name": "Giratina",
-                    "types": ["ghost", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "dream-radar",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pokémon Dream Radar",
-                            "how": "With a Platinum cartridge in the Nintendo 3DS, after catching Landorus"
-                        }
-                    ],
-                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
-                    "from": {
-                        "black-2": [1194]
-                    }
-                }
-            ]
-        },
-        {
             "title": "In-game trades, Yellow to FireRed",
             "pokemon": [
                 {
@@ -29852,6 +29187,393 @@
             ]
         },
         {
+            "title": "Special Pikachu and Greninja",
+            "pokemon": [
+                {
+                    "no": 101021,
+                    "nationalNo": 25,
+                    "slug": "pikachu-cosplay",
+                    "name": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Gift after a first contest"
+                        }
+                    ],
+                    "note": "It comes in a costume, which the green room takes off. Cosplay Pikachu cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1021]
+                    }
+                },
+                {
+                    "no": 101161,
+                    "nationalNo": 25,
+                    "slug": "pikachu-rock-star",
+                    "name": "Pikachu Rock Star",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1161]
+                    }
+                },
+                {
+                    "no": 101162,
+                    "nationalNo": 25,
+                    "slug": "pikachu-belle",
+                    "name": "Pikachu Belle",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1162]
+                    }
+                },
+                {
+                    "no": 101163,
+                    "nationalNo": 25,
+                    "slug": "pikachu-pop-star",
+                    "name": "Pikachu Pop Star",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1163]
+                    }
+                },
+                {
+                    "no": 101164,
+                    "nationalNo": 25,
+                    "slug": "pikachu-phd",
+                    "name": "Pikachu, Ph.D.",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1164]
+                    }
+                },
+                {
+                    "no": 101165,
+                    "nationalNo": 25,
+                    "slug": "pikachu-libre",
+                    "name": "Pikachu Libre",
+                    "species": "Pikachu",
+                    "formGeneration": 6,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 20,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Contest Halls",
+                            "how": "Cosplay Pikachu in this costume from the green room"
+                        }
+                    ],
+                    "note": "Each game has one Cosplay Pikachu, which can change its costume at any time. It cannot evolve or breed. Pokémon Bank itself cannot store it.",
+                    "from": {
+                        "omega-ruby": [1165]
+                    }
+                },
+                {
+                    "no": 111039,
+                    "nationalNo": 25,
+                    "slug": "pikachu-original-cap",
+                    "name": "Pikachu (Original Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1039],
+                        "ultra-sun": [1109]
+                    }
+                },
+                {
+                    "no": 111040,
+                    "nationalNo": 25,
+                    "slug": "pikachu-hoenn-cap",
+                    "name": "Pikachu (Hoenn Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 6,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1040],
+                        "ultra-sun": [1110]
+                    }
+                },
+                {
+                    "no": 111041,
+                    "nationalNo": 25,
+                    "slug": "pikachu-sinnoh-cap",
+                    "name": "Pikachu (Sinnoh Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 9,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1041],
+                        "ultra-sun": [1111]
+                    }
+                },
+                {
+                    "no": 111042,
+                    "nationalNo": 25,
+                    "slug": "pikachu-unova-cap",
+                    "name": "Pikachu (Unova Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 13,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1042],
+                        "ultra-sun": [1112]
+                    }
+                },
+                {
+                    "no": 111043,
+                    "nationalNo": 25,
+                    "slug": "pikachu-kalos-cap",
+                    "name": "Pikachu (Kalos Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 17,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1043],
+                        "ultra-sun": [1113]
+                    }
+                },
+                {
+                    "no": 111044,
+                    "nationalNo": 25,
+                    "slug": "pikachu-alola-cap",
+                    "name": "Pikachu (Alola Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 19,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "sun": [1044],
+                        "ultra-sun": [1114]
+                    }
+                },
+                {
+                    "no": 121115,
+                    "nationalNo": 25,
+                    "slug": "pikachu-partner-cap",
+                    "name": "Pikachu (Partner Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 21,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pikachu Valley",
+                            "how": "From a deliveryman, requires its QR Code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed.",
+                    "from": {
+                        "ultra-sun": [1115]
+                    }
+                },
+                {
+                    "no": 111045,
+                    "nationalNo": 658,
+                    "slug": "greninja-ash",
+                    "name": "Ash-Greninja",
+                    "species": "Greninja",
+                    "formGeneration": 7,
+                    "types": ["water", "dark"],
+                    "abilities": ["Battle Bond"],
+                    "source": "special-demo",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 36,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Special Demo Version",
+                            "how": "Sent over by Professor Kukui in the demo of Sun and Moon"
+                        }
+                    ],
+                    "note": "It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo.",
+                    "from": {
+                        "sun": [1045]
+                    }
+                }
+            ]
+        },
+        {
             "title": "Dream World promotions",
             "pokemon": [
                 {
@@ -30505,6 +30227,284 @@
                     "note": "The Dream World closed in January 2014.",
                     "from": {
                         "black-2": [1195]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "My Pokémon Ranch and Dream Radar",
+            "pokemon": [
+                {
+                    "no": 51204,
+                    "nationalNo": 360,
+                    "slug": "wynaut",
+                    "name": "Wynaut",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Pokémon that Hayley wants"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
+                    "from": {
+                        "platinum": [1204]
+                    }
+                },
+                {
+                    "no": 51205,
+                    "nationalNo": 489,
+                    "slug": "phione",
+                    "name": "Phione",
+                    "types": ["water"],
+                    "abilities": ["Hydration"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Leafeon to Hayley once the ranch has 250 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
+                    "from": {
+                        "platinum": [1205]
+                    }
+                },
+                {
+                    "no": 51206,
+                    "nationalNo": 151,
+                    "slug": "mew",
+                    "name": "Mew",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade an Egg to Hayley once the ranch has 999 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over.",
+                    "from": {
+                        "platinum": [1206]
+                    }
+                },
+                {
+                    "no": 81187,
+                    "nationalNo": 137,
+                    "slug": "porygon",
+                    "name": "Porygon",
+                    "types": ["normal"],
+                    "abilities": ["Trace", "Download"],
+                    "hiddenAbility": "Analytic",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "Sent over with Nintendo 3DS Link"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1187]
+                    }
+                },
+                {
+                    "no": 81188,
+                    "nationalNo": 163,
+                    "slug": "hoothoot",
+                    "name": "Hoothoot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Insomnia", "Keen Eye"],
+                    "hiddenAbility": "Tinted Lens",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With Special Extension C, which a button code opens"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1188]
+                    }
+                },
+                {
+                    "no": 81189,
+                    "nationalNo": 238,
+                    "slug": "smoochum",
+                    "name": "Smoochum",
+                    "types": ["ice", "psychic"],
+                    "abilities": ["Oblivious", "Forewarn"],
+                    "hiddenAbility": "Hydration",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "Sent over with Nintendo 3DS Link"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1189]
+                    }
+                },
+                {
+                    "no": 81190,
+                    "nationalNo": 249,
+                    "slug": "lugia",
+                    "name": "Lugia",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Multiscale",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With a SoulSilver cartridge in the Nintendo 3DS, after catching Landorus"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1190]
+                    }
+                },
+                {
+                    "no": 81191,
+                    "nationalNo": 250,
+                    "slug": "ho-oh",
+                    "name": "Ho-Oh",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With a HeartGold cartridge in the Nintendo 3DS, after catching Landorus"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1191]
+                    }
+                },
+                {
+                    "no": 81192,
+                    "nationalNo": 483,
+                    "slug": "dialga",
+                    "name": "Dialga",
+                    "types": ["steel", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With a Diamond cartridge in the Nintendo 3DS, after catching Landorus"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1192]
+                    }
+                },
+                {
+                    "no": 81193,
+                    "nationalNo": 484,
+                    "slug": "palkia",
+                    "name": "Palkia",
+                    "types": ["water", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With a Pearl cartridge in the Nintendo 3DS, after catching Landorus"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1193]
+                    }
+                },
+                {
+                    "no": 81194,
+                    "nationalNo": 487,
+                    "slug": "giratina",
+                    "name": "Giratina",
+                    "types": ["ghost", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "dream-radar",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pokémon Dream Radar",
+                            "how": "With a Platinum cartridge in the Nintendo 3DS, after catching Landorus"
+                        }
+                    ],
+                    "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app.",
+                    "from": {
+                        "black-2": [1194]
                     }
                 }
             ]

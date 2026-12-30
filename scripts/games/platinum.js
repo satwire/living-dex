@@ -216,7 +216,7 @@ const appliance = (no, form, name) =>
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
-  // The order must stay because the numbers count up
+  // The order in each list must stay because the numbers count up
   { title: 'Grass and caves', entries: wild(1034, GRASS) },
   { title: 'Surfing and fishing', entries: wild(1062, WATER) },
   { title: 'Swarms', entries: wild(1083, SWARMS) },
@@ -232,7 +232,6 @@ const EXTRA_BOXES = [
       revived(1151, 'anorith', 'Claw Fossil'),
     ],
   },
-  { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
   {
     title: 'Unown',
     entries: LETTERS.map((letter, i) =>
@@ -271,24 +270,6 @@ const EXTRA_BOXES = [
       appliance(1217, 'frost', 'refrigerator'),
       appliance(1218, 'fan', 'fan'),
       appliance(1219, 'mow', 'lawn mower'),
-    ],
-  },
-  {
-    title: 'My Pokémon Ranch',
-    entries: [
-      ranch(1204, 'wynaut', 1, 'Trade a Pokémon that Hayley wants'),
-      ranch(
-        1205,
-        'phione',
-        50,
-        'Trade a Leafeon to Hayley once the ranch has 250 Pokémon',
-      ),
-      ranch(
-        1206,
-        'mew',
-        50,
-        'Trade an Egg to Hayley once the ranch has 999 Pokémon',
-      ),
     ],
   },
   {
@@ -430,6 +411,25 @@ const EXTRA_BOXES = [
       },
     ],
   },
+  {
+    title: 'My Pokémon Ranch',
+    entries: [
+      ranch(1204, 'wynaut', 1, 'Trade a Pokémon that Hayley wants'),
+      ranch(
+        1205,
+        'phione',
+        50,
+        'Trade a Leafeon to Hayley once the ranch has 250 Pokémon',
+      ),
+      ranch(
+        1206,
+        'mew',
+        50,
+        'Trade an Egg to Hayley once the ranch has 999 Pokémon',
+      ),
+    ],
+  },
+  { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
 ];
 
 export default {
@@ -442,4 +442,12 @@ export default {
   starters: ['turtwig', 'chimchar', 'piplup'],
   special: SPECIAL,
   extraBoxes: EXTRA_BOXES,
+  // The game only has 18 boxes
+  merge: {
+    'In-game trades and events': ['In-game trades', 'In-game events'],
+    'Ranch and Game Boy Advance slot': [
+      'My Pokémon Ranch',
+      'Game Boy Advance slot',
+    ],
+  },
 };

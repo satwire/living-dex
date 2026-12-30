@@ -53,12 +53,10 @@ const WILD_BOXES = {
     'Swarms',
     'Poké Radar',
     'Daily Pokémon and fossils',
-    'Game Boy Advance slot',
     'Unown',
   ],
   heartgold: [
-    'Swarms',
-    'Headbutt and Bug-Catching Contest',
+    'Swarms, Headbutt, and Bug Contest',
     'Hoenn and Sinnoh Sounds',
     'Safari Zone 1',
     'Safari Zone 2',
@@ -74,16 +72,11 @@ const WILD_BOXES = {
     'Fishing in rippling water',
     'White Forest',
     'Swarms and fossils',
-    'Dream World 1',
-    'Dream World 2',
-    'Dream World 3',
   ],
   'black-2': [
     'Hidden Grottoes and Nature Preserve',
     'Fishing',
     'Swarms and fossils',
-    'Dream World 1',
-    'Dream World 2',
   ],
   x: [
     'Friend Safari, first slot',
@@ -103,6 +96,22 @@ const WILD_BOXES = {
 
 // Boxes with other looks of Pokémon in the dex
 const FORM_BOXES = ['Other forms', 'Vivillon'];
+// Boxes that a game has in all
+const LIMITS = {
+  yellow: 12,
+  crystal: 14,
+  emerald: 14,
+  firered: 14,
+  platinum: 18,
+  heartgold: 18,
+  black: 24,
+  'black-2': 24,
+  x: 31,
+  'omega-ruby': 31,
+  sun: 32,
+  'ultra-sun': 32,
+  bank: 100,
+};
 
 /** Maps of a game. */
 const loadMaps = async (game) =>
@@ -715,7 +724,7 @@ test('Black 2 and Omega Ruby: have the ones that look different', () => {
 });
 
 test('Crystal: has the Red Gyarados next to the ordinary one', () => {
-  const [red] = crystal.extraBoxes.at(-1).pokemon;
+  const red = crystal.extraBoxes.at(-1).pokemon.at(-1);
   assert.deepEqual(
     [red.slug, red.level, red.locations[0].where],
     ['gyarados-shiny', 30, 'Lake of Rage'],
@@ -724,7 +733,9 @@ test('Crystal: has the Red Gyarados next to the ordinary one', () => {
 });
 
 test('Crystal: has every letter of Unown with the right puzzle', () => {
-  const unown = crystal.extraBoxes.slice(0, 2).flatMap((b) => b.pokemon);
+  const unown = crystal.extraBoxes
+    .flatMap((b) => b.pokemon)
+    .filter((p) => p.nationalNo === 201);
   assert.equal(
     unown.map((p) => p.name.replace('Unown ', '')).join(''),
     'ABCDEFGHIJKLMNOPQRSTUVWXYZ',
@@ -810,11 +821,16 @@ test('the Spiky-eared Pichu and the special Pikachu are new forms', () => {
   ]);
 });
 
+const GBA_SLOT =
+  /^With (Ruby|Sapphire|Emerald|FireRed|LeafGreen) in slot 2 and the National Dex$/;
+
 test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are found', () => {
   const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.platinum.length);
+  // The last box starts with the ones from My Pokémon Ranch
+  boxes.push({ pokemon: platinum.extraBoxes.at(-1).pokemon.slice(3) });
   assert.deepEqual(
     boxes.map((b) => b.pokemon.length),
-    [28, 21, 22, 29, 18, 24, 28],
+    [28, 21, 22, 29, 18, 28, 24],
   );
   const ways = [
     /^$|^(In the morning|At night)/,
@@ -822,8 +838,8 @@ test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are fou
     /^During a swarm$/,
     /^With the Poké Radar$/,
     /^In the daily rotation with the National Dex$|, revived in Oreburgh City$/,
-    /^With (Ruby|Sapphire|Emerald|FireRed|LeafGreen) in slot 2 and the National Dex$/,
     /^(Only in the \w+ room of|In the dead ends beside|Room at the end of Maniac Tunnel)/,
+    GBA_SLOT,
   ];
   boxes.forEach((box, i) => {
     for (const p of box.pokemon)
@@ -847,7 +863,7 @@ test('boxes outside the dex: have every way to find a Pokémon', () => {
     [emerald, fireRed, platinum, heartGold, black, black2, x, omegaRuby].map(
       count,
     ),
-    [20, 24, 170, 141, 270, 140, 62, 133],
+    [20, 24, 146, 141, 186, 83, 62, 133],
   );
 });
 
@@ -887,8 +903,10 @@ test('Unown: every form has its own slot in the games that have them', () => {
 /** Pokémon in the boxes with other forms. */
 const formsOf = (dex) =>
   dex.extraBoxes
-    .filter((b) => FORM_BOXES.includes(b.title))
-    .flatMap((b) => b.pokemon);
+    .filter((b) => FORM_BOXES.includes(b.title.split(',')[0]))
+    .flatMap((b) => b.pokemon)
+    // HeartGold has its trades and events in the same box
+    .filter((p) => dex !== heartGold || ['wild', 'change'].includes(p.kind));
 
 test('other forms: the games have the ones from their generation', () => {
   const slugs = (dex) => formsOf(dex).map((p) => p.slug);
@@ -923,10 +941,10 @@ test('other forms: the games have the ones from their generation', () => {
   assert.deepEqual(slugs(black), unova);
   assert.deepEqual(slugs(black2), [
     ...unova,
+    'keldeo-resolute',
     'tornadus-therian',
     'thundurus-therian',
     'landorus-therian',
-    'keldeo-resolute',
   ]);
   const flowers = ['yellow', 'orange', 'blue', 'white'];
   const sizes = ['small', 'large', 'super'];
@@ -1290,7 +1308,13 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     platinum,
     210,
-    [...WILD_BOXES.platinum, 'Other forms', 'My Pokémon Ranch', ...BOXES],
+    [
+      ...WILD_BOXES.platinum,
+      'Other forms',
+      'In-game trades and events',
+      'Event-exclusive',
+      'Ranch and Game Boy Advance slot',
+    ],
     4,
     ['Abra', 'Chatot', 'Haunter', 'Magikarp'],
   ],
@@ -1306,7 +1330,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     crystal,
     251,
-    ['Unown A–T', 'Unown U–Z', ...BOXES.slice(0, 2)],
+    ['Unown A–T', 'Unown U–Z, trades, and events'],
     7,
     ['Onix', 'Machop', 'Voltorb', 'Dodrio', 'Magneton', 'Aerodactyl', 'Xatu'],
     RED_BLUE_YELLOW,
@@ -1341,7 +1365,11 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     heartGold,
     256,
-    [...WILD_BOXES.heartgold, 'Other forms', ...BOXES],
+    [
+      ...WILD_BOXES.heartgold,
+      'Other forms, trades, and events',
+      'Event-exclusive',
+    ],
     10,
     [
       'Onix',
@@ -1359,11 +1387,13 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     black,
     156,
     [
-      ...WILD_BOXES.black.slice(0, 8),
+      ...WILD_BOXES.black,
       'Other forms',
-      ...WILD_BOXES.black.slice(8),
-      'Dream World promotions',
       ...BOXES.slice(0, 2),
+      'Dream World promotions',
+      'Dream World 1',
+      'Dream World 2',
+      'Dream World 3',
     ],
     7,
     ['Petilil', 'Cottonee', 'Basculin', 'Emolga'],
@@ -1389,10 +1419,10 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     sun,
     302,
     [
-      'Other forms',
-      'Special Pikachu and Greninja',
-      'In-game trades',
       'Island Scan',
+      'Other forms',
+      'In-game trades',
+      'Special Pikachu and Greninja',
     ],
     7,
     [
@@ -1409,12 +1439,13 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     black2,
     301,
     [
-      ...WILD_BOXES['black-2'].slice(0, 3),
+      ...WILD_BOXES['black-2'],
       'Other forms',
-      ...WILD_BOXES['black-2'].slice(3),
-      'Dream World promotions',
-      'Dream Radar',
       ...BOXES.slice(0, 2),
+      'Dream World promotions',
+      'Dream World 1',
+      'Dream World 2',
+      'Dream Radar',
     ],
     24,
     ['Petilil', 'Cottonee', 'Gigalith', 'Tangrowth'],
@@ -1436,13 +1467,13 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     ultraSun,
     403,
     [
-      'Other forms',
-      'Pikachu in a cap',
-      'In-game trades',
       'Island Scan',
-      'In-game events',
       'Red and Blue Ultra Wormholes',
       'Green and Yellow Ultra Wormholes',
+      'Other forms',
+      'In-game trades',
+      'In-game events',
+      'Pikachu in a cap',
     ],
     7,
     ['Hawlucha', 'Noibat', 'Barboach', 'Arbok', 'Trevenant', 'Tauros'],
@@ -1520,7 +1551,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     for (const box of dex.extraBoxes)
       for (const p of box.pokemon) {
         const { title } = box;
-        assert.equal(p.kind === 'trade', title === BOXES[0], p.name);
+        if (p.kind === 'trade') assert.match(title, /trades/, p.name);
+        if (title === BOXES[0]) assert.equal(p.kind, 'trade', p.name);
         if (!FORM_BOXES.includes(title))
           assert.equal(
             p.source === 'event',
@@ -1538,6 +1570,43 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
       }
   });
 }
+
+test('no page has more boxes than the game', () => {
+  for (const dex of [...GAMES, bank]) {
+    const room = dex.box.columns * dex.box.rows;
+    // Each part of the Kalos dex starts a new box
+    const parts = Object.values(Object.groupBy(dex.pokemon, (p) => p.part));
+    const boxes =
+      parts.reduce((sum, part) => sum + Math.ceil(part.length / room), 0) +
+      dex.extraBoxes.length;
+    assert.ok(boxes <= LIMITS[dex.game], `${dex.name} has ${boxes} boxes`);
+  }
+});
+
+test('extras from the game come first, then events, and then other games', () => {
+  const OTHERS = [
+    'ranger',
+    'pokemon-ranch',
+    'dream-world',
+    'dream-radar',
+    'special-demo',
+  ];
+  const rank = (p) => {
+    if (p.source === 'event') return 1;
+    const other =
+      OTHERS.includes(p.source) ||
+      p.locations.some(({ how }) => GBA_SLOT.test(how));
+    return other ? 2 : 0;
+  };
+  const rising = (ranks) => ranks.every((r, i) => !i || r >= ranks[i - 1]);
+  for (const dex of GAMES) {
+    const boxes = dex.extraBoxes.map((b) => b.pokemon.map(rank));
+    boxes.forEach((ranks, i) =>
+      assert.ok(rising(ranks), `${dex.name} ${dex.extraBoxes[i].title}`),
+    );
+    assert.ok(rising(boxes.map(([first]) => first)), dex.name);
+  }
+});
 
 test('every Pokemon and game has its picture', async () => {
   const files = async (folder) =>
@@ -1613,7 +1682,8 @@ test('Bank: each Pokémon is filled by every game of its own generation', () => 
 
 test('Bank: has the special boxes of every game and not the ones for catching', () => {
   const SPECIAL =
-    /^(Unown|Other forms|Vivillon|Cosplay Pikachu|Special Pikachu|Pikachu in a cap|My Pokémon Ranch|Dream Radar|In-game|Event-exclusive|Dream World promotions)/;
+    /^(Unown|Other forms|Vivillon|Cosplay Pikachu|Special Pikachu|Pikachu in a cap|Ranch|Dream Radar|In-game|Event-exclusive|Dream World promotions)/;
+  const slot2 = (p) => p.locations.some(({ how }) => GBA_SLOT.test(how));
   const filled = new Set(
     bank.extraBoxes
       .flatMap((box) => box.pokemon)
@@ -1625,12 +1695,13 @@ test('Bank: has the special boxes of every game and not the ones for catching', 
     for (const { title, pokemon } of dex.extraBoxes)
       for (const p of pokemon) {
         // Unown only fills from the generation that a form came in
-        const has = title.startsWith('Unown')
-          ? looks.has(p.slug)
-          : filled.has(`${dex.game} ${p.no}`);
+        const has =
+          p.nationalNo === 201
+            ? looks.has(p.slug)
+            : filled.has(`${dex.game} ${p.no}`);
         assert.equal(
           has,
-          SPECIAL.test(title),
+          SPECIAL.test(title) && !slot2(p),
           `${dex.game} ${title} ${p.name}`,
         );
       }

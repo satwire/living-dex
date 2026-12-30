@@ -175,34 +175,10 @@ export const alolaForms = (first, night, level, zygarde) => [
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  islandScan(ISLAND_SCAN),
   {
     title: 'Other forms',
     entries: alolaForms(1046, 'Moon', 30, 'Assembled from 10 Zygarde Cells'),
-  },
-  {
-    title: 'Special Pikachu and Greninja',
-    entries: [
-      cap(1039, 'Original', 1),
-      cap(1040, 'Hoenn', 6),
-      cap(1041, 'Sinnoh', 9),
-      cap(1042, 'Unova', 13),
-      cap(1043, 'Kalos', 17),
-      cap(1044, 'Alola', 19),
-      {
-        no: 1045,
-        species: 'greninja',
-        form: 'greninja-battle-bond',
-        sprite: 'greninja-ash',
-        name: 'Ash-Greninja',
-        formGeneration: 7,
-        source: 'special-demo',
-        kind: 'gift',
-        level: 36,
-        where: 'Special Demo Version',
-        how: 'Sent over by Professor Kukui in the demo of Sun and Moon',
-        note: 'It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo.',
-      },
-    ],
   },
   {
     title: 'In-game trades',
@@ -261,7 +237,31 @@ const EXTRA_BOXES = [
       },
     ],
   },
-  islandScan(ISLAND_SCAN),
+  {
+    title: 'Special Pikachu and Greninja',
+    entries: [
+      cap(1039, 'Original', 1),
+      cap(1040, 'Hoenn', 6),
+      cap(1041, 'Sinnoh', 9),
+      cap(1042, 'Unova', 13),
+      cap(1043, 'Kalos', 17),
+      cap(1044, 'Alola', 19),
+      {
+        no: 1045,
+        species: 'greninja',
+        form: 'greninja-battle-bond',
+        sprite: 'greninja-ash',
+        name: 'Ash-Greninja',
+        formGeneration: 7,
+        source: 'special-demo',
+        kind: 'gift',
+        level: 36,
+        where: 'Special Demo Version',
+        how: 'Sent over by Professor Kukui in the demo of Sun and Moon',
+        note: 'It only takes this form in battle, after it makes a Pokémon faint, and looks like any other Greninja in a box. The Nintendo eShop no longer has the demo.',
+      },
+    ],
+  },
 ];
 
 export default {

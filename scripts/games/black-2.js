@@ -199,7 +199,7 @@ const therian = (no, species, how) =>
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
-  // The order must stay because the numbers count up
+  // The order in each list must stay because the numbers count up
   {
     title: 'Hidden Grottoes and Nature Preserve',
     entries: [
@@ -234,9 +234,6 @@ const EXTRA_BOXES = [
         days: 'On Thursdays (White 2 only)',
         evolution: 'Evolve a female Frillish at level 40',
       }),
-      therian(1211, 'tornadus', 'After collecting 400 Dream Orbs'),
-      therian(1212, 'thundurus', 'After catching Tornadus'),
-      therian(1213, 'landorus', 'After catching Thundurus'),
       look(1214, 'keldeo', 'resolute', 'Resolute Form', {
         event: true,
         kind: 'change',
@@ -244,56 +241,9 @@ const EXTRA_BOXES = [
         how: 'Let Keldeo learn Secret Sword at the rock in the Pledge Grove',
         note: 'Keldeo itself needed a Nintendo event in 2012 and 2013.',
       }),
-    ],
-  },
-  { title: 'Dream World 1', entries: dreamWorld(1130, DREAM_1) },
-  { title: 'Dream World 2', entries: dreamWorld(1159, DREAM_2) },
-  {
-    title: 'Dream World promotions',
-    entries: [
-      promotion(1195, 'pikachu', 10, 'in 2012 and 2013'),
-      promotion(1196, 'turtwig', 10, 'in 2012 and 2013'),
-      promotion(1197, 'chimchar', 10, 'in 2012 and 2013'),
-      promotion(1198, 'piplup', 10, 'in 2012 and 2013'),
-      promotion(1199, 'scizor', 10, 'in 2012 and 2013'),
-      promotion(1200, 'garchomp', 48, 'in 2013'),
-    ],
-  },
-  {
-    title: 'Dream Radar',
-    entries: [
-      radar(1187, 'porygon', 'Sent over with Nintendo 3DS Link'),
-      radar(
-        1188,
-        'hoothoot',
-        'With Special Extension C, which a button code opens',
-      ),
-      radar(1189, 'smoochum', 'Sent over with Nintendo 3DS Link'),
-      radar(
-        1190,
-        'lugia',
-        'With a SoulSilver cartridge in the Nintendo 3DS, after catching Landorus',
-      ),
-      radar(
-        1191,
-        'ho-oh',
-        'With a HeartGold cartridge in the Nintendo 3DS, after catching Landorus',
-      ),
-      radar(
-        1192,
-        'dialga',
-        'With a Diamond cartridge in the Nintendo 3DS, after catching Landorus',
-      ),
-      radar(
-        1193,
-        'palkia',
-        'With a Pearl cartridge in the Nintendo 3DS, after catching Landorus',
-      ),
-      radar(
-        1194,
-        'giratina',
-        'With a Platinum cartridge in the Nintendo 3DS, after catching Landorus',
-      ),
+      therian(1211, 'tornadus', 'After collecting 400 Dream Orbs'),
+      therian(1212, 'thundurus', 'After catching Tornadus'),
+      therian(1213, 'landorus', 'After catching Thundurus'),
     ],
   },
   {
@@ -500,6 +450,56 @@ const EXTRA_BOXES = [
         where: 'Twist Mountain',
         how: 'Requires Regirock, Regice, and Registeel in the party (only one)',
       },
+    ],
+  },
+  {
+    title: 'Dream World promotions',
+    entries: [
+      promotion(1195, 'pikachu', 10, 'in 2012 and 2013'),
+      promotion(1196, 'turtwig', 10, 'in 2012 and 2013'),
+      promotion(1197, 'chimchar', 10, 'in 2012 and 2013'),
+      promotion(1198, 'piplup', 10, 'in 2012 and 2013'),
+      promotion(1199, 'scizor', 10, 'in 2012 and 2013'),
+      promotion(1200, 'garchomp', 48, 'in 2013'),
+    ],
+  },
+  { title: 'Dream World 1', entries: dreamWorld(1130, DREAM_1) },
+  { title: 'Dream World 2', entries: dreamWorld(1159, DREAM_2) },
+  {
+    title: 'Dream Radar',
+    entries: [
+      radar(1187, 'porygon', 'Sent over with Nintendo 3DS Link'),
+      radar(
+        1188,
+        'hoothoot',
+        'With Special Extension C, which a button code opens',
+      ),
+      radar(1189, 'smoochum', 'Sent over with Nintendo 3DS Link'),
+      radar(
+        1190,
+        'lugia',
+        'With a SoulSilver cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1191,
+        'ho-oh',
+        'With a HeartGold cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1192,
+        'dialga',
+        'With a Diamond cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1193,
+        'palkia',
+        'With a Pearl cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
+      radar(
+        1194,
+        'giratina',
+        'With a Platinum cartridge in the Nintendo 3DS, after catching Landorus',
+      ),
     ],
   },
 ];

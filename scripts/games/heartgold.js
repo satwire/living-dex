@@ -255,7 +255,7 @@ const hall = (letter) => {
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
-  // The order must stay because the numbers count up
+  // The order in each list must stay because the numbers count up
   { title: 'Swarms', entries: wild(1025, SWARMS) },
   {
     title: 'Headbutt and Bug-Catching Contest',
@@ -516,4 +516,16 @@ export default {
     ),
   special: SPECIAL,
   extraBoxes: EXTRA_BOXES,
+  // The games only have 18 boxes
+  merge: {
+    'Swarms, Headbutt, and Bug Contest': [
+      'Swarms',
+      'Headbutt and Bug-Catching Contest',
+    ],
+    'Other forms, trades, and events': [
+      'Other forms',
+      'In-game trades',
+      'In-game events',
+    ],
+  },
 };

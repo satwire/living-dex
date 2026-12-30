@@ -242,7 +242,7 @@ const flowers = (first) => {
 const SIZES = ['small', 'large', 'super'];
 
 const EXTRA_BOXES = [
-  // The order must stay because the numbers count up
+  // The order in each list must stay because the numbers count up
   {
     title: 'Friend Safari, first slot',
     entries: safari(1010, SAFARI_1, CODE),

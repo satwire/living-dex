@@ -353,4 +353,12 @@ export default {
   renamed: { 'Bell Tower': 'Tin Tower' },
   special: SPECIAL,
   extraBoxes: EXTRA_BOXES,
+  // The game only has 14 boxes
+  merge: {
+    'Unown U–Z, trades, and events': [
+      'Unown U–Z',
+      'In-game trades',
+      'In-game events',
+    ],
+  },
 };

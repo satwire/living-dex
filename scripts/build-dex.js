@@ -760,9 +760,23 @@ async function build(config) {
     pokemon,
     extraBoxes,
   };
-  await save(out);
+  await save({ ...out, extraBoxes: mergeBoxes(extraBoxes, config.merge) });
+  // Bank needs each kind on its own
   return out;
 }
+
+/** Extra boxes with the small ones put together. */
+const mergeBoxes = (boxes, merge = {}) =>
+  Object.entries(
+    Object.groupBy(
+      boxes,
+      ({ title }) =>
+        Object.keys(merge).find((name) => merge[name].includes(title)) ?? title,
+    ),
+  ).map(([title, same]) => ({
+    title,
+    pokemon: same.flatMap((box) => box.pokemon),
+  }));
 
 /** Evolution into each species with where it starts and whether it is a trade. */
 function findEvolutions(raw, names, { generation, versions, versionGroup }) {

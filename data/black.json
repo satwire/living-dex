@@ -8658,6 +8658,744 @@
             ]
         },
         {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 548,
+                    "slug": "petilil",
+                    "name": "Petilil",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Own Tempo"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "only",
+                    "tradeFrom": ["black"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Trade a Cottonee for Lillil"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 546,
+                    "slug": "cottonee",
+                    "name": "Cottonee",
+                    "types": ["grass"],
+                    "abilities": ["Prankster", "Infiltrator"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "only",
+                    "tradeFrom": ["white"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Trade a Petilil for Fluffee"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 550,
+                    "slug": "basculin",
+                    "name": "Basculin",
+                    "types": ["water"],
+                    "abilities": ["Reckless", "Adaptability"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "only",
+                    "tradeFrom": ["black"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Trade a Minccino for Redeye"
+                        }
+                    ],
+                    "note": "It is the red-striped one."
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 550,
+                    "slug": "basculin-blue-striped",
+                    "name": "Basculin",
+                    "types": ["water"],
+                    "abilities": ["Rock Head", "Adaptability"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "only",
+                    "tradeFrom": ["white"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Driftveil City",
+                            "how": "Trade a Minccino for Blueeye"
+                        }
+                    ],
+                    "note": "It is the blue-striped one."
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 587,
+                    "slug": "emolga",
+                    "name": "Emolga",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Motor Drive",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 7",
+                            "how": "Trade a Boldore for Minipete"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 479,
+                    "slug": "rotom",
+                    "name": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 15",
+                            "how": "Trade a Ditto for Eeks"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 446,
+                    "slug": "munchlax",
+                    "name": "Munchlax",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Thick Fat"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Undella Town",
+                            "how": "Trade a Cinccino for Gorge, in summer"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1008,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Dream World promotions",
+            "pokemon": [
+                {
+                    "no": 1279,
+                    "nationalNo": 134,
+                    "slug": "vaporeon",
+                    "name": "Vaporeon",
+                    "types": ["water"],
+                    "abilities": ["Water Absorb"],
+                    "hiddenAbility": "Hydration",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1280,
+                    "nationalNo": 135,
+                    "slug": "jolteon",
+                    "name": "Jolteon",
+                    "types": ["electric"],
+                    "abilities": ["Volt Absorb"],
+                    "hiddenAbility": "Quick Feet",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1281,
+                    "nationalNo": 136,
+                    "slug": "flareon",
+                    "name": "Flareon",
+                    "types": ["fire"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Guts",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1282,
+                    "nationalNo": 196,
+                    "slug": "espeon",
+                    "name": "Espeon",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize"],
+                    "hiddenAbility": "Magic Bounce",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1283,
+                    "nationalNo": 197,
+                    "slug": "umbreon",
+                    "name": "Umbreon",
+                    "types": ["dark"],
+                    "abilities": ["Synchronize"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1284,
+                    "nationalNo": 470,
+                    "slug": "leafeon",
+                    "name": "Leafeon",
+                    "types": ["grass"],
+                    "abilities": ["Leaf Guard"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1285,
+                    "nationalNo": 471,
+                    "slug": "glaceon",
+                    "name": "Glaceon",
+                    "types": ["ice"],
+                    "abilities": ["Snow Cloak"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1286,
+                    "nationalNo": 1,
+                    "slug": "bulbasaur",
+                    "name": "Bulbasaur",
+                    "types": ["grass", "poison"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1287,
+                    "nationalNo": 4,
+                    "slug": "charmander",
+                    "name": "Charmander",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Solar Power",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1288,
+                    "nationalNo": 7,
+                    "slug": "squirtle",
+                    "name": "Squirtle",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Rain Dish",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1289,
+                    "nationalNo": 387,
+                    "slug": "turtwig",
+                    "name": "Turtwig",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1290,
+                    "nationalNo": 390,
+                    "slug": "chimchar",
+                    "name": "Chimchar",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1291,
+                    "nationalNo": 393,
+                    "slug": "piplup",
+                    "name": "Piplup",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Defiant",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1292,
+                    "nationalNo": 493,
+                    "slug": "arceus",
+                    "name": "Arceus",
+                    "types": ["normal"],
+                    "abilities": ["Multitype"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 100,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1293,
+                    "nationalNo": 252,
+                    "slug": "treecko",
+                    "name": "Treecko",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Unburden",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1294,
+                    "nationalNo": 255,
+                    "slug": "torchic",
+                    "name": "Torchic",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Speed Boost",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1295,
+                    "nationalNo": 258,
+                    "slug": "mudkip",
+                    "name": "Mudkip",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Damp",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1296,
+                    "nationalNo": 468,
+                    "slug": "togekiss",
+                    "name": "Togekiss",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1297,
+                    "nationalNo": 384,
+                    "slug": "rayquaza",
+                    "name": "Rayquaza",
+                    "types": ["dragon", "flying"],
+                    "abilities": ["Air Lock"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011, only in South Korea"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1298,
+                    "nationalNo": 354,
+                    "slug": "banette",
+                    "name": "Banette",
+                    "types": ["ghost"],
+                    "abilities": ["Insomnia", "Frisk"],
+                    "hiddenAbility": "Cursed Body",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 37,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1299,
+                    "nationalNo": 242,
+                    "slug": "blissey",
+                    "name": "Blissey",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Healer",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1300,
+                    "nationalNo": 448,
+                    "slug": "lucario",
+                    "name": "Lucario",
+                    "types": ["fighting", "steel"],
+                    "abilities": ["Steadfast", "Inner Focus"],
+                    "hiddenAbility": "Justified",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1301,
+                    "nationalNo": 189,
+                    "slug": "jumpluff",
+                    "name": "Jumpluff",
+                    "types": ["grass", "flying"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 27,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013, only in South Korea"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1302,
+                    "nationalNo": 212,
+                    "slug": "scizor",
+                    "name": "Scizor",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Swarm", "Technician"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1303,
+                    "nationalNo": 445,
+                    "slug": "garchomp",
+                    "name": "Garchomp",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 48,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                }
+            ]
+        },
+        {
             "title": "Dream World 1",
             "pokemon": [
                 {
@@ -10511,744 +11249,6 @@
                         }
                     ],
                     "note": "The Dream World closed in January 2014."
-                }
-            ]
-        },
-        {
-            "title": "Dream World promotions",
-            "pokemon": [
-                {
-                    "no": 1279,
-                    "nationalNo": 134,
-                    "slug": "vaporeon",
-                    "name": "Vaporeon",
-                    "types": ["water"],
-                    "abilities": ["Water Absorb"],
-                    "hiddenAbility": "Hydration",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1280,
-                    "nationalNo": 135,
-                    "slug": "jolteon",
-                    "name": "Jolteon",
-                    "types": ["electric"],
-                    "abilities": ["Volt Absorb"],
-                    "hiddenAbility": "Quick Feet",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1281,
-                    "nationalNo": 136,
-                    "slug": "flareon",
-                    "name": "Flareon",
-                    "types": ["fire"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Guts",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1282,
-                    "nationalNo": 196,
-                    "slug": "espeon",
-                    "name": "Espeon",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize"],
-                    "hiddenAbility": "Magic Bounce",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1283,
-                    "nationalNo": 197,
-                    "slug": "umbreon",
-                    "name": "Umbreon",
-                    "types": ["dark"],
-                    "abilities": ["Synchronize"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1284,
-                    "nationalNo": 470,
-                    "slug": "leafeon",
-                    "name": "Leafeon",
-                    "types": ["grass"],
-                    "abilities": ["Leaf Guard"],
-                    "hiddenAbility": "Chlorophyll",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1285,
-                    "nationalNo": 471,
-                    "slug": "glaceon",
-                    "name": "Glaceon",
-                    "types": ["ice"],
-                    "abilities": ["Snow Cloak"],
-                    "hiddenAbility": "Ice Body",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1286,
-                    "nationalNo": 1,
-                    "slug": "bulbasaur",
-                    "name": "Bulbasaur",
-                    "types": ["grass", "poison"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Chlorophyll",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1287,
-                    "nationalNo": 4,
-                    "slug": "charmander",
-                    "name": "Charmander",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Solar Power",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1288,
-                    "nationalNo": 7,
-                    "slug": "squirtle",
-                    "name": "Squirtle",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Rain Dish",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1289,
-                    "nationalNo": 387,
-                    "slug": "turtwig",
-                    "name": "Turtwig",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Shell Armor",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1290,
-                    "nationalNo": 390,
-                    "slug": "chimchar",
-                    "name": "Chimchar",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Iron Fist",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1291,
-                    "nationalNo": 393,
-                    "slug": "piplup",
-                    "name": "Piplup",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Defiant",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1292,
-                    "nationalNo": 493,
-                    "slug": "arceus",
-                    "name": "Arceus",
-                    "types": ["normal"],
-                    "abilities": ["Multitype"],
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 100,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1293,
-                    "nationalNo": 252,
-                    "slug": "treecko",
-                    "name": "Treecko",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Unburden",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1294,
-                    "nationalNo": 255,
-                    "slug": "torchic",
-                    "name": "Torchic",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Speed Boost",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1295,
-                    "nationalNo": 258,
-                    "slug": "mudkip",
-                    "name": "Mudkip",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Damp",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2010 and 2011"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1296,
-                    "nationalNo": 468,
-                    "slug": "togekiss",
-                    "name": "Togekiss",
-                    "types": ["normal", "flying"],
-                    "abilities": ["Hustle", "Serene Grace"],
-                    "hiddenAbility": "Super Luck",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link from 2010 to 2012"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1297,
-                    "nationalNo": 384,
-                    "slug": "rayquaza",
-                    "name": "Rayquaza",
-                    "types": ["dragon", "flying"],
-                    "abilities": ["Air Lock"],
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2011, only in South Korea"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1298,
-                    "nationalNo": 354,
-                    "slug": "banette",
-                    "name": "Banette",
-                    "types": ["ghost"],
-                    "abilities": ["Insomnia", "Frisk"],
-                    "hiddenAbility": "Cursed Body",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 37,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1299,
-                    "nationalNo": 242,
-                    "slug": "blissey",
-                    "name": "Blissey",
-                    "types": ["normal"],
-                    "abilities": ["Natural Cure", "Serene Grace"],
-                    "hiddenAbility": "Healer",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1300,
-                    "nationalNo": 448,
-                    "slug": "lucario",
-                    "name": "Lucario",
-                    "types": ["fighting", "steel"],
-                    "abilities": ["Steadfast", "Inner Focus"],
-                    "hiddenAbility": "Justified",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2011 and 2012"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1301,
-                    "nationalNo": 189,
-                    "slug": "jumpluff",
-                    "name": "Jumpluff",
-                    "types": ["grass", "flying"],
-                    "abilities": ["Chlorophyll", "Leaf Guard"],
-                    "hiddenAbility": "Infiltrator",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 27,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013, only in South Korea"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1302,
-                    "nationalNo": 212,
-                    "slug": "scizor",
-                    "name": "Scizor",
-                    "types": ["bug", "steel"],
-                    "abilities": ["Swarm", "Technician"],
-                    "hiddenAbility": "Light Metal",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1303,
-                    "nationalNo": 445,
-                    "slug": "garchomp",
-                    "name": "Garchomp",
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Sand Veil"],
-                    "hiddenAbility": "Rough Skin",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 48,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 548,
-                    "slug": "petilil",
-                    "name": "Petilil",
-                    "types": ["grass"],
-                    "abilities": ["Chlorophyll", "Own Tempo"],
-                    "hiddenAbility": "Leaf Guard",
-                    "source": "only",
-                    "tradeFrom": ["black"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Trade a Cottonee for Lillil"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 546,
-                    "slug": "cottonee",
-                    "name": "Cottonee",
-                    "types": ["grass"],
-                    "abilities": ["Prankster", "Infiltrator"],
-                    "hiddenAbility": "Chlorophyll",
-                    "source": "only",
-                    "tradeFrom": ["white"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Trade a Petilil for Fluffee"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 550,
-                    "slug": "basculin",
-                    "name": "Basculin",
-                    "types": ["water"],
-                    "abilities": ["Reckless", "Adaptability"],
-                    "hiddenAbility": "Mold Breaker",
-                    "source": "only",
-                    "tradeFrom": ["black"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Driftveil City",
-                            "how": "Trade a Minccino for Redeye"
-                        }
-                    ],
-                    "note": "It is the red-striped one."
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 550,
-                    "slug": "basculin-blue-striped",
-                    "name": "Basculin",
-                    "types": ["water"],
-                    "abilities": ["Rock Head", "Adaptability"],
-                    "hiddenAbility": "Mold Breaker",
-                    "source": "only",
-                    "tradeFrom": ["white"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Driftveil City",
-                            "how": "Trade a Minccino for Blueeye"
-                        }
-                    ],
-                    "note": "It is the blue-striped one."
-                },
-                {
-                    "no": 1005,
-                    "nationalNo": 587,
-                    "slug": "emolga",
-                    "name": "Emolga",
-                    "types": ["electric", "flying"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Motor Drive",
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 7",
-                            "how": "Trade a Boldore for Minipete"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1006,
-                    "nationalNo": 479,
-                    "slug": "rotom",
-                    "name": "Rotom",
-                    "types": ["electric", "ghost"],
-                    "abilities": ["Levitate"],
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 15",
-                            "how": "Trade a Ditto for Eeks"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1007,
-                    "nationalNo": 446,
-                    "slug": "munchlax",
-                    "name": "Munchlax",
-                    "types": ["normal"],
-                    "abilities": ["Pickup", "Thick Fat"],
-                    "hiddenAbility": "Gluttony",
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Undella Town",
-                            "how": "Trade a Cinccino for Gorge, in summer"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1008,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
-                        }
-                    ],
-                    "note": null
                 }
             ]
         }

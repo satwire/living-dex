@@ -189,6 +189,10 @@ export function makeBank(dexes, species, looks) {
         part: undefined,
       })).sort((a, b) => a.nationalNo - b.nationalNo),
     },
+    ...boxesOf('In-game trades', /^In-game trades$/),
+    ...boxesOf('In-game gifts', /^In-game gifts$/),
+    ...boxesOf('In-game events', /^In-game events$/),
+    ...boxesOf('Event-exclusive', /^Event-exclusive$/),
     {
       title: 'Special Pikachu and Greninja',
       pokemon: onePerLook(
@@ -200,16 +204,12 @@ export function makeBank(dexes, species, looks) {
       ).sort((a, b) => a.nationalNo - b.nationalNo),
     },
     {
-      title: 'My Pokémon Ranch and Dream Radar',
-      pokemon: onePerLook(inBoxes(/^(My Pokémon Ranch|Dream Radar)$/)),
-    },
-    ...boxesOf('In-game trades', /^In-game trades$/),
-    ...boxesOf('In-game gifts', /^In-game gifts$/),
-    ...boxesOf('In-game events', /^In-game events$/),
-    ...boxesOf('Event-exclusive', /^Event-exclusive$/),
-    {
       title: 'Dream World promotions',
       pokemon: onePerLook(inBoxes(/^Dream World promotions$/)),
+    },
+    {
+      title: 'My Pokémon Ranch and Dream Radar',
+      pokemon: onePerLook(inBoxes(/^(My Pokémon Ranch|Dream Radar)$/)),
     },
   ];
 

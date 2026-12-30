@@ -163,7 +163,7 @@ const costume = (no, form, name) => ({
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
-  // The order must stay because the numbers count up
+  // The order in each list must stay because the numbers count up
   { title: 'DexNav 1', entries: wild(1055, DEXNAV_1) },
   { title: 'DexNav 2', entries: wild(1085, DEXNAV_2) },
   {

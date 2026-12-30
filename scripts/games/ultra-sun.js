@@ -269,6 +269,9 @@ const wormholes = (first, colours) => ({
 
 // Never reuse or change a number because progress is saved under it
 const EXTRA_BOXES = [
+  islandScan(ISLAND_SCAN),
+  wormholes(1051, ['Red', 'Blue']),
+  wormholes(1081, ['Green', 'Yellow']),
   {
     title: 'Other forms',
     entries: [
@@ -288,22 +291,6 @@ const EXTRA_BOXES = [
           'Nintendo gave out this Rockruff online from November 2017 to January 2018.',
         ),
         event: true,
-      },
-    ],
-  },
-  {
-    title: 'Pikachu in a cap',
-    entries: [
-      cap(1109, 'Original', 1),
-      cap(1110, 'Hoenn', 6),
-      cap(1111, 'Sinnoh', 9),
-      cap(1112, 'Unova', 13),
-      cap(1113, 'Kalos', 17),
-      cap(1114, 'Alola', 19),
-      {
-        ...cap(1115, 'Partner', 21),
-        where: 'Pikachu Valley',
-        how: 'From a deliveryman, requires its QR Code',
       },
     ],
   },
@@ -363,7 +350,6 @@ const EXTRA_BOXES = [
       },
     ],
   },
-  islandScan(ISLAND_SCAN),
   {
     title: 'In-game events',
     entries: [
@@ -376,8 +362,22 @@ const EXTRA_BOXES = [
       },
     ],
   },
-  wormholes(1051, ['Red', 'Blue']),
-  wormholes(1081, ['Green', 'Yellow']),
+  {
+    title: 'Pikachu in a cap',
+    entries: [
+      cap(1109, 'Original', 1),
+      cap(1110, 'Hoenn', 6),
+      cap(1111, 'Sinnoh', 9),
+      cap(1112, 'Unova', 13),
+      cap(1113, 'Kalos', 17),
+      cap(1114, 'Alola', 19),
+      {
+        ...cap(1115, 'Partner', 21),
+        where: 'Pikachu Valley',
+        how: 'From a deliveryman, requires its QR Code',
+      },
+    ],
+  },
 ];
 
 export default {

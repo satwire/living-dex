@@ -8789,472 +8789,6 @@
     ],
     "extraBoxes": [
         {
-            "title": "Other forms",
-            "pokemon": [
-                {
-                    "no": 1116,
-                    "nationalNo": 741,
-                    "slug": "oricorio-pom-pom",
-                    "name": "Oricorio (Pom-Pom Style)",
-                    "species": "Oricorio",
-                    "types": ["electric", "flying"],
-                    "abilities": ["Dancer"],
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Melemele Meadow",
-                            "how": ""
-                        }
-                    ],
-                    "note": "Yellow Nectar gives any Oricorio this form."
-                },
-                {
-                    "no": 1117,
-                    "nationalNo": 741,
-                    "slug": "oricorio-pau",
-                    "name": "Oricorio (Pa'u Style)",
-                    "species": "Oricorio",
-                    "types": ["psychic", "flying"],
-                    "abilities": ["Dancer"],
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 6",
-                            "how": ""
-                        }
-                    ],
-                    "note": "Pink Nectar gives any Oricorio this form."
-                },
-                {
-                    "no": 1118,
-                    "nationalNo": 741,
-                    "slug": "oricorio-sensu",
-                    "name": "Oricorio (Sensu Style)",
-                    "species": "Oricorio",
-                    "types": ["ghost", "flying"],
-                    "abilities": ["Dancer"],
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Poni Meadow",
-                            "how": ""
-                        }
-                    ],
-                    "note": "Purple Nectar gives any Oricorio this form."
-                },
-                {
-                    "no": 1119,
-                    "nationalNo": 745,
-                    "slug": "lycanroc-midnight",
-                    "name": "Lycanroc (Midnight Form)",
-                    "species": "Lycanroc",
-                    "types": ["rock"],
-                    "abilities": ["Keen Eye", "Vital Spirit"],
-                    "hiddenAbility": "No Guard",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": "Evolve Rockruff at level 25 at night in Ultra Moon",
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Vast Poni Canyon",
-                            "how": "At night"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1120,
-                    "nationalNo": 718,
-                    "slug": "zygarde-10",
-                    "name": "Zygarde (10% Forme)",
-                    "species": "Zygarde",
-                    "formGeneration": 7,
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Aura Break"],
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 63,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 16",
-                            "how": "Gift from Dexio, after catching the one in Resolution Cave"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1121,
-                    "nationalNo": 745,
-                    "slug": "lycanroc-dusk",
-                    "name": "Lycanroc (Dusk Form)",
-                    "species": "Lycanroc",
-                    "types": ["rock"],
-                    "abilities": ["Tough Claws"],
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "evolution",
-                    "level": null,
-                    "evolution": "Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.",
-                    "tradeEvolution": false,
-                    "locations": [],
-                    "note": "Nintendo gave out this Rockruff online from November 2017 to January 2018."
-                }
-            ]
-        },
-        {
-            "title": "Pikachu in a cap",
-            "pokemon": [
-                {
-                    "no": 1109,
-                    "nationalNo": 25,
-                    "slug": "pikachu-original-cap",
-                    "name": "Pikachu (Original Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1110,
-                    "nationalNo": 25,
-                    "slug": "pikachu-hoenn-cap",
-                    "name": "Pikachu (Hoenn Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 6,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1111,
-                    "nationalNo": 25,
-                    "slug": "pikachu-sinnoh-cap",
-                    "name": "Pikachu (Sinnoh Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 9,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1112,
-                    "nationalNo": 25,
-                    "slug": "pikachu-unova-cap",
-                    "name": "Pikachu (Unova Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 13,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1113,
-                    "nationalNo": 25,
-                    "slug": "pikachu-kalos-cap",
-                    "name": "Pikachu (Kalos Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 17,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1114,
-                    "nationalNo": 25,
-                    "slug": "pikachu-alola-cap",
-                    "name": "Pikachu (Alola Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 19,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nintendo events in 2017 and 2018",
-                            "how": "Given out online with a code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                },
-                {
-                    "no": 1115,
-                    "nationalNo": 25,
-                    "slug": "pikachu-partner-cap",
-                    "name": "Pikachu (Partner Cap)",
-                    "species": "Pikachu",
-                    "formGeneration": 7,
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 21,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pikachu Valley",
-                            "how": "From a deliveryman, requires its QR Code"
-                        }
-                    ],
-                    "note": "Pikachu in a cap cannot evolve or breed."
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 701,
-                    "slug": "hawlucha",
-                    "name": "Hawlucha",
-                    "types": ["fighting", "flying"],
-                    "abilities": ["Limber", "Unburden"],
-                    "hiddenAbility": "Mold Breaker",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 2",
-                            "how": "Trade a Spearow for Cha, in the Pokémon Center"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 714,
-                    "slug": "noibat",
-                    "name": "Noibat",
-                    "types": ["flying", "dragon"],
-                    "abilities": ["Frisk", "Infiltrator"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 5",
-                            "how": "Trade a Lillipup for Noinoi, in the Pokémon Center"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 339,
-                    "slug": "barboach",
-                    "name": "Barboach",
-                    "types": ["water", "ground"],
-                    "abilities": ["Oblivious", "Anticipation"],
-                    "hiddenAbility": "Hydration",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Royal Avenue",
-                            "how": "Trade a Tentacool for Babo"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 24,
-                    "slug": "arbok",
-                    "name": "Arbok",
-                    "types": ["poison"],
-                    "abilities": ["Intimidate", "Shed Skin"],
-                    "hiddenAbility": "Unnerve",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 8",
-                            "how": "Trade a Trumbeak for Arbo, in the Pokémon Center"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1005,
-                    "nationalNo": 709,
-                    "slug": "trevenant",
-                    "name": "Trevenant",
-                    "types": ["ghost", "grass"],
-                    "abilities": ["Natural Cure", "Frisk"],
-                    "hiddenAbility": "Harvest",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Tapu Village",
-                            "how": "Trade a Phantump for Tumptump, in the Pokémon Center"
-                        }
-                    ],
-                    "note": "Tumptump is a Phantump that evolves as soon as it is traded."
-                },
-                {
-                    "no": 1006,
-                    "nationalNo": 422,
-                    "slug": "shellos",
-                    "name": "Shellos",
-                    "types": ["water"],
-                    "abilities": ["Sticky Hold", "Storm Drain"],
-                    "hiddenAbility": "Sand Force",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Seafolk Village",
-                            "how": "Trade a Granbull for Solle"
-                        }
-                    ],
-                    "note": "It is the pink one of the West Sea."
-                },
-                {
-                    "no": 1007,
-                    "nationalNo": 128,
-                    "slug": "tauros",
-                    "name": "Tauros",
-                    "types": ["normal"],
-                    "abilities": ["Intimidate", "Anger Point"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Poni Gauntlet",
-                            "how": "Trade a Bewear for Professor"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
             "title": "Island Scan",
             "pokemon": [
                 {
@@ -9866,33 +9400,6 @@
                         {
                             "where": "Ancient Poni Path",
                             "how": "Island Scan on Saturdays"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1041,
-                    "nationalNo": 101,
-                    "slug": "electrode",
-                    "name": "Electrode",
-                    "types": ["electric"],
-                    "abilities": ["Soundproof", "Static"],
-                    "hiddenAbility": "Aftermath",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Team Rocket's Castle",
-                            "how": "Disguised as an item on the floor, after the Hall of Fame"
                         }
                     ],
                     "note": null
@@ -11142,6 +10649,499 @@
                         }
                     ],
                     "note": null
+                }
+            ]
+        },
+        {
+            "title": "Other forms",
+            "pokemon": [
+                {
+                    "no": 1116,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pom-pom",
+                    "name": "Oricorio (Pom-Pom Style)",
+                    "species": "Oricorio",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Melemele Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Yellow Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1117,
+                    "nationalNo": 741,
+                    "slug": "oricorio-pau",
+                    "name": "Oricorio (Pa'u Style)",
+                    "species": "Oricorio",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 6",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Pink Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1118,
+                    "nationalNo": 741,
+                    "slug": "oricorio-sensu",
+                    "name": "Oricorio (Sensu Style)",
+                    "species": "Oricorio",
+                    "types": ["ghost", "flying"],
+                    "abilities": ["Dancer"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Poni Meadow",
+                            "how": ""
+                        }
+                    ],
+                    "note": "Purple Nectar gives any Oricorio this form."
+                },
+                {
+                    "no": 1119,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-midnight",
+                    "name": "Lycanroc (Midnight Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Keen Eye", "Vital Spirit"],
+                    "hiddenAbility": "No Guard",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": "Evolve Rockruff at level 25 at night in Ultra Moon",
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vast Poni Canyon",
+                            "how": "At night"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1120,
+                    "nationalNo": 718,
+                    "slug": "zygarde-10",
+                    "name": "Zygarde (10% Forme)",
+                    "species": "Zygarde",
+                    "formGeneration": 7,
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Aura Break"],
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 63,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 16",
+                            "how": "Gift from Dexio, after catching the one in Resolution Cave"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1121,
+                    "nationalNo": 745,
+                    "slug": "lycanroc-dusk",
+                    "name": "Lycanroc (Dusk Form)",
+                    "species": "Lycanroc",
+                    "types": ["rock"],
+                    "abilities": ["Tough Claws"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "evolution",
+                    "level": null,
+                    "evolution": "Evolve Rockruff with Own Tempo at level 25 between 5 and 6 p.m.",
+                    "tradeEvolution": false,
+                    "locations": [],
+                    "note": "Nintendo gave out this Rockruff online from November 2017 to January 2018."
+                }
+            ]
+        },
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 701,
+                    "slug": "hawlucha",
+                    "name": "Hawlucha",
+                    "types": ["fighting", "flying"],
+                    "abilities": ["Limber", "Unburden"],
+                    "hiddenAbility": "Mold Breaker",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 2",
+                            "how": "Trade a Spearow for Cha, in the Pokémon Center"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 714,
+                    "slug": "noibat",
+                    "name": "Noibat",
+                    "types": ["flying", "dragon"],
+                    "abilities": ["Frisk", "Infiltrator"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 5",
+                            "how": "Trade a Lillipup for Noinoi, in the Pokémon Center"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 339,
+                    "slug": "barboach",
+                    "name": "Barboach",
+                    "types": ["water", "ground"],
+                    "abilities": ["Oblivious", "Anticipation"],
+                    "hiddenAbility": "Hydration",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Royal Avenue",
+                            "how": "Trade a Tentacool for Babo"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 24,
+                    "slug": "arbok",
+                    "name": "Arbok",
+                    "types": ["poison"],
+                    "abilities": ["Intimidate", "Shed Skin"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 8",
+                            "how": "Trade a Trumbeak for Arbo, in the Pokémon Center"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 709,
+                    "slug": "trevenant",
+                    "name": "Trevenant",
+                    "types": ["ghost", "grass"],
+                    "abilities": ["Natural Cure", "Frisk"],
+                    "hiddenAbility": "Harvest",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Tapu Village",
+                            "how": "Trade a Phantump for Tumptump, in the Pokémon Center"
+                        }
+                    ],
+                    "note": "Tumptump is a Phantump that evolves as soon as it is traded."
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 422,
+                    "slug": "shellos",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Seafolk Village",
+                            "how": "Trade a Granbull for Solle"
+                        }
+                    ],
+                    "note": "It is the pink one of the West Sea."
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 128,
+                    "slug": "tauros",
+                    "name": "Tauros",
+                    "types": ["normal"],
+                    "abilities": ["Intimidate", "Anger Point"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Poni Gauntlet",
+                            "how": "Trade a Bewear for Professor"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1041,
+                    "nationalNo": 101,
+                    "slug": "electrode",
+                    "name": "Electrode",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "hiddenAbility": "Aftermath",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Team Rocket's Castle",
+                            "how": "Disguised as an item on the floor, after the Hall of Fame"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Pikachu in a cap",
+            "pokemon": [
+                {
+                    "no": 1109,
+                    "nationalNo": 25,
+                    "slug": "pikachu-original-cap",
+                    "name": "Pikachu (Original Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1110,
+                    "nationalNo": 25,
+                    "slug": "pikachu-hoenn-cap",
+                    "name": "Pikachu (Hoenn Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 6,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1111,
+                    "nationalNo": 25,
+                    "slug": "pikachu-sinnoh-cap",
+                    "name": "Pikachu (Sinnoh Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 9,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1112,
+                    "nationalNo": 25,
+                    "slug": "pikachu-unova-cap",
+                    "name": "Pikachu (Unova Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 13,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1113,
+                    "nationalNo": 25,
+                    "slug": "pikachu-kalos-cap",
+                    "name": "Pikachu (Kalos Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 17,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1114,
+                    "nationalNo": 25,
+                    "slug": "pikachu-alola-cap",
+                    "name": "Pikachu (Alola Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 19,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nintendo events in 2017 and 2018",
+                            "how": "Given out online with a code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
+                },
+                {
+                    "no": 1115,
+                    "nationalNo": 25,
+                    "slug": "pikachu-partner-cap",
+                    "name": "Pikachu (Partner Cap)",
+                    "species": "Pikachu",
+                    "formGeneration": 7,
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 21,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pikachu Valley",
+                            "how": "From a deliveryman, requires its QR Code"
+                        }
+                    ],
+                    "note": "Pikachu in a cap cannot evolve or breed."
                 }
             ]
         }
