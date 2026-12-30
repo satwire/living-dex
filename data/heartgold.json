@@ -7508,7 +7508,7 @@
     ],
     "extraBoxes": [
         {
-            "title": "Swarms",
+            "title": "Swarms, Headbutt, and Bug Contest",
             "pokemon": [
                 {
                     "no": 1025,
@@ -7803,12 +7803,7 @@
                         }
                     ],
                     "note": null
-                }
-            ]
-        },
-        {
-            "title": "Headbutt and Bug-Catching Contest",
-            "pokemon": [
+                },
                 {
                     "no": 1039,
                     "nationalNo": 265,
@@ -11550,7 +11545,7 @@
             ]
         },
         {
-            "title": "Other forms",
+            "title": "Other forms, trades, and events",
             "pokemon": [
                 {
                     "no": 1169,
@@ -11617,12 +11612,7 @@
                         }
                     ],
                     "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
-            "pokemon": [
+                },
                 {
                     "no": 1001,
                     "nationalNo": 95,
@@ -11832,12 +11822,7 @@
                         }
                     ],
                     "note": "She offers it after a second win against her."
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
+                },
                 {
                     "no": 1011,
                     "nationalNo": 130,

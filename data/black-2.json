@@ -10222,6 +10222,28 @@
                     "note": null
                 },
                 {
+                    "no": 1214,
+                    "nationalNo": 647,
+                    "slug": "keldeo-resolute",
+                    "name": "Keldeo (Resolute Form)",
+                    "species": "Keldeo",
+                    "types": ["water", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "change",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Let Keldeo learn Secret Sword at the rock in the Pledge Grove"
+                        }
+                    ],
+                    "note": "Keldeo itself needed a Nintendo event in 2012 and 2013."
+                },
+                {
                     "no": 1211,
                     "nationalNo": 641,
                     "slug": "tornadus-therian",
@@ -10286,28 +10308,1025 @@
                         }
                     ],
                     "note": "The Nintendo eShop no longer sells the app. The Reveal Glass changes the form too, but only the Landorus from the app unlocks it."
-                },
+                }
+            ]
+        },
+        {
+            "title": "In-game trades",
+            "pokemon": [
                 {
-                    "no": 1214,
-                    "nationalNo": 647,
-                    "slug": "keldeo-resolute",
-                    "name": "Keldeo (Resolute Form)",
-                    "species": "Keldeo",
-                    "types": ["water", "fighting"],
-                    "abilities": ["Justified"],
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "change",
+                    "no": 1001,
+                    "nationalNo": 548,
+                    "slug": "petilil",
+                    "name": "Petilil",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Own Tempo"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "trade",
                     "level": null,
                     "evolution": null,
                     "tradeEvolution": false,
                     "locations": [
                         {
-                            "where": "Floccesy Town",
-                            "how": "Let Keldeo learn Secret Sword at the rock in the Pledge Grove"
+                            "where": "Route 4",
+                            "how": "Trade a Cottonee for Petulia"
                         }
                     ],
-                    "note": "Keldeo itself needed a Nintendo event in 2012 and 2013."
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 546,
+                    "slug": "cottonee",
+                    "name": "Cottonee",
+                    "types": ["grass"],
+                    "abilities": ["Prankster", "Infiltrator"],
+                    "hiddenAbility": "Chlorophyll",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 4",
+                            "how": "Trade a Petilil for Fluffee"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 526,
+                    "slug": "gigalith",
+                    "name": "Gigalith",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 7",
+                            "how": "Trade an Emolga, in the house"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 465,
+                    "slug": "tangrowth",
+                    "name": "Tangrowth",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Leaf Guard"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Humilau City",
+                            "how": "Trade a Mantine for Tangles"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 479,
+                    "slug": "rotom",
+                    "name": "Rotom",
+                    "types": ["electric", "ghost"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 15",
+                            "how": "Trade a Ditto for Bucky"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 424,
+                    "slug": "ambipom",
+                    "name": "Ambipom",
+                    "types": ["normal"],
+                    "abilities": ["Technician", "Pickup"],
+                    "hiddenAbility": "Skill Link",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Accumula Town",
+                            "how": "Trade an Excadrill for Ambidexter"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 65,
+                    "slug": "alakazam",
+                    "name": "Alakazam",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize", "Inner Focus"],
+                    "hiddenAbility": "Magic Guard",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Accumula Town",
+                            "how": "Trade a Hippowdon for Beardy, after the trade for Ambidexter"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1008,
+                    "nationalNo": 52,
+                    "slug": "meowth",
+                    "name": "Meowth",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Technician"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1009,
+                    "nationalNo": 56,
+                    "slug": "mankey",
+                    "name": "Mankey",
+                    "types": ["fighting"],
+                    "abilities": ["Vital Spirit", "Anger Point"],
+                    "hiddenAbility": "Defiant",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1010,
+                    "nationalNo": 202,
+                    "slug": "wobbuffet",
+                    "name": "Wobbuffet",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1011,
+                    "nationalNo": 280,
+                    "slug": "ralts",
+                    "name": "Ralts",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize", "Trace"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1012,
+                    "nationalNo": 410,
+                    "slug": "shieldon",
+                    "name": "Shieldon",
+                    "types": ["rock", "steel"],
+                    "abilities": ["Sturdy"],
+                    "hiddenAbility": "Soundproof",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 408,
+                    "slug": "cranidos",
+                    "name": "Cranidos",
+                    "types": ["rock"],
+                    "abilities": ["Mold Breaker"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 111,
+                    "slug": "rhyhorn",
+                    "name": "Rhyhorn",
+                    "types": ["ground", "rock"],
+                    "abilities": ["Lightning Rod", "Rock Head"],
+                    "hiddenAbility": "Reckless",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 422,
+                    "slug": "shellos",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1016,
+                    "nationalNo": 422,
+                    "slug": "shellos-east",
+                    "name": "Shellos",
+                    "types": ["water"],
+                    "abilities": ["Sticky Hold", "Storm Drain"],
+                    "hiddenAbility": "Sand Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 303,
+                    "slug": "mawile",
+                    "name": "Mawile",
+                    "types": ["steel"],
+                    "abilities": ["Hyper Cutter", "Intimidate"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 302,
+                    "slug": "sableye",
+                    "name": "Sableye",
+                    "types": ["dark", "ghost"],
+                    "abilities": ["Keen Eye", "Stall"],
+                    "hiddenAbility": "Prankster",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1019,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1020,
+                    "nationalNo": 143,
+                    "slug": "snorlax",
+                    "name": "Snorlax",
+                    "types": ["normal"],
+                    "abilities": ["Immunity", "Thick Fat"],
+                    "hiddenAbility": "Gluttony",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1021,
+                    "nationalNo": 216,
+                    "slug": "teddiursa",
+                    "name": "Teddiursa",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Quick Feet"],
+                    "hiddenAbility": "Honey Gather",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1022,
+                    "nationalNo": 231,
+                    "slug": "phanpy",
+                    "name": "Phanpy",
+                    "types": ["ground"],
+                    "abilities": ["Pickup"],
+                    "hiddenAbility": "Sand Veil",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1023,
+                    "nationalNo": 327,
+                    "slug": "spinda",
+                    "name": "Spinda",
+                    "types": ["normal"],
+                    "abilities": ["Own Tempo", "Tangled Feet"],
+                    "hiddenAbility": "Contrary",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                },
+                {
+                    "no": 1024,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["normal"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nimbasa City",
+                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
+                        }
+                    ],
+                    "note": "It has its Hidden Ability."
+                }
+            ]
+        },
+        {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1031,
+                    "nationalNo": 440,
+                    "slug": "happiny",
+                    "name": "Happiny",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Egg from the Pokémon Breeder at the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1032,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1033,
+                    "nationalNo": 443,
+                    "slug": "gible-shiny",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the Black Tower"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1034,
+                    "nationalNo": 147,
+                    "slug": "dratini-shiny",
+                    "name": "Dratini",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Marvel Scale",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the White Treehollow"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 612,
+                    "slug": "haxorus-shiny",
+                    "name": "Haxorus",
+                    "types": ["dragon"],
+                    "abilities": ["Rivalry", "Mold Breaker"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 381,
+                    "slug": "latios",
+                    "name": "Latios",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 380,
+                    "slug": "latias",
+                    "name": "Latias",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 480,
+                    "slug": "uxie",
+                    "name": "Uxie",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1039,
+                    "nationalNo": 481,
+                    "slug": "mesprit",
+                    "name": "Mesprit",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Celestial Tower",
+                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 482,
+                    "slug": "azelf",
+                    "name": "Azelf",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 23",
+                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Reversal Mountain",
+                            "how": "Requires the Magma Stone from Route 18 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Requires the Lunar Wing from the Strange House (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 377,
+                    "slug": "regirock",
+                    "name": "Regirock",
+                    "types": ["rock"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Sturdy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 379,
+                    "slug": "registeel",
+                    "name": "Registeel",
+                    "types": ["steel"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iron Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2."
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 378,
+                    "slug": "regice",
+                    "name": "Regice",
+                    "types": ["ice"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iceberg Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2."
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "Dream World promotions",
+            "pokemon": [
+                {
+                    "no": 1195,
+                    "nationalNo": 25,
+                    "slug": "pikachu",
+                    "name": "Pikachu",
+                    "types": ["electric"],
+                    "abilities": ["Static"],
+                    "hiddenAbility": "Lightning Rod",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1196,
+                    "nationalNo": 387,
+                    "slug": "turtwig",
+                    "name": "Turtwig",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1197,
+                    "nationalNo": 390,
+                    "slug": "chimchar",
+                    "name": "Chimchar",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1198,
+                    "nationalNo": 393,
+                    "slug": "piplup",
+                    "name": "Piplup",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Defiant",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1199,
+                    "nationalNo": 212,
+                    "slug": "scizor",
+                    "name": "Scizor",
+                    "types": ["bug", "steel"],
+                    "abilities": ["Swarm", "Technician"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 10,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
+                },
+                {
+                    "no": 1200,
+                    "nationalNo": 445,
+                    "slug": "garchomp",
+                    "name": "Garchomp",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "event",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": 48,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Entree Forest",
+                            "how": "Given out on the Pokémon Global Link in 2013"
+                        }
+                    ],
+                    "note": "The Dream World closed in January 2014."
                 }
             ]
         },
@@ -11571,143 +12590,6 @@
             ]
         },
         {
-            "title": "Dream World promotions",
-            "pokemon": [
-                {
-                    "no": 1195,
-                    "nationalNo": 25,
-                    "slug": "pikachu",
-                    "name": "Pikachu",
-                    "types": ["electric"],
-                    "abilities": ["Static"],
-                    "hiddenAbility": "Lightning Rod",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1196,
-                    "nationalNo": 387,
-                    "slug": "turtwig",
-                    "name": "Turtwig",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Shell Armor",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1197,
-                    "nationalNo": 390,
-                    "slug": "chimchar",
-                    "name": "Chimchar",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Iron Fist",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1198,
-                    "nationalNo": 393,
-                    "slug": "piplup",
-                    "name": "Piplup",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Defiant",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1199,
-                    "nationalNo": 212,
-                    "slug": "scizor",
-                    "name": "Scizor",
-                    "types": ["bug", "steel"],
-                    "abilities": ["Swarm", "Technician"],
-                    "hiddenAbility": "Light Metal",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 10,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2012 and 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                },
-                {
-                    "no": 1200,
-                    "nationalNo": 445,
-                    "slug": "garchomp",
-                    "name": "Garchomp",
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Sand Veil"],
-                    "hiddenAbility": "Rough Skin",
-                    "source": "event",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": 48,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Entree Forest",
-                            "how": "Given out on the Pokémon Global Link in 2013"
-                        }
-                    ],
-                    "note": "The Dream World closed in January 2014."
-                }
-            ]
-        },
-        {
             "title": "Dream Radar",
             "pokemon": [
                 {
@@ -11885,888 +12767,6 @@
                         }
                     ],
                     "note": "Its level depends on the number of Badges, from 5 up to 40. The Nintendo eShop no longer sells the app."
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 548,
-                    "slug": "petilil",
-                    "name": "Petilil",
-                    "types": ["grass"],
-                    "abilities": ["Chlorophyll", "Own Tempo"],
-                    "hiddenAbility": "Leaf Guard",
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 4",
-                            "how": "Trade a Cottonee for Petulia"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 546,
-                    "slug": "cottonee",
-                    "name": "Cottonee",
-                    "types": ["grass"],
-                    "abilities": ["Prankster", "Infiltrator"],
-                    "hiddenAbility": "Chlorophyll",
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 4",
-                            "how": "Trade a Petilil for Fluffee"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 526,
-                    "slug": "gigalith",
-                    "name": "Gigalith",
-                    "types": ["rock"],
-                    "abilities": ["Sturdy"],
-                    "hiddenAbility": "Sand Force",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 7",
-                            "how": "Trade an Emolga, in the house"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 465,
-                    "slug": "tangrowth",
-                    "name": "Tangrowth",
-                    "types": ["grass"],
-                    "abilities": ["Chlorophyll", "Leaf Guard"],
-                    "hiddenAbility": "Regenerator",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Humilau City",
-                            "how": "Trade a Mantine for Tangles"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1005,
-                    "nationalNo": 479,
-                    "slug": "rotom",
-                    "name": "Rotom",
-                    "types": ["electric", "ghost"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 15",
-                            "how": "Trade a Ditto for Bucky"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1006,
-                    "nationalNo": 424,
-                    "slug": "ambipom",
-                    "name": "Ambipom",
-                    "types": ["normal"],
-                    "abilities": ["Technician", "Pickup"],
-                    "hiddenAbility": "Skill Link",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Accumula Town",
-                            "how": "Trade an Excadrill for Ambidexter"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1007,
-                    "nationalNo": 65,
-                    "slug": "alakazam",
-                    "name": "Alakazam",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize", "Inner Focus"],
-                    "hiddenAbility": "Magic Guard",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Accumula Town",
-                            "how": "Trade a Hippowdon for Beardy, after the trade for Ambidexter"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1008,
-                    "nationalNo": 52,
-                    "slug": "meowth",
-                    "name": "Meowth",
-                    "types": ["normal"],
-                    "abilities": ["Pickup", "Technician"],
-                    "hiddenAbility": "Unnerve",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1009,
-                    "nationalNo": 56,
-                    "slug": "mankey",
-                    "name": "Mankey",
-                    "types": ["fighting"],
-                    "abilities": ["Vital Spirit", "Anger Point"],
-                    "hiddenAbility": "Defiant",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1010,
-                    "nationalNo": 202,
-                    "slug": "wobbuffet",
-                    "name": "Wobbuffet",
-                    "types": ["psychic"],
-                    "abilities": ["Shadow Tag"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1011,
-                    "nationalNo": 280,
-                    "slug": "ralts",
-                    "name": "Ralts",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize", "Trace"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1012,
-                    "nationalNo": 410,
-                    "slug": "shieldon",
-                    "name": "Shieldon",
-                    "types": ["rock", "steel"],
-                    "abilities": ["Sturdy"],
-                    "hiddenAbility": "Soundproof",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1013,
-                    "nationalNo": 408,
-                    "slug": "cranidos",
-                    "name": "Cranidos",
-                    "types": ["rock"],
-                    "abilities": ["Mold Breaker"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1014,
-                    "nationalNo": 111,
-                    "slug": "rhyhorn",
-                    "name": "Rhyhorn",
-                    "types": ["ground", "rock"],
-                    "abilities": ["Lightning Rod", "Rock Head"],
-                    "hiddenAbility": "Reckless",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1015,
-                    "nationalNo": 422,
-                    "slug": "shellos",
-                    "name": "Shellos",
-                    "types": ["water"],
-                    "abilities": ["Sticky Hold", "Storm Drain"],
-                    "hiddenAbility": "Sand Force",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1016,
-                    "nationalNo": 422,
-                    "slug": "shellos-east",
-                    "name": "Shellos",
-                    "types": ["water"],
-                    "abilities": ["Sticky Hold", "Storm Drain"],
-                    "hiddenAbility": "Sand Force",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1017,
-                    "nationalNo": 303,
-                    "slug": "mawile",
-                    "name": "Mawile",
-                    "types": ["steel"],
-                    "abilities": ["Hyper Cutter", "Intimidate"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1018,
-                    "nationalNo": 302,
-                    "slug": "sableye",
-                    "name": "Sableye",
-                    "types": ["dark", "ghost"],
-                    "abilities": ["Keen Eye", "Stall"],
-                    "hiddenAbility": "Prankster",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1019,
-                    "nationalNo": 442,
-                    "slug": "spiritomb",
-                    "name": "Spiritomb",
-                    "types": ["ghost", "dark"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Infiltrator",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1020,
-                    "nationalNo": 143,
-                    "slug": "snorlax",
-                    "name": "Snorlax",
-                    "types": ["normal"],
-                    "abilities": ["Immunity", "Thick Fat"],
-                    "hiddenAbility": "Gluttony",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1021,
-                    "nationalNo": 216,
-                    "slug": "teddiursa",
-                    "name": "Teddiursa",
-                    "types": ["normal"],
-                    "abilities": ["Pickup", "Quick Feet"],
-                    "hiddenAbility": "Honey Gather",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1022,
-                    "nationalNo": 231,
-                    "slug": "phanpy",
-                    "name": "Phanpy",
-                    "types": ["ground"],
-                    "abilities": ["Pickup"],
-                    "hiddenAbility": "Sand Veil",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1023,
-                    "nationalNo": 327,
-                    "slug": "spinda",
-                    "name": "Spinda",
-                    "types": ["normal"],
-                    "abilities": ["Own Tempo", "Tangled Feet"],
-                    "hiddenAbility": "Contrary",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                },
-                {
-                    "no": 1024,
-                    "nationalNo": 175,
-                    "slug": "togepi",
-                    "name": "Togepi",
-                    "types": ["normal"],
-                    "abilities": ["Hustle", "Serene Grace"],
-                    "hiddenAbility": "Super Luck",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nimbasa City",
-                            "how": "Trade any Pokémon with Yancy or Curtis, after about 50 Xtransceiver calls"
-                        }
-                    ],
-                    "note": "It has its Hidden Ability."
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1031,
-                    "nationalNo": 440,
-                    "slug": "happiny",
-                    "name": "Happiny",
-                    "types": ["normal"],
-                    "abilities": ["Natural Cure", "Serene Grace"],
-                    "hiddenAbility": "Friend Guard",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Egg from the Pokémon Breeder at the gate"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1032,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1033,
-                    "nationalNo": 443,
-                    "slug": "gible-shiny",
-                    "name": "Gible",
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Sand Veil"],
-                    "hiddenAbility": "Rough Skin",
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the Black Tower"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1034,
-                    "nationalNo": 147,
-                    "slug": "dratini-shiny",
-                    "name": "Dratini",
-                    "types": ["dragon"],
-                    "abilities": ["Shed Skin"],
-                    "hiddenAbility": "Marvel Scale",
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the White Treehollow"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1035,
-                    "nationalNo": 612,
-                    "slug": "haxorus-shiny",
-                    "name": "Haxorus",
-                    "types": ["dragon"],
-                    "abilities": ["Rivalry", "Mold Breaker"],
-                    "hiddenAbility": "Unnerve",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nature Preserve",
-                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1036,
-                    "nationalNo": 381,
-                    "slug": "latios",
-                    "name": "Latios",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1037,
-                    "nationalNo": 380,
-                    "slug": "latias",
-                    "name": "Latias",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1038,
-                    "nationalNo": 480,
-                    "slug": "uxie",
-                    "name": "Uxie",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1039,
-                    "nationalNo": 481,
-                    "slug": "mesprit",
-                    "name": "Mesprit",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Celestial Tower",
-                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1040,
-                    "nationalNo": 482,
-                    "slug": "azelf",
-                    "name": "Azelf",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 23",
-                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1041,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Reversal Mountain",
-                            "how": "Requires the Magma Stone from Route 18 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1042,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Requires the Lunar Wing from the Strange House (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1043,
-                    "nationalNo": 377,
-                    "slug": "regirock",
-                    "name": "Regirock",
-                    "types": ["rock"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Sturdy",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1044,
-                    "nationalNo": 379,
-                    "slug": "registeel",
-                    "name": "Registeel",
-                    "types": ["steel"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Light Metal",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iron Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2."
-                },
-                {
-                    "no": 1045,
-                    "nationalNo": 378,
-                    "slug": "regice",
-                    "name": "Regice",
-                    "types": ["ice"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Ice Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iceberg Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2."
-                },
-                {
-                    "no": 1046,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Twist Mountain",
-                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
-                        }
-                    ],
-                    "note": null
                 }
             ]
         }

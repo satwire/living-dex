@@ -8069,639 +8069,6 @@
             ]
         },
         {
-            "title": "Game Boy Advance slot",
-            "pokemon": [
-                {
-                    "no": 1152,
-                    "nationalNo": 10,
-                    "slug": "caterpie",
-                    "name": "Caterpie",
-                    "types": ["bug"],
-                    "abilities": ["Shield Dust"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 204",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1153,
-                    "nationalNo": 11,
-                    "slug": "metapod",
-                    "name": "Metapod",
-                    "types": ["bug"],
-                    "abilities": ["Shed Skin"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1154,
-                    "nationalNo": 23,
-                    "slug": "ekans",
-                    "name": "Ekans",
-                    "types": ["poison"],
-                    "abilities": ["Intimidate", "Shed Skin"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 212",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1155,
-                    "nationalNo": 24,
-                    "slug": "arbok",
-                    "name": "Arbok",
-                    "types": ["poison"],
-                    "abilities": ["Intimidate", "Shed Skin"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Great Marsh",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1156,
-                    "nationalNo": 58,
-                    "slug": "growlithe",
-                    "name": "Growlithe",
-                    "types": ["fire"],
-                    "abilities": ["Intimidate", "Flash Fire"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 201",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 202",
-                            "how": "With FireRed in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1157,
-                    "nationalNo": 13,
-                    "slug": "weedle",
-                    "name": "Weedle",
-                    "types": ["bug", "poison"],
-                    "abilities": ["Shield Dust"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 204",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1158,
-                    "nationalNo": 14,
-                    "slug": "kakuna",
-                    "name": "Kakuna",
-                    "types": ["bug", "poison"],
-                    "abilities": ["Shed Skin"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1159,
-                    "nationalNo": 27,
-                    "slug": "sandshrew",
-                    "name": "Sandshrew",
-                    "types": ["ground"],
-                    "abilities": ["Sand Veil"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Wayward Cave",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1160,
-                    "nationalNo": 28,
-                    "slug": "sandslash",
-                    "name": "Sandslash",
-                    "types": ["ground"],
-                    "abilities": ["Sand Veil"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 228",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1161,
-                    "nationalNo": 37,
-                    "slug": "vulpix",
-                    "name": "Vulpix",
-                    "types": ["fire"],
-                    "abilities": ["Flash Fire"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 209",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 214",
-                            "how": "With LeafGreen in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1162,
-                    "nationalNo": 273,
-                    "slug": "seedot",
-                    "name": "Seedot",
-                    "types": ["grass"],
-                    "abilities": ["Chlorophyll", "Early Bird"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 203",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 204",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 210",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1163,
-                    "nationalNo": 274,
-                    "slug": "nuzleaf",
-                    "name": "Nuzleaf",
-                    "types": ["grass", "dark"],
-                    "abilities": ["Chlorophyll", "Early Bird"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 210",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 229",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1164,
-                    "nationalNo": 303,
-                    "slug": "mawile",
-                    "name": "Mawile",
-                    "types": ["steel"],
-                    "abilities": ["Hyper Cutter", "Intimidate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Iron Island",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1165,
-                    "nationalNo": 335,
-                    "slug": "zangoose",
-                    "name": "Zangoose",
-                    "types": ["normal"],
-                    "abilities": ["Immunity"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 208",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 210",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1166,
-                    "nationalNo": 338,
-                    "slug": "solrock",
-                    "name": "Solrock",
-                    "types": ["rock", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Mt. Coronet",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Sendoff Spring",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Turnback Cave",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Verity",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Valor",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Acuity",
-                            "how": "With Ruby in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1167,
-                    "nationalNo": 270,
-                    "slug": "lotad",
-                    "name": "Lotad",
-                    "types": ["water", "grass"],
-                    "abilities": ["Swift Swim", "Rain Dish"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 203",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 204",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 205",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 212",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1168,
-                    "nationalNo": 271,
-                    "slug": "lombre",
-                    "name": "Lombre",
-                    "types": ["water", "grass"],
-                    "abilities": ["Swift Swim", "Rain Dish"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 212",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 229",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1169,
-                    "nationalNo": 302,
-                    "slug": "sableye",
-                    "name": "Sableye",
-                    "types": ["dark", "ghost"],
-                    "abilities": ["Keen Eye", "Stall"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Iron Island",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1170,
-                    "nationalNo": 336,
-                    "slug": "seviper",
-                    "name": "Seviper",
-                    "types": ["poison"],
-                    "abilities": ["Shed Skin"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 208",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 210",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1171,
-                    "nationalNo": 337,
-                    "slug": "lunatone",
-                    "name": "Lunatone",
-                    "types": ["rock", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Mt. Coronet",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Sendoff Spring",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Turnback Cave",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Verity",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Valor",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Lake Acuity",
-                            "how": "With Sapphire in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1172,
-                    "nationalNo": 204,
-                    "slug": "pineco",
-                    "name": "Pineco",
-                    "types": ["bug"],
-                    "abilities": ["Sturdy"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna Forest",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 203",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 204",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 210",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 229",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1173,
-                    "nationalNo": 213,
-                    "slug": "shuckle",
-                    "name": "Shuckle",
-                    "types": ["bug", "rock"],
-                    "abilities": ["Sturdy", "Gluttony"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 224",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1174,
-                    "nationalNo": 216,
-                    "slug": "teddiursa",
-                    "name": "Teddiursa",
-                    "types": ["normal"],
-                    "abilities": ["Pickup", "Quick Feet"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lake Acuity",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 211",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1175,
-                    "nationalNo": 217,
-                    "slug": "ursaring",
-                    "name": "Ursaring",
-                    "types": ["normal"],
-                    "abilities": ["Guts", "Quick Feet"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "wild",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Acuity Lakefront",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 216",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        },
-                        {
-                            "where": "Route 217",
-                            "how": "With Emerald in slot 2 and the National Dex"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
             "title": "Unown",
             "pokemon": [
                 {
@@ -9630,75 +8997,7 @@
             ]
         },
         {
-            "title": "My Pokémon Ranch",
-            "pokemon": [
-                {
-                    "no": 1204,
-                    "nationalNo": 360,
-                    "slug": "wynaut",
-                    "name": "Wynaut",
-                    "types": ["psychic"],
-                    "abilities": ["Shadow Tag"],
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade a Pokémon that Hayley wants"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
-                },
-                {
-                    "no": 1205,
-                    "nationalNo": 489,
-                    "slug": "phione",
-                    "name": "Phione",
-                    "types": ["water"],
-                    "abilities": ["Hydration"],
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade a Leafeon to Hayley once the ranch has 250 Pokémon"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
-                },
-                {
-                    "no": 1206,
-                    "nationalNo": 151,
-                    "slug": "mew",
-                    "name": "Mew",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize"],
-                    "source": "pokemon-ranch",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "My Pokémon Ranch",
-                            "how": "Trade an Egg to Hayley once the ranch has 999 Pokémon"
-                        }
-                    ],
-                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
+            "title": "In-game trades and events",
             "pokemon": [
                 {
                     "no": 1001,
@@ -9783,12 +9082,7 @@
                         }
                     ],
                     "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
+                },
                 {
                     "no": 1019,
                     "nationalNo": 485,
@@ -10045,6 +9339,702 @@
                         }
                     ],
                     "note": "Nintendo never gave out the Azure Flute, so this one was never officially available."
+                }
+            ]
+        },
+        {
+            "title": "Ranch and Game Boy Advance slot",
+            "pokemon": [
+                {
+                    "no": 1204,
+                    "nationalNo": 360,
+                    "slug": "wynaut",
+                    "name": "Wynaut",
+                    "types": ["psychic"],
+                    "abilities": ["Shadow Tag"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Pokémon that Hayley wants"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                },
+                {
+                    "no": 1205,
+                    "nationalNo": 489,
+                    "slug": "phione",
+                    "name": "Phione",
+                    "types": ["water"],
+                    "abilities": ["Hydration"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade a Leafeon to Hayley once the ranch has 250 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                },
+                {
+                    "no": 1206,
+                    "nationalNo": 151,
+                    "slug": "mew",
+                    "name": "Mew",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize"],
+                    "source": "pokemon-ranch",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "My Pokémon Ranch",
+                            "how": "Trade an Egg to Hayley once the ranch has 999 Pokémon"
+                        }
+                    ],
+                    "note": "Only the Japanese version works with Platinum. The others work with Diamond and Pearl, which can trade it over."
+                },
+                {
+                    "no": 1152,
+                    "nationalNo": 10,
+                    "slug": "caterpie",
+                    "name": "Caterpie",
+                    "types": ["bug"],
+                    "abilities": ["Shield Dust"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 204",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1153,
+                    "nationalNo": 11,
+                    "slug": "metapod",
+                    "name": "Metapod",
+                    "types": ["bug"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1154,
+                    "nationalNo": 23,
+                    "slug": "ekans",
+                    "name": "Ekans",
+                    "types": ["poison"],
+                    "abilities": ["Intimidate", "Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 212",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1155,
+                    "nationalNo": 24,
+                    "slug": "arbok",
+                    "name": "Arbok",
+                    "types": ["poison"],
+                    "abilities": ["Intimidate", "Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Great Marsh",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1156,
+                    "nationalNo": 58,
+                    "slug": "growlithe",
+                    "name": "Growlithe",
+                    "types": ["fire"],
+                    "abilities": ["Intimidate", "Flash Fire"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 201",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 202",
+                            "how": "With FireRed in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1157,
+                    "nationalNo": 13,
+                    "slug": "weedle",
+                    "name": "Weedle",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shield Dust"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 204",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1158,
+                    "nationalNo": 14,
+                    "slug": "kakuna",
+                    "name": "Kakuna",
+                    "types": ["bug", "poison"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1159,
+                    "nationalNo": 27,
+                    "slug": "sandshrew",
+                    "name": "Sandshrew",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Wayward Cave",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1160,
+                    "nationalNo": 28,
+                    "slug": "sandslash",
+                    "name": "Sandslash",
+                    "types": ["ground"],
+                    "abilities": ["Sand Veil"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 228",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1161,
+                    "nationalNo": 37,
+                    "slug": "vulpix",
+                    "name": "Vulpix",
+                    "types": ["fire"],
+                    "abilities": ["Flash Fire"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 209",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 214",
+                            "how": "With LeafGreen in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1162,
+                    "nationalNo": 273,
+                    "slug": "seedot",
+                    "name": "Seedot",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 203",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 204",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 210",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1163,
+                    "nationalNo": 274,
+                    "slug": "nuzleaf",
+                    "name": "Nuzleaf",
+                    "types": ["grass", "dark"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 210",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 229",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1164,
+                    "nationalNo": 303,
+                    "slug": "mawile",
+                    "name": "Mawile",
+                    "types": ["steel"],
+                    "abilities": ["Hyper Cutter", "Intimidate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Iron Island",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1165,
+                    "nationalNo": 335,
+                    "slug": "zangoose",
+                    "name": "Zangoose",
+                    "types": ["normal"],
+                    "abilities": ["Immunity"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 208",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 210",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1166,
+                    "nationalNo": 338,
+                    "slug": "solrock",
+                    "name": "Solrock",
+                    "types": ["rock", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Coronet",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Sendoff Spring",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Turnback Cave",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Verity",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Valor",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Acuity",
+                            "how": "With Ruby in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1167,
+                    "nationalNo": 270,
+                    "slug": "lotad",
+                    "name": "Lotad",
+                    "types": ["water", "grass"],
+                    "abilities": ["Swift Swim", "Rain Dish"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 203",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 204",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 205",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 212",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1168,
+                    "nationalNo": 271,
+                    "slug": "lombre",
+                    "name": "Lombre",
+                    "types": ["water", "grass"],
+                    "abilities": ["Swift Swim", "Rain Dish"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 212",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 229",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1169,
+                    "nationalNo": 302,
+                    "slug": "sableye",
+                    "name": "Sableye",
+                    "types": ["dark", "ghost"],
+                    "abilities": ["Keen Eye", "Stall"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Iron Island",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1170,
+                    "nationalNo": 336,
+                    "slug": "seviper",
+                    "name": "Seviper",
+                    "types": ["poison"],
+                    "abilities": ["Shed Skin"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 208",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 210",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1171,
+                    "nationalNo": 337,
+                    "slug": "lunatone",
+                    "name": "Lunatone",
+                    "types": ["rock", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Mt. Coronet",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Sendoff Spring",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Turnback Cave",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Verity",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Valor",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Lake Acuity",
+                            "how": "With Sapphire in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1172,
+                    "nationalNo": 204,
+                    "slug": "pineco",
+                    "name": "Pineco",
+                    "types": ["bug"],
+                    "abilities": ["Sturdy"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna Forest",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 203",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 204",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 210",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 229",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1173,
+                    "nationalNo": 213,
+                    "slug": "shuckle",
+                    "name": "Shuckle",
+                    "types": ["bug", "rock"],
+                    "abilities": ["Sturdy", "Gluttony"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 224",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1174,
+                    "nationalNo": 216,
+                    "slug": "teddiursa",
+                    "name": "Teddiursa",
+                    "types": ["normal"],
+                    "abilities": ["Pickup", "Quick Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake Acuity",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 211",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1175,
+                    "nationalNo": 217,
+                    "slug": "ursaring",
+                    "name": "Ursaring",
+                    "types": ["normal"],
+                    "abilities": ["Guts", "Quick Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "wild",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Acuity Lakefront",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 216",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        },
+                        {
+                            "where": "Route 217",
+                            "how": "With Emerald in slot 2 and the National Dex"
+                        }
+                    ],
+                    "note": null
                 }
             ]
         }
