@@ -514,7 +514,7 @@ body:not(.ready) :is(main, .legal) {
 }
 .count {
     align-self: center;
-    margin-right: 14px;
+    margin: 0 14px 0 6px;
     font-size: 17px;
     font-variant-numeric: tabular-nums;
 }
@@ -763,18 +763,22 @@ body:not(.dim) .gen {
     line-height: 1.1;
 }
 .small .box-title small {
+    /* One line because the bar has no room for more */
+    display: block;
+    max-width: 100%;
     margin: 0;
+    overflow: hidden;
     font-size: 10.5px;
-    line-height: 1;
-    text-wrap: balance;
-    white-space: normal;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-overflow: ellipsis;
 }
 .small .count {
-    margin-right: 8px;
+    margin: 0 6px 0 4px;
     font-size: 14px;
 }
 .small .fill {
-    width: 50px;
+    width: 48px;
     font-size: 13px;
 }
 .small .slot :is(.gen, .tag) {
@@ -1776,8 +1780,11 @@ main .legal {
         align-items: center;
     }
     .box-title small {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
         line-height: 1.15;
-        text-wrap: balance;
         white-space: normal;
     }
     .box-frame {

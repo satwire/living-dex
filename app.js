@@ -315,7 +315,9 @@ function renderBoxes() {
             'h2',
             { id: `box-${i}` },
             `Box ${i + 1}`,
-            boxTitle(i) ? el('small', {}, boxTitle(i)) : null,
+            boxTitle(i)
+              ? el('small', { title: boxTitle(i) }, boxTitle(i))
+              : null,
           ),
           el('span', { class: 'count' }),
           el('button', { type: 'button', class: 'fill' }),
