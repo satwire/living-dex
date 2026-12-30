@@ -7,7 +7,7 @@
 
 This is a living dex tracker. It has 12 pages, from Yellow to Ultra Sun and Ultra Moon, each with a regional dex in boxes and its own progress, and Bank with the National Dex.
 
-Click the LivingDex logo above the games to open Bank. It has the National Dex up to Gen 7, and a Pokémon that is caught in a game of its own generation is already marked there. Others can be marked by hand. Its extra boxes have the forms of Unown, Vivillon, and other Pokémon, the Alolan forms, the special Pikachu, the in-game trades, the in-game events, and the event Pokémon of all games.
+Click the LivingDex logo to open Bank, a National Dex up to Gen 7 that fills itself from the games.
 
 **Open it at [satwire.github.io/living-dex](https://satwire.github.io/living-dex/).**
 
