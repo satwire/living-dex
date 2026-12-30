@@ -72,6 +72,7 @@ const state = {
   filter: 'all',
   query: '',
   mapOpen: false,
+  map: 0, // index in the window
   extras: false,
 };
 
@@ -476,6 +477,18 @@ const wayList = (locations) =>
     ),
   );
 
+/** All lines on how to get it. */
+const howToGet = (p) =>
+  [
+    el('strong', { class: `source ${p.source}` }, sourceText(p)),
+    p.evolution ? el('p', {}, p.evolution) : null,
+    p.source === 'trade' && p.locations.length
+      ? el('p', { class: 'more' }, `Where to find it in ${versions(p)}:`)
+      : null,
+    p.locations.length ? wayList(p.locations) : null,
+    p.note ? el('p', { class: 'note' }, p.note) : null,
+  ].filter(Boolean);
+
 /** Draw the info panel of the selected Pokémon. */
 function renderInfo() {
   const p = byNo(state.selected);
@@ -525,16 +538,7 @@ function renderInfo() {
         ),
         // Abilities came in Gen 3 and hidden ones in Gen 5
         abilities.length ? row('Ability', either(abilities)) : null,
-        row(
-          'How to get it',
-          el('strong', { class: `source ${p.source}` }, sourceText(p)),
-          p.evolution ? el('p', {}, p.evolution) : null,
-          p.source === 'trade' && p.locations.length
-            ? el('p', { class: 'more' }, `Where to find it in ${versions(p)}:`)
-            : null,
-          p.locations.length ? wayList(p.locations) : null,
-          p.note ? el('p', { class: 'note' }, p.note) : null,
-        ),
+        row('How to get it', ...howToGet(p)),
       ),
     ),
   );
@@ -628,15 +632,12 @@ const largest = (layouts) =>
 function renderSmallMap() {
   const p = byNo(state.selected);
   const button = $('show-map');
-  const found = mapsOf(p).length > 0;
   // Phones only have room for the button
-  button.hidden = narrow.matches && !found;
   if (narrow.matches) button.removeAttribute('aria-pressed');
   else button.setAttribute('aria-pressed', state.mapOpen);
 
   const view = $('small-map');
   view.hidden = narrow.matches || !state.mapOpen;
-  view.disabled = !found;
   $('info').classList.toggle('with-map', !view.hidden);
   if (view.hidden) return;
   // Pictures stay so that only the marks change
@@ -678,81 +679,98 @@ function fitSmallMap() {
   style.setProperty('--across', best.across);
 }
 
-/** Lay out the open maps as large as the screen allows. */
+/** Draw each map of the open window as large as the screen allows. */
 function fitMap() {
   if (!$('map').open) return;
-  const maps = mapsOf(byNo(state.selected));
+  const maps = mapsFor(byNo(state.selected));
   const phone = window.innerWidth <= 560;
   const width = window.innerWidth - (phone ? 40 : 86);
   const height = window.innerHeight - $('map-view').offsetTop - 88;
-  const under = phone ? 120 : 68; // list and button under the maps
+  const under = phone ? 120 : 68; // list and button under the map
 
-  const grids = maps.map((_, i) => gridOf(maps, i + 1));
-  let best = largest(
-    grids.flatMap((grid) => [
-      { ...grid, size: sizeIn(width, height - under, grid) },
-      { ...grid, size: sizeIn(width - 270, height, grid), beside: true },
-    ]),
-  );
-  // Small maps are larger when the window scrolls
-  const rows = Math.max(...maps.map((map) => map.rows));
-  const scrolled = largest(
-    grids.map((grid) => ({
-      ...grid,
-      size: sizeIn(width, height, { ...grid, rows }),
-      scrolls: true,
-    })),
-  );
-  if (best.size < 1.5 && scrolled.size > 1.3 * best.size) best = scrolled;
+  const sizes = (...space) => maps.map((map) => sizeIn(...space, map));
+  const sum = (list) => list.reduce((a, b) => a + Math.min(b, LARGEST), 0);
+  const [below, beside] = [
+    sizes(width, height - under),
+    sizes(width - 270, height),
+  ];
+  const isUnder = sum(below) > sum(beside);
 
   // Whole screen pixels unless that wastes too much space
-  const most = Math.min(LARGEST, best.size);
-  const whole = (scale) => Math.floor(most * scale) / scale;
   const ratio = window.devicePixelRatio;
-  const pixel =
-    !phone && whole(ratio) > 0.8 * most ? whole(ratio) : whole(ratio * SQUARE);
-  const rest = Math.floor(height - best.rows * SQUARE * pixel - under) + 70;
+  (isUnder ? below : beside).forEach((size, i) => {
+    const most = Math.min(LARGEST, size);
+    const whole = (scale) => Math.floor(most * scale) / scale;
+    const pixel =
+      !phone && whole(ratio) > 0.8 * most
+        ? whole(ratio)
+        : whole(ratio * SQUARE);
+    const { style } = $('map-view').children[i];
+    style.setProperty('--m', pixel);
+    style.setProperty('--line', pixel < 3 ? '1px' : '2px');
+  });
 
   const { style, classList } = $('map');
-  classList.toggle('under', !best.beside);
-  classList.toggle('scrolls', !!best.scrolls);
-  style.setProperty('--m', pixel);
-  style.setProperty('--line', pixel < 3 ? '1px' : '2px');
-  style.setProperty('--across', best.across);
-  style.setProperty('--list', best.scrolls ? 'none' : `${rest}px`);
+  classList.toggle('under', isUnder);
+  const rest = Math.floor(height - $('map-view').offsetHeight - under) + 70;
+  style.setProperty('--list', `${rest}px`);
 }
 
-/** Open the maps with the places of a Pokémon. */
-function showMap(p) {
-  const maps = mapsOf(p);
-  const regions = [...new Set(maps.map((map) => map.region))];
-  $('map-title').textContent = `${p.name} in ${regions.join(' and ')}`;
-  $('map-view').replaceChildren(...maps.map((map) => drawMap(map, p)));
-  $('map-ways').replaceChildren(
-    el('strong', { class: `source ${p.source}` }, sourceText(p)),
-    wayList(p.locations),
-  );
+/** Back to the hint without a place. */
+function leavePlace() {
+  $('map-view')
+    .querySelectorAll('.here')
+    .forEach((node) => node.remove());
+  $('map-view').classList.remove('on-place');
   $('map-place').textContent = MAP_HINT;
+}
+
+/** Turn to one of the maps, from the last to the first and back. */
+function turnTo(i) {
+  const views = [...$('map-view').children];
+  state.map = (i + views.length) % views.length;
+  views.forEach((view, at) =>
+    view.classList.toggle('current', at === state.map),
+  );
+  [...$('map-dots').children].forEach((dot, at) =>
+    dot.classList.toggle('current', at === state.map),
+  );
+  const { region, island } = mapsFor(byNo(state.selected))[state.map];
+  $('map-name').textContent = island ?? region.replace('the ', '');
+  leavePlace();
+}
+
+/** Open the window with a map from the panel or the first with the Pokémon. */
+function showMap(region) {
+  const p = byNo(state.selected);
+  const maps = mapsFor(p);
+  const own = mapsOf(p);
+  const regions = [...new Set(own.map((map) => map.region))];
+  $('map-title').textContent = own.length
+    ? `${p.name} in ${regions.join(' and ')}`
+    : `${p.name} is not on the map`;
+  // All maps are there so that the window keeps its size
+  $('map-view').replaceChildren(...maps.map((map) => drawMap(map, p)));
+  $('map-dots').replaceChildren(
+    ...maps.map((map) => el('i', { class: own.includes(map) ? 'found' : '' })),
+  );
+  $('map-turn').hidden = maps.length === 1;
+  $('map-ways').replaceChildren(...howToGet(p));
+  turnTo(
+    region
+      ? [...$('small-map').children].indexOf(region)
+      : Math.max(0, maps.indexOf(own[0])),
+  );
   $('map').showModal();
   fitMap();
-  // Focus on Close scrolls down on low screens
-  $('map').scrollTop = 0;
 }
 
 /** Name the place under the pointer and how to get the Pokémon there. */
 function pointAt(e) {
+  leavePlace();
   const p = byNo(state.selected);
-  $('map-view')
-    .querySelectorAll('.here')
-    .forEach((node) => node.remove());
-  $('map-place').textContent = MAP_HINT;
-  $('map-view').classList.remove('on-place');
-  // A finger can move on to the next map
-  const view = document
-    .elementFromPoint(e.clientX, e.clientY)
-    ?.closest('.region');
-  if (!view) return;
-  const map = mapsOf(p)[[...$('map-view').children].indexOf(view)];
+  const view = $('map-view').children[state.map];
+  const map = mapsFor(p)[state.map];
   const { places, groups, columns } = map;
   const { left, top, width } = view.getBoundingClientRect();
   const scale = (columns * SQUARE) / width;
@@ -1109,12 +1127,16 @@ function listen() {
 
   // Map
   $('show-map').addEventListener('click', () => {
-    if (narrow.matches) return showMap(byNo(state.selected));
+    if (narrow.matches) return showMap();
     state.mapOpen = !state.mapOpen;
     renderSmallMap();
     localStorage.setItem(`${PREFIX}map`, state.mapOpen);
   });
-  $('small-map').addEventListener('click', () => showMap(byNo(state.selected)));
+  $('small-map').addEventListener('click', (e) =>
+    showMap(e.target.closest('.region')),
+  );
+  $('map-previous').addEventListener('click', () => turnTo(state.map - 1));
+  $('map-next').addEventListener('click', () => turnTo(state.map + 1));
   narrow.addEventListener('change', renderSmallMap);
   $('map-view').addEventListener('pointermove', pointAt);
   let finger = false;
@@ -1147,7 +1169,12 @@ function listen() {
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.ctrlKey || e.metaKey || e.altKey || $('map').open) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if ($('map').open) {
+      if (e.key === 'ArrowLeft') turnTo(state.map - 1);
+      if (e.key === 'ArrowRight') turnTo(state.map + 1);
+      return;
+    }
     clearTimeout(timer);
     if (e.key === 'Escape') return state.query ? clearSearch() : setView('box');
 

@@ -934,7 +934,7 @@ dd {
 #small-map .region {
     box-shadow: 0 0 0 2px #fff;
 }
-#small-map:enabled:hover .region {
+#small-map .region:hover {
     box-shadow: 0 0 0 2px var(--edge);
 }
 #small-map .empty {
@@ -943,10 +943,7 @@ dd {
 
 /* Map */
 #map {
-    /* Screen pixels for each pixel of the map as set in app.js */
-    --m: 4;
-    --line: 2px;
-    --across: 1;
+    /* Space for the list as set in app.js */
     --list: none;
     /* The last square of the band is outside of the window */
     --tip: 19px;
@@ -959,9 +956,6 @@ dd {
     overflow: visible;
     color: inherit;
     background: none;
-}
-#map.scrolls {
-    overflow-y: auto;
 }
 /* Fine lines like on the green screens of the 3DS */
 #map::backdrop {
@@ -993,9 +987,10 @@ dd {
     }
 }
 .map {
-    /* Maps with the list beside them and the message below */
+    /* Map with the list beside it and the message below */
     display: grid;
     grid-template:
+        "turn ways"
         "view ways"
         "place close" / auto 250px;
     column-gap: 20px;
@@ -1010,7 +1005,7 @@ dd {
 /* Striped paper under the message */
 .map::before {
     content: "";
-    grid-area: 2 / 1 / -1 / -1;
+    grid-area: place-start / 1 / -1 / -1;
     z-index: -1;
     margin: 0 calc(-1 * var(--pad));
     background:
@@ -1047,12 +1042,84 @@ dd {
         0 0 2px 1px #9aa89199,
         0 2px 2px #66765c99;
 }
+/* Arrows to the other maps of a game like on a box in Bank */
+#map-turn {
+    grid-area: turn;
+    display: flex;
+    /* As wide as the map and never as the name */
+    contain: inline-size;
+    min-width: min(314px, 100vw - 352px);
+    margin-bottom: 13px;
+    background: var(--plate);
+    box-shadow: 0 2px 3px #1f5a3155;
+}
+#map-turn p {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    height: 38px;
+    font-size: 18px;
+    font-weight: 500;
+}
+#map-turn button {
+    width: 40px;
+    background: var(--gold);
+}
+#map-turn button:hover {
+    filter: brightness(1.1);
+}
+#map-turn button::before {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 13px;
+    margin: auto;
+    background: #2a2028;
+    /* Flat at the bottom with a slanted line up from the tip */
+    clip-path: polygon(
+        0 100%,
+        10.9px 0,
+        13.8px 2.4px,
+        8.2px 9.2px,
+        100% 9.2px,
+        100% 100%
+    );
+}
+#map-next::before {
+    scale: -1 1;
+}
+#map-name {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+/* One square for each map in red if the Pokémon is there */
+#map-dots {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 7px;
+}
+#map-dots i {
+    width: 9px;
+    height: 9px;
+    background: #a9a59c;
+}
+#map-dots .found {
+    background: #ee2a1c;
+}
+#map-dots .current {
+    outline: 2px solid #14301f;
+    outline-offset: 1px;
+}
+/* All maps in one place with only the current one visible */
 #map-view {
     grid-area: view;
     display: grid;
-    grid-template-columns: repeat(var(--across), max-content);
-    place-items: start center;
-    gap: 3px;
+    place-items: center;
+    justify-self: center;
     width: max-content;
     height: max-content;
     margin-bottom: 18px;
@@ -1061,6 +1128,12 @@ dd {
 }
 #map-view.on-place {
     cursor: pointer;
+}
+#map-view .region {
+    grid-area: 1 / 1;
+}
+#map-view .region:not(.current) {
+    visibility: hidden;
 }
 .region {
     display: grid;
@@ -1146,16 +1219,14 @@ dd {
     border-left-width: 8px;
     text-align: center;
 }
-/* Maps with the list under them */
+/* Map with the list under it */
 .under .map {
     grid-template:
+        "turn turn"
         "view view"
         "place close"
         "ways close" / 1fr 210px;
     min-width: 480px;
-}
-.under #map-view {
-    justify-self: center;
 }
 .under #map-place {
     padding: 12px 0 6px;
@@ -1531,6 +1602,10 @@ main .legal {
     .map {
         padding-top: 12px;
     }
+    #map-turn {
+        min-width: 0;
+        margin-bottom: 11px;
+    }
     #map-view {
         margin-bottom: 14px;
     }
@@ -1542,8 +1617,8 @@ main .legal {
         line-height: 1.3;
     }
     .under .map {
-        grid-template: "view" "place" "ways" "close" / 100%;
-        /* Wide enough for the text under small maps */
+        grid-template: "turn" "view" "place" "ways" "close" / 100%;
+        /* Wide enough for the text under a small map */
         min-width: min(300px, 100vw - 2 * var(--tip));
     }
     .under #map-ways {
@@ -1616,6 +1691,11 @@ main .legal {
     }
     #about {
         display: contents;
+    }
+    #map-turn p {
+        min-width: 0;
+        gap: 8px;
+        font-size: 16px;
     }
     #show-map {
         width: 82px;
