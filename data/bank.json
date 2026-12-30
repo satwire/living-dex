@@ -24278,6 +24278,1925 @@
             ]
         },
         {
+            "title": "In-game gifts",
+            "pokemon": [
+                {
+                    "no": 101011,
+                    "nationalNo": 152,
+                    "slug": "chikorita",
+                    "name": "Chikorita",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1011]
+                    }
+                },
+                {
+                    "no": 101012,
+                    "nationalNo": 155,
+                    "slug": "cyndaquil",
+                    "name": "Cyndaquil",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Flash Fire",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1012]
+                    }
+                },
+                {
+                    "no": 101013,
+                    "nationalNo": 158,
+                    "slug": "totodile",
+                    "name": "Totodile",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1013]
+                    }
+                },
+                {
+                    "no": 101014,
+                    "nationalNo": 495,
+                    "slug": "snivy",
+                    "name": "Snivy",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Contrary",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1014]
+                    }
+                },
+                {
+                    "no": 101015,
+                    "nationalNo": 498,
+                    "slug": "tepig",
+                    "name": "Tepig",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Thick Fat",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1015]
+                    }
+                },
+                {
+                    "no": 101016,
+                    "nationalNo": 501,
+                    "slug": "oshawott",
+                    "name": "Oshawott",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after the Delta Episode"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1016]
+                    }
+                },
+                {
+                    "no": 101017,
+                    "nationalNo": 387,
+                    "slug": "turtwig",
+                    "name": "Turtwig",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Shell Armor",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1017]
+                    }
+                },
+                {
+                    "no": 101018,
+                    "nationalNo": 390,
+                    "slug": "chimchar",
+                    "name": "Chimchar",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Iron Fist",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1018]
+                    }
+                },
+                {
+                    "no": 101019,
+                    "nationalNo": 393,
+                    "slug": "piplup",
+                    "name": "Piplup",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Defiant",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 101",
+                            "how": "Gift from Professor Birch, after beating the Elite Four again"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "omega-ruby": [1019]
+                    }
+                },
+                {
+                    "no": 101020,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["fairy"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lavaridge Town",
+                            "how": "Egg from the woman at the hot springs, after Groudon or Kyogre"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1020]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "In-game events, Crystal to Black",
+            "pokemon": [
+                {
+                    "no": 21008,
+                    "nationalNo": 130,
+                    "slug": "gyarados-shiny",
+                    "name": "Gyarados",
+                    "types": ["water", "flying"],
+                    "abilities": ["Intimidate"],
+                    "hiddenAbility": "Moxie",
+                    "source": "crystal",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake of Rage",
+                            "how": "The red one in the middle of the lake (only one)"
+                        }
+                    ],
+                    "note": "It is always red, so it is a shiny Pokémon.",
+                    "from": {
+                        "crystal": [1008]
+                    }
+                },
+                {
+                    "no": 31005,
+                    "nationalNo": 185,
+                    "slug": "sudowoodo",
+                    "name": "Sudowoodo",
+                    "types": ["rock"],
+                    "abilities": ["Sturdy", "Rock Head"],
+                    "hiddenAbility": "Rattled",
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 40,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Frontier",
+                            "how": "Disguised as a tree, requires the Wailmer Pail"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "emerald": [1005]
+                    }
+                },
+                {
+                    "no": 31009,
+                    "nationalNo": 152,
+                    "slug": "chikorita",
+                    "name": "Chikorita",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Leaf Guard",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Littleroot Town",
+                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
+                        }
+                    ],
+                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
+                    "from": {
+                        "emerald": [1009]
+                    }
+                },
+                {
+                    "no": 31010,
+                    "nationalNo": 155,
+                    "slug": "cyndaquil",
+                    "name": "Cyndaquil",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Flash Fire",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Littleroot Town",
+                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
+                        }
+                    ],
+                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
+                    "from": {
+                        "emerald": [1010]
+                    }
+                },
+                {
+                    "no": 31011,
+                    "nationalNo": 158,
+                    "slug": "totodile",
+                    "name": "Totodile",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Littleroot Town",
+                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
+                        }
+                    ],
+                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
+                    "from": {
+                        "emerald": [1011]
+                    }
+                },
+                {
+                    "no": 41012,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["fairy"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "hiddenAbility": "Super Luck",
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Water Labyrinth",
+                            "how": "Egg from the man there, requires a Pokémon at full friendship first in the party"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "firered": [1012]
+                    }
+                },
+                {
+                    "no": 41013,
+                    "nationalNo": 243,
+                    "slug": "raikou",
+                    "name": "Raikou",
+                    "types": ["electric"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Squirtle. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar.",
+                    "from": {
+                        "firered": [1013]
+                    }
+                },
+                {
+                    "no": 41014,
+                    "nationalNo": 244,
+                    "slug": "entei",
+                    "name": "Entei",
+                    "types": ["fire"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Bulbasaur. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar.",
+                    "from": {
+                        "firered": [1014]
+                    }
+                },
+                {
+                    "no": 41015,
+                    "nationalNo": 245,
+                    "slug": "suicune",
+                    "name": "Suicune",
+                    "types": ["water"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Charmander. Each game has only one.",
+                    "from": {
+                        "firered": [1015]
+                    }
+                },
+                {
+                    "no": 51019,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": "After the Stark Mountain story with Buck (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1019]
+                    }
+                },
+                {
+                    "no": 51021,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint Temple",
+                            "how": "Bottom floor (only one)"
+                        }
+                    ],
+                    "note": "Needs Regirock, Regice, and Registeel in your party. Bring them from Ruby, Sapphire, or Emerald with Pal Park.",
+                    "from": {
+                        "platinum": [1021]
+                    }
+                },
+                {
+                    "no": 51023,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After meeting it on Fullmoon Island (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1023]
+                    }
+                },
+                {
+                    "no": 51024,
+                    "nationalNo": 144,
+                    "slug": "articuno",
+                    "name": "Articuno",
+                    "types": ["ice", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Snow Cloak",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1024]
+                    }
+                },
+                {
+                    "no": 51025,
+                    "nationalNo": 145,
+                    "slug": "zapdos",
+                    "name": "Zapdos",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Static",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1025]
+                    }
+                },
+                {
+                    "no": 51026,
+                    "nationalNo": 146,
+                    "slug": "moltres",
+                    "name": "Moltres",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "platinum": [1026]
+                    }
+                },
+                {
+                    "no": 61011,
+                    "nationalNo": 130,
+                    "slug": "gyarados-shiny",
+                    "name": "Gyarados",
+                    "types": ["water", "flying"],
+                    "abilities": ["Intimidate"],
+                    "hiddenAbility": "Moxie",
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake of Rage",
+                            "how": "The red one in the middle of the lake (only one)"
+                        }
+                    ],
+                    "note": "It is always red, so it is a shiny Pokémon.",
+                    "from": {
+                        "heartgold": [1011]
+                    }
+                },
+                {
+                    "no": 61012,
+                    "nationalNo": 252,
+                    "slug": "treecko",
+                    "name": "Treecko",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Unburden",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "heartgold": [1012]
+                    }
+                },
+                {
+                    "no": 61013,
+                    "nationalNo": 255,
+                    "slug": "torchic",
+                    "name": "Torchic",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Speed Boost",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "heartgold": [1013]
+                    }
+                },
+                {
+                    "no": 61014,
+                    "nationalNo": 258,
+                    "slug": "mudkip",
+                    "name": "Mudkip",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Damp",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three.",
+                    "from": {
+                        "heartgold": [1014]
+                    }
+                },
+                {
+                    "no": 61015,
+                    "nationalNo": 380,
+                    "slug": "latias",
+                    "name": "Latias",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "static",
+                    "level": 35,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After meeting Steven in Vermilion City (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "heartgold": [1015]
+                    }
+                },
+                {
+                    "no": 61016,
+                    "nationalNo": 381,
+                    "slug": "latios",
+                    "name": "Latios",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "static",
+                    "level": 35,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After meeting Steven in Vermilion City (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "heartgold": [1016]
+                    }
+                },
+                {
+                    "no": 61017,
+                    "nationalNo": 382,
+                    "slug": "kyogre",
+                    "name": "Kyogre",
+                    "types": ["water"],
+                    "abilities": ["Drizzle"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Blue Orb from Mr. Pokémon (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "heartgold": [1017]
+                    }
+                },
+                {
+                    "no": 61018,
+                    "nationalNo": 383,
+                    "slug": "groudon",
+                    "name": "Groudon",
+                    "types": ["ground"],
+                    "abilities": ["Drought"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Red Orb from Mr. Pokémon (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "heartgold": [1018]
+                    }
+                },
+                {
+                    "no": 61019,
+                    "nationalNo": 384,
+                    "slug": "rayquaza",
+                    "name": "Rayquaza",
+                    "types": ["dragon", "flying"],
+                    "abilities": ["Air Lock"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Jade Orb from Professor Oak (only one)"
+                        }
+                    ],
+                    "note": "He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver.",
+                    "from": {
+                        "heartgold": [1019]
+                    }
+                },
+                {
+                    "no": 61138,
+                    "nationalNo": 490,
+                    "slug": "manaphy",
+                    "name": "Manaphy",
+                    "types": ["water"],
+                    "abilities": ["Hydration"],
+                    "source": "ranger",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Any Poké Mart",
+                            "how": "Collect the Manaphy Egg sent from Pokémon Ranger, then hatch it"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "heartgold": [1138]
+                    }
+                },
+                {
+                    "no": 71008,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black": [1008]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "In-game events, Black 2",
+            "pokemon": [
+                {
+                    "no": 81031,
+                    "nationalNo": 440,
+                    "slug": "happiny",
+                    "name": "Happiny",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Egg from the Pokémon Breeder at the gate"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1031]
+                    }
+                },
+                {
+                    "no": 81032,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1032]
+                    }
+                },
+                {
+                    "no": 81033,
+                    "nationalNo": 443,
+                    "slug": "gible-shiny",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the Black Tower"
+                        }
+                    ],
+                    "note": "It is always shiny.",
+                    "from": {
+                        "black-2": [1033]
+                    }
+                },
+                {
+                    "no": 81034,
+                    "nationalNo": 147,
+                    "slug": "dratini-shiny",
+                    "name": "Dratini",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Marvel Scale",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the White Treehollow"
+                        }
+                    ],
+                    "note": "It is always shiny.",
+                    "from": {
+                        "black-2": [1034]
+                    }
+                },
+                {
+                    "no": 81035,
+                    "nationalNo": 612,
+                    "slug": "haxorus-shiny",
+                    "name": "Haxorus",
+                    "types": ["dragon"],
+                    "abilities": ["Rivalry", "Mold Breaker"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
+                        }
+                    ],
+                    "note": "It is always shiny.",
+                    "from": {
+                        "black-2": [1035]
+                    }
+                },
+                {
+                    "no": 81036,
+                    "nationalNo": 381,
+                    "slug": "latios",
+                    "name": "Latios",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1036]
+                    }
+                },
+                {
+                    "no": 81037,
+                    "nationalNo": 380,
+                    "slug": "latias",
+                    "name": "Latias",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1037]
+                    }
+                },
+                {
+                    "no": 81038,
+                    "nationalNo": 480,
+                    "slug": "uxie",
+                    "name": "Uxie",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1038]
+                    }
+                },
+                {
+                    "no": 81039,
+                    "nationalNo": 481,
+                    "slug": "mesprit",
+                    "name": "Mesprit",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Celestial Tower",
+                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1039]
+                    }
+                },
+                {
+                    "no": 81040,
+                    "nationalNo": 482,
+                    "slug": "azelf",
+                    "name": "Azelf",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 23",
+                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1040]
+                    }
+                },
+                {
+                    "no": 81041,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Reversal Mountain",
+                            "how": "Requires the Magma Stone from Route 18 (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1041]
+                    }
+                },
+                {
+                    "no": 81042,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Requires the Lunar Wing from the Strange House (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1042]
+                    }
+                },
+                {
+                    "no": 81043,
+                    "nationalNo": 377,
+                    "slug": "regirock",
+                    "name": "Regirock",
+                    "types": ["rock"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Sturdy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1043]
+                    }
+                },
+                {
+                    "no": 81044,
+                    "nationalNo": 379,
+                    "slug": "registeel",
+                    "name": "Registeel",
+                    "types": ["steel"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iron Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2.",
+                    "from": {
+                        "black-2": [1044]
+                    }
+                },
+                {
+                    "no": 81045,
+                    "nationalNo": 378,
+                    "slug": "regice",
+                    "name": "Regice",
+                    "types": ["ice"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iceberg Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2.",
+                    "from": {
+                        "black-2": [1045]
+                    }
+                },
+                {
+                    "no": 81046,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "black-2": [1046]
+                    }
+                }
+            ]
+        },
+        {
+            "title": "In-game events, Omega Ruby to Ultra Sun",
+            "pokemon": [
+                {
+                    "no": 101031,
+                    "nationalNo": 250,
+                    "slug": "ho-oh",
+                    "name": "Ho-Oh",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "On the deck, requires the Clear Bell (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1031]
+                    }
+                },
+                {
+                    "no": 101032,
+                    "nationalNo": 249,
+                    "slug": "lugia",
+                    "name": "Lugia",
+                    "types": ["psychic", "flying"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Multiscale",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "Underwater, requires the Tidal Bell (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1032]
+                    }
+                },
+                {
+                    "no": 101033,
+                    "nationalNo": 243,
+                    "slug": "raikou",
+                    "name": "Raikou",
+                    "types": ["electric"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 0 to 19 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1033]
+                    }
+                },
+                {
+                    "no": 101034,
+                    "nationalNo": 244,
+                    "slug": "entei",
+                    "name": "Entei",
+                    "types": ["fire"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 20 to 39 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1034]
+                    }
+                },
+                {
+                    "no": 101035,
+                    "nationalNo": 245,
+                    "slug": "suicune",
+                    "name": "Suicune",
+                    "types": ["water"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Inner Focus",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Trackless Forest",
+                            "how": "Minutes 40 to 59 of an hour, requires Ho-Oh or Lugia in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1035]
+                    }
+                },
+                {
+                    "no": 101036,
+                    "nationalNo": 442,
+                    "slug": "spiritomb",
+                    "name": "Spiritomb",
+                    "types": ["ghost", "dark"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Infiltrator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sea Mauville",
+                            "how": "Locked storage room, requires an Odd Keystone (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1036]
+                    }
+                },
+                {
+                    "no": 101037,
+                    "nationalNo": 480,
+                    "slug": "uxie",
+                    "name": "Uxie",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "20:00 to 20:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1037]
+                    }
+                },
+                {
+                    "no": 101038,
+                    "nationalNo": 481,
+                    "slug": "mesprit",
+                    "name": "Mesprit",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "4:00 to 19:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1038]
+                    }
+                },
+                {
+                    "no": 101039,
+                    "nationalNo": 482,
+                    "slug": "azelf",
+                    "name": "Azelf",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nameless Cavern",
+                            "how": "21:00 to 3:59, requires three Pokémon at full friendship in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1039]
+                    }
+                },
+                {
+                    "no": 101040,
+                    "nationalNo": 484,
+                    "slug": "palkia",
+                    "name": "Palkia",
+                    "types": ["water", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1040]
+                    }
+                },
+                {
+                    "no": 101041,
+                    "nationalNo": 483,
+                    "slug": "dialga",
+                    "name": "Dialga",
+                    "types": ["steel", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1041]
+                    }
+                },
+                {
+                    "no": 101042,
+                    "nationalNo": 487,
+                    "slug": "giratina",
+                    "name": "Giratina",
+                    "types": ["ghost", "dragon"],
+                    "abilities": ["Pressure"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Dewford Town",
+                            "how": "Requires Dialga and Palkia in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1042]
+                    }
+                },
+                {
+                    "no": 101043,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Scorched Slab",
+                            "how": "After Groudon or Kyogre (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1043]
+                    }
+                },
+                {
+                    "no": 101044,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Island Cave",
+                            "how": "During the day, requires the three golems in the party, with a nickname and an icy item for Regice (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1044]
+                    }
+                },
+                {
+                    "no": 101045,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Crescent Isle",
+                            "how": "Mirage spot of the day (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1045]
+                    }
+                },
+                {
+                    "no": 101046,
+                    "nationalNo": 638,
+                    "slug": "cobalion",
+                    "name": "Cobalion",
+                    "types": ["steel", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Sundays, Wednesdays, and Fridays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1046]
+                    }
+                },
+                {
+                    "no": 101047,
+                    "nationalNo": 639,
+                    "slug": "terrakion",
+                    "name": "Terrakion",
+                    "types": ["rock", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Tuesdays and Saturdays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1047]
+                    }
+                },
+                {
+                    "no": 101048,
+                    "nationalNo": 640,
+                    "slug": "virizion",
+                    "name": "Virizion",
+                    "types": ["grass", "fighting"],
+                    "abilities": ["Justified"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pathless Plain",
+                            "how": "Only on Mondays and Thursdays, requires three Pokémon with full effort values in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1048]
+                    }
+                },
+                {
+                    "no": 101049,
+                    "nationalNo": 641,
+                    "slug": "tornadus",
+                    "name": "Tornadus",
+                    "types": ["flying"],
+                    "abilities": ["Prankster"],
+                    "hiddenAbility": "Defiant",
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Castform in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1049]
+                    }
+                },
+                {
+                    "no": 101050,
+                    "nationalNo": 642,
+                    "slug": "thundurus",
+                    "name": "Thundurus",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Prankster"],
+                    "hiddenAbility": "Defiant",
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Castform in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1050]
+                    }
+                },
+                {
+                    "no": 101051,
+                    "nationalNo": 645,
+                    "slug": "landorus",
+                    "name": "Landorus",
+                    "types": ["ground", "flying"],
+                    "abilities": ["Sand Force"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Sky near Fortree City",
+                            "how": "Requires Tornadus and Thundurus in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1051]
+                    }
+                },
+                {
+                    "no": 101052,
+                    "nationalNo": 643,
+                    "slug": "reshiram",
+                    "name": "Reshiram",
+                    "types": ["dragon", "fire"],
+                    "abilities": ["Turboblaze"],
+                    "source": "only",
+                    "tradeFrom": ["omega-ruby"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fabled Cave",
+                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1052]
+                    }
+                },
+                {
+                    "no": 101053,
+                    "nationalNo": 644,
+                    "slug": "zekrom",
+                    "name": "Zekrom",
+                    "types": ["dragon", "electric"],
+                    "abilities": ["Teravolt"],
+                    "source": "only",
+                    "tradeFrom": ["alpha-sapphire"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fabled Cave",
+                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1053]
+                    }
+                },
+                {
+                    "no": 101054,
+                    "nationalNo": 646,
+                    "slug": "kyurem",
+                    "name": "Kyurem",
+                    "types": ["dragon", "ice"],
+                    "abilities": ["Pressure"],
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Gnarled Den",
+                            "how": "Requires Reshiram and Zekrom in the party (only one)"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "omega-ruby": [1054]
+                    }
+                },
+                {
+                    "no": 121041,
+                    "nationalNo": 101,
+                    "slug": "electrode",
+                    "name": "Electrode",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "hiddenAbility": "Aftermath",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Team Rocket's Castle",
+                            "how": "Disguised as an item on the floor, after the Hall of Fame"
+                        }
+                    ],
+                    "note": null,
+                    "from": {
+                        "ultra-sun": [1041]
+                    }
+                }
+            ]
+        },
+        {
             "title": "In-game trades, Yellow to FireRed",
             "pokemon": [
                 {
@@ -26790,1925 +28709,6 @@
                     "note": null,
                     "from": {
                         "ultra-sun": [1007]
-                    }
-                }
-            ]
-        },
-        {
-            "title": "In-game gifts",
-            "pokemon": [
-                {
-                    "no": 101011,
-                    "nationalNo": 152,
-                    "slug": "chikorita",
-                    "name": "Chikorita",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Leaf Guard",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1011]
-                    }
-                },
-                {
-                    "no": 101012,
-                    "nationalNo": 155,
-                    "slug": "cyndaquil",
-                    "name": "Cyndaquil",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Flash Fire",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1012]
-                    }
-                },
-                {
-                    "no": 101013,
-                    "nationalNo": 158,
-                    "slug": "totodile",
-                    "name": "Totodile",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1013]
-                    }
-                },
-                {
-                    "no": 101014,
-                    "nationalNo": 495,
-                    "slug": "snivy",
-                    "name": "Snivy",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Contrary",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Delta Episode"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1014]
-                    }
-                },
-                {
-                    "no": 101015,
-                    "nationalNo": 498,
-                    "slug": "tepig",
-                    "name": "Tepig",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Thick Fat",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Delta Episode"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1015]
-                    }
-                },
-                {
-                    "no": 101016,
-                    "nationalNo": 501,
-                    "slug": "oshawott",
-                    "name": "Oshawott",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Shell Armor",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after the Delta Episode"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1016]
-                    }
-                },
-                {
-                    "no": 101017,
-                    "nationalNo": 387,
-                    "slug": "turtwig",
-                    "name": "Turtwig",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Shell Armor",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after beating the Elite Four again"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1017]
-                    }
-                },
-                {
-                    "no": 101018,
-                    "nationalNo": 390,
-                    "slug": "chimchar",
-                    "name": "Chimchar",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Iron Fist",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after beating the Elite Four again"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1018]
-                    }
-                },
-                {
-                    "no": 101019,
-                    "nationalNo": 393,
-                    "slug": "piplup",
-                    "name": "Piplup",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Defiant",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 101",
-                            "how": "Gift from Professor Birch, after beating the Elite Four again"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "omega-ruby": [1019]
-                    }
-                },
-                {
-                    "no": 101020,
-                    "nationalNo": 175,
-                    "slug": "togepi",
-                    "name": "Togepi",
-                    "types": ["fairy"],
-                    "abilities": ["Hustle", "Serene Grace"],
-                    "hiddenAbility": "Super Luck",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lavaridge Town",
-                            "how": "Egg from the woman at the hot springs, after Groudon or Kyogre"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1020]
-                    }
-                }
-            ]
-        },
-        {
-            "title": "In-game events, Crystal to Black",
-            "pokemon": [
-                {
-                    "no": 21008,
-                    "nationalNo": 130,
-                    "slug": "gyarados-shiny",
-                    "name": "Gyarados",
-                    "types": ["water", "flying"],
-                    "abilities": ["Intimidate"],
-                    "hiddenAbility": "Moxie",
-                    "source": "crystal",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 30,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lake of Rage",
-                            "how": "The red one in the middle of the lake (only one)"
-                        }
-                    ],
-                    "note": "It is always red, so it is a shiny Pokémon.",
-                    "from": {
-                        "crystal": [1008]
-                    }
-                },
-                {
-                    "no": 31005,
-                    "nationalNo": 185,
-                    "slug": "sudowoodo",
-                    "name": "Sudowoodo",
-                    "types": ["rock"],
-                    "abilities": ["Sturdy", "Rock Head"],
-                    "hiddenAbility": "Rattled",
-                    "source": "emerald",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 40,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Battle Frontier",
-                            "how": "Disguised as a tree, requires the Wailmer Pail"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "emerald": [1005]
-                    }
-                },
-                {
-                    "no": 31009,
-                    "nationalNo": 152,
-                    "slug": "chikorita",
-                    "name": "Chikorita",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Leaf Guard",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Littleroot Town",
-                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
-                        }
-                    ],
-                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
-                    "from": {
-                        "emerald": [1009]
-                    }
-                },
-                {
-                    "no": 31010,
-                    "nationalNo": 155,
-                    "slug": "cyndaquil",
-                    "name": "Cyndaquil",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Flash Fire",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Littleroot Town",
-                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
-                        }
-                    ],
-                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
-                    "from": {
-                        "emerald": [1010]
-                    }
-                },
-                {
-                    "no": 31011,
-                    "nationalNo": 158,
-                    "slug": "totodile",
-                    "name": "Totodile",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Littleroot Town",
-                            "how": "Gift from Professor Birch, after the Hall of Fame and completing the Hoenn dex"
-                        }
-                    ],
-                    "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save.",
-                    "from": {
-                        "emerald": [1011]
-                    }
-                },
-                {
-                    "no": 41012,
-                    "nationalNo": 175,
-                    "slug": "togepi",
-                    "name": "Togepi",
-                    "types": ["fairy"],
-                    "abilities": ["Hustle", "Serene Grace"],
-                    "hiddenAbility": "Super Luck",
-                    "source": "firered",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Water Labyrinth",
-                            "how": "Egg from the man there, requires a Pokémon at full friendship first in the party"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "firered": [1012]
-                    }
-                },
-                {
-                    "no": 41013,
-                    "nationalNo": 243,
-                    "slug": "raikou",
-                    "name": "Raikou",
-                    "types": ["electric"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Squirtle. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar.",
-                    "from": {
-                        "firered": [1013]
-                    }
-                },
-                {
-                    "no": 41014,
-                    "nationalNo": 244,
-                    "slug": "entei",
-                    "name": "Entei",
-                    "types": ["fire"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Bulbasaur. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar.",
-                    "from": {
-                        "firered": [1014]
-                    }
-                },
-                {
-                    "no": 41015,
-                    "nationalNo": 245,
-                    "slug": "suicune",
-                    "name": "Suicune",
-                    "types": ["water"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Charmander. Each game has only one.",
-                    "from": {
-                        "firered": [1015]
-                    }
-                },
-                {
-                    "no": 51019,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Stark Mountain",
-                            "how": "After the Stark Mountain story with Buck (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "platinum": [1019]
-                    }
-                },
-                {
-                    "no": 51021,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Snowpoint Temple",
-                            "how": "Bottom floor (only one)"
-                        }
-                    ],
-                    "note": "Needs Regirock, Regice, and Registeel in your party. Bring them from Ruby, Sapphire, or Emerald with Pal Park.",
-                    "from": {
-                        "platinum": [1021]
-                    }
-                },
-                {
-                    "no": 51023,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After meeting it on Fullmoon Island (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "platinum": [1023]
-                    }
-                },
-                {
-                    "no": 51024,
-                    "nationalNo": 144,
-                    "slug": "articuno",
-                    "name": "Articuno",
-                    "types": ["ice", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Snow Cloak",
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "platinum": [1024]
-                    }
-                },
-                {
-                    "no": 51025,
-                    "nationalNo": 145,
-                    "slug": "zapdos",
-                    "name": "Zapdos",
-                    "types": ["electric", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Static",
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "platinum": [1025]
-                    }
-                },
-                {
-                    "no": 51026,
-                    "nationalNo": 146,
-                    "slug": "moltres",
-                    "name": "Moltres",
-                    "types": ["fire", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "platinum": [1026]
-                    }
-                },
-                {
-                    "no": 61011,
-                    "nationalNo": 130,
-                    "slug": "gyarados-shiny",
-                    "name": "Gyarados",
-                    "types": ["water", "flying"],
-                    "abilities": ["Intimidate"],
-                    "hiddenAbility": "Moxie",
-                    "source": "heartgold",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 30,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lake of Rage",
-                            "how": "The red one in the middle of the lake (only one)"
-                        }
-                    ],
-                    "note": "It is always red, so it is a shiny Pokémon.",
-                    "from": {
-                        "heartgold": [1011]
-                    }
-                },
-                {
-                    "no": 61012,
-                    "nationalNo": 252,
-                    "slug": "treecko",
-                    "name": "Treecko",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Unburden",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "heartgold": [1012]
-                    }
-                },
-                {
-                    "no": 61013,
-                    "nationalNo": 255,
-                    "slug": "torchic",
-                    "name": "Torchic",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Speed Boost",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "heartgold": [1013]
-                    }
-                },
-                {
-                    "no": 61014,
-                    "nationalNo": 258,
-                    "slug": "mudkip",
-                    "name": "Mudkip",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Damp",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three.",
-                    "from": {
-                        "heartgold": [1014]
-                    }
-                },
-                {
-                    "no": 61015,
-                    "nationalNo": 380,
-                    "slug": "latias",
-                    "name": "Latias",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["heartgold"],
-                    "kind": "static",
-                    "level": 35,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After meeting Steven in Vermilion City (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "heartgold": [1015]
-                    }
-                },
-                {
-                    "no": 61016,
-                    "nationalNo": 381,
-                    "slug": "latios",
-                    "name": "Latios",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["soulsilver"],
-                    "kind": "static",
-                    "level": 35,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After meeting Steven in Vermilion City (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "heartgold": [1016]
-                    }
-                },
-                {
-                    "no": 61017,
-                    "nationalNo": 382,
-                    "slug": "kyogre",
-                    "name": "Kyogre",
-                    "types": ["water"],
-                    "abilities": ["Drizzle"],
-                    "source": "only",
-                    "tradeFrom": ["heartgold"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Blue Orb from Mr. Pokémon (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "heartgold": [1017]
-                    }
-                },
-                {
-                    "no": 61018,
-                    "nationalNo": 383,
-                    "slug": "groudon",
-                    "name": "Groudon",
-                    "types": ["ground"],
-                    "abilities": ["Drought"],
-                    "source": "only",
-                    "tradeFrom": ["soulsilver"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Red Orb from Mr. Pokémon (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "heartgold": [1018]
-                    }
-                },
-                {
-                    "no": 61019,
-                    "nationalNo": 384,
-                    "slug": "rayquaza",
-                    "name": "Rayquaza",
-                    "types": ["dragon", "flying"],
-                    "abilities": ["Air Lock"],
-                    "source": "heartgold",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Jade Orb from Professor Oak (only one)"
-                        }
-                    ],
-                    "note": "He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver.",
-                    "from": {
-                        "heartgold": [1019]
-                    }
-                },
-                {
-                    "no": 61138,
-                    "nationalNo": 490,
-                    "slug": "manaphy",
-                    "name": "Manaphy",
-                    "types": ["water"],
-                    "abilities": ["Hydration"],
-                    "source": "ranger",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Any Poké Mart",
-                            "how": "Collect the Manaphy Egg sent from Pokémon Ranger, then hatch it"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "heartgold": [1138]
-                    }
-                },
-                {
-                    "no": 71008,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black": [1008]
-                    }
-                }
-            ]
-        },
-        {
-            "title": "In-game events, Black 2",
-            "pokemon": [
-                {
-                    "no": 81031,
-                    "nationalNo": 440,
-                    "slug": "happiny",
-                    "name": "Happiny",
-                    "types": ["normal"],
-                    "abilities": ["Natural Cure", "Serene Grace"],
-                    "hiddenAbility": "Friend Guard",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Egg from the Pokémon Breeder at the gate"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1031]
-                    }
-                },
-                {
-                    "no": 81032,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1032]
-                    }
-                },
-                {
-                    "no": 81033,
-                    "nationalNo": 443,
-                    "slug": "gible-shiny",
-                    "name": "Gible",
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Sand Veil"],
-                    "hiddenAbility": "Rough Skin",
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the Black Tower"
-                        }
-                    ],
-                    "note": "It is always shiny.",
-                    "from": {
-                        "black-2": [1033]
-                    }
-                },
-                {
-                    "no": 81034,
-                    "nationalNo": 147,
-                    "slug": "dratini-shiny",
-                    "name": "Dratini",
-                    "types": ["dragon"],
-                    "abilities": ["Shed Skin"],
-                    "hiddenAbility": "Marvel Scale",
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the White Treehollow"
-                        }
-                    ],
-                    "note": "It is always shiny.",
-                    "from": {
-                        "black-2": [1034]
-                    }
-                },
-                {
-                    "no": 81035,
-                    "nationalNo": 612,
-                    "slug": "haxorus-shiny",
-                    "name": "Haxorus",
-                    "types": ["dragon"],
-                    "abilities": ["Rivalry", "Mold Breaker"],
-                    "hiddenAbility": "Unnerve",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nature Preserve",
-                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
-                        }
-                    ],
-                    "note": "It is always shiny.",
-                    "from": {
-                        "black-2": [1035]
-                    }
-                },
-                {
-                    "no": 81036,
-                    "nationalNo": 381,
-                    "slug": "latios",
-                    "name": "Latios",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1036]
-                    }
-                },
-                {
-                    "no": 81037,
-                    "nationalNo": 380,
-                    "slug": "latias",
-                    "name": "Latias",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1037]
-                    }
-                },
-                {
-                    "no": 81038,
-                    "nationalNo": 480,
-                    "slug": "uxie",
-                    "name": "Uxie",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1038]
-                    }
-                },
-                {
-                    "no": 81039,
-                    "nationalNo": 481,
-                    "slug": "mesprit",
-                    "name": "Mesprit",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Celestial Tower",
-                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1039]
-                    }
-                },
-                {
-                    "no": 81040,
-                    "nationalNo": 482,
-                    "slug": "azelf",
-                    "name": "Azelf",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 23",
-                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1040]
-                    }
-                },
-                {
-                    "no": 81041,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Reversal Mountain",
-                            "how": "Requires the Magma Stone from Route 18 (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1041]
-                    }
-                },
-                {
-                    "no": 81042,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Requires the Lunar Wing from the Strange House (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1042]
-                    }
-                },
-                {
-                    "no": 81043,
-                    "nationalNo": 377,
-                    "slug": "regirock",
-                    "name": "Regirock",
-                    "types": ["rock"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Sturdy",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1043]
-                    }
-                },
-                {
-                    "no": 81044,
-                    "nationalNo": 379,
-                    "slug": "registeel",
-                    "name": "Registeel",
-                    "types": ["steel"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Light Metal",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iron Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2.",
-                    "from": {
-                        "black-2": [1044]
-                    }
-                },
-                {
-                    "no": 81045,
-                    "nationalNo": 378,
-                    "slug": "regice",
-                    "name": "Regice",
-                    "types": ["ice"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Ice Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iceberg Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2.",
-                    "from": {
-                        "black-2": [1045]
-                    }
-                },
-                {
-                    "no": 81046,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Twist Mountain",
-                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "black-2": [1046]
-                    }
-                }
-            ]
-        },
-        {
-            "title": "In-game events, Omega Ruby to Ultra Sun",
-            "pokemon": [
-                {
-                    "no": 101031,
-                    "nationalNo": 250,
-                    "slug": "ho-oh",
-                    "name": "Ho-Oh",
-                    "types": ["fire", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Regenerator",
-                    "source": "only",
-                    "tradeFrom": ["omega-ruby"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sea Mauville",
-                            "how": "On the deck, requires the Clear Bell (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1031]
-                    }
-                },
-                {
-                    "no": 101032,
-                    "nationalNo": 249,
-                    "slug": "lugia",
-                    "name": "Lugia",
-                    "types": ["psychic", "flying"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Multiscale",
-                    "source": "only",
-                    "tradeFrom": ["alpha-sapphire"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sea Mauville",
-                            "how": "Underwater, requires the Tidal Bell (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1032]
-                    }
-                },
-                {
-                    "no": 101033,
-                    "nationalNo": 243,
-                    "slug": "raikou",
-                    "name": "Raikou",
-                    "types": ["electric"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Trackless Forest",
-                            "how": "Minutes 0 to 19 of an hour, requires Ho-Oh or Lugia in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1033]
-                    }
-                },
-                {
-                    "no": 101034,
-                    "nationalNo": 244,
-                    "slug": "entei",
-                    "name": "Entei",
-                    "types": ["fire"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Trackless Forest",
-                            "how": "Minutes 20 to 39 of an hour, requires Ho-Oh or Lugia in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1034]
-                    }
-                },
-                {
-                    "no": 101035,
-                    "nationalNo": 245,
-                    "slug": "suicune",
-                    "name": "Suicune",
-                    "types": ["water"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Inner Focus",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Trackless Forest",
-                            "how": "Minutes 40 to 59 of an hour, requires Ho-Oh or Lugia in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1035]
-                    }
-                },
-                {
-                    "no": 101036,
-                    "nationalNo": 442,
-                    "slug": "spiritomb",
-                    "name": "Spiritomb",
-                    "types": ["ghost", "dark"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Infiltrator",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sea Mauville",
-                            "how": "Locked storage room, requires an Odd Keystone (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1036]
-                    }
-                },
-                {
-                    "no": 101037,
-                    "nationalNo": 480,
-                    "slug": "uxie",
-                    "name": "Uxie",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nameless Cavern",
-                            "how": "20:00 to 20:59, requires three Pokémon at full friendship in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1037]
-                    }
-                },
-                {
-                    "no": 101038,
-                    "nationalNo": 481,
-                    "slug": "mesprit",
-                    "name": "Mesprit",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nameless Cavern",
-                            "how": "4:00 to 19:59, requires three Pokémon at full friendship in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1038]
-                    }
-                },
-                {
-                    "no": 101039,
-                    "nationalNo": 482,
-                    "slug": "azelf",
-                    "name": "Azelf",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nameless Cavern",
-                            "how": "21:00 to 3:59, requires three Pokémon at full friendship in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1039]
-                    }
-                },
-                {
-                    "no": 101040,
-                    "nationalNo": 484,
-                    "slug": "palkia",
-                    "name": "Palkia",
-                    "types": ["water", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "only",
-                    "tradeFrom": ["omega-ruby"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Dewford Town",
-                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1040]
-                    }
-                },
-                {
-                    "no": 101041,
-                    "nationalNo": 483,
-                    "slug": "dialga",
-                    "name": "Dialga",
-                    "types": ["steel", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "only",
-                    "tradeFrom": ["alpha-sapphire"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Dewford Town",
-                            "how": "Requires Uxie, Mesprit, and Azelf in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1041]
-                    }
-                },
-                {
-                    "no": 101042,
-                    "nationalNo": 487,
-                    "slug": "giratina",
-                    "name": "Giratina",
-                    "types": ["ghost", "dragon"],
-                    "abilities": ["Pressure"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Dewford Town",
-                            "how": "Requires Dialga and Palkia in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1042]
-                    }
-                },
-                {
-                    "no": 101043,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Scorched Slab",
-                            "how": "After Groudon or Kyogre (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1043]
-                    }
-                },
-                {
-                    "no": 101044,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Island Cave",
-                            "how": "During the day, requires the three golems in the party, with a nickname and an icy item for Regice (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1044]
-                    }
-                },
-                {
-                    "no": 101045,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Crescent Isle",
-                            "how": "Mirage spot of the day (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1045]
-                    }
-                },
-                {
-                    "no": 101046,
-                    "nationalNo": 638,
-                    "slug": "cobalion",
-                    "name": "Cobalion",
-                    "types": ["steel", "fighting"],
-                    "abilities": ["Justified"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pathless Plain",
-                            "how": "Only on Sundays, Wednesdays, and Fridays, requires three Pokémon with full effort values in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1046]
-                    }
-                },
-                {
-                    "no": 101047,
-                    "nationalNo": 639,
-                    "slug": "terrakion",
-                    "name": "Terrakion",
-                    "types": ["rock", "fighting"],
-                    "abilities": ["Justified"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pathless Plain",
-                            "how": "Only on Tuesdays and Saturdays, requires three Pokémon with full effort values in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1047]
-                    }
-                },
-                {
-                    "no": 101048,
-                    "nationalNo": 640,
-                    "slug": "virizion",
-                    "name": "Virizion",
-                    "types": ["grass", "fighting"],
-                    "abilities": ["Justified"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pathless Plain",
-                            "how": "Only on Mondays and Thursdays, requires three Pokémon with full effort values in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1048]
-                    }
-                },
-                {
-                    "no": 101049,
-                    "nationalNo": 641,
-                    "slug": "tornadus",
-                    "name": "Tornadus",
-                    "types": ["flying"],
-                    "abilities": ["Prankster"],
-                    "hiddenAbility": "Defiant",
-                    "source": "only",
-                    "tradeFrom": ["omega-ruby"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Fortree City",
-                            "how": "Requires Castform in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1049]
-                    }
-                },
-                {
-                    "no": 101050,
-                    "nationalNo": 642,
-                    "slug": "thundurus",
-                    "name": "Thundurus",
-                    "types": ["electric", "flying"],
-                    "abilities": ["Prankster"],
-                    "hiddenAbility": "Defiant",
-                    "source": "only",
-                    "tradeFrom": ["alpha-sapphire"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Fortree City",
-                            "how": "Requires Castform in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1050]
-                    }
-                },
-                {
-                    "no": 101051,
-                    "nationalNo": 645,
-                    "slug": "landorus",
-                    "name": "Landorus",
-                    "types": ["ground", "flying"],
-                    "abilities": ["Sand Force"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Sky near Fortree City",
-                            "how": "Requires Tornadus and Thundurus in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1051]
-                    }
-                },
-                {
-                    "no": 101052,
-                    "nationalNo": 643,
-                    "slug": "reshiram",
-                    "name": "Reshiram",
-                    "types": ["dragon", "fire"],
-                    "abilities": ["Turboblaze"],
-                    "source": "only",
-                    "tradeFrom": ["omega-ruby"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Fabled Cave",
-                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1052]
-                    }
-                },
-                {
-                    "no": 101053,
-                    "nationalNo": 644,
-                    "slug": "zekrom",
-                    "name": "Zekrom",
-                    "types": ["dragon", "electric"],
-                    "abilities": ["Teravolt"],
-                    "source": "only",
-                    "tradeFrom": ["alpha-sapphire"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Fabled Cave",
-                            "how": "Requires a Lv. 100 Pokémon in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1053]
-                    }
-                },
-                {
-                    "no": 101054,
-                    "nationalNo": 646,
-                    "slug": "kyurem",
-                    "name": "Kyurem",
-                    "types": ["dragon", "ice"],
-                    "abilities": ["Pressure"],
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Gnarled Den",
-                            "how": "Requires Reshiram and Zekrom in the party (only one)"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "omega-ruby": [1054]
-                    }
-                },
-                {
-                    "no": 121041,
-                    "nationalNo": 101,
-                    "slug": "electrode",
-                    "name": "Electrode",
-                    "types": ["electric"],
-                    "abilities": ["Soundproof", "Static"],
-                    "hiddenAbility": "Aftermath",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Team Rocket's Castle",
-                            "how": "Disguised as an item on the floor, after the Hall of Fame"
-                        }
-                    ],
-                    "note": null,
-                    "from": {
-                        "ultra-sun": [1041]
                     }
                 }
             ]

@@ -10312,6 +10312,356 @@
             ]
         },
         {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1031,
+                    "nationalNo": 440,
+                    "slug": "happiny",
+                    "name": "Happiny",
+                    "types": ["normal"],
+                    "abilities": ["Natural Cure", "Serene Grace"],
+                    "hiddenAbility": "Friend Guard",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Egg from the Pokémon Breeder at the gate"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1032,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1033,
+                    "nationalNo": 443,
+                    "slug": "gible-shiny",
+                    "name": "Gible",
+                    "types": ["dragon", "ground"],
+                    "abilities": ["Sand Veil"],
+                    "hiddenAbility": "Rough Skin",
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the Black Tower"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1034,
+                    "nationalNo": 147,
+                    "slug": "dratini-shiny",
+                    "name": "Dratini",
+                    "types": ["dragon"],
+                    "abilities": ["Shed Skin"],
+                    "hiddenAbility": "Marvel Scale",
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "gift",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Floccesy Town",
+                            "how": "Gift from Benga, after beating him in the White Treehollow"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1035,
+                    "nationalNo": 612,
+                    "slug": "haxorus-shiny",
+                    "name": "Haxorus",
+                    "types": ["dragon"],
+                    "abilities": ["Rivalry", "Mold Breaker"],
+                    "hiddenAbility": "Unnerve",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nature Preserve",
+                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
+                        }
+                    ],
+                    "note": "It is always shiny."
+                },
+                {
+                    "no": 1036,
+                    "nationalNo": 381,
+                    "slug": "latios",
+                    "name": "Latios",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["black-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1037,
+                    "nationalNo": 380,
+                    "slug": "latias",
+                    "name": "Latias",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["white-2"],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Dreamyard",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1038,
+                    "nationalNo": 480,
+                    "slug": "uxie",
+                    "name": "Uxie",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Nacrene City",
+                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1039,
+                    "nationalNo": 481,
+                    "slug": "mesprit",
+                    "name": "Mesprit",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Celestial Tower",
+                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1040,
+                    "nationalNo": 482,
+                    "slug": "azelf",
+                    "name": "Azelf",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 23",
+                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1041,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "hiddenAbility": "Flame Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Reversal Mountain",
+                            "how": "Requires the Magma Stone from Route 18 (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1042,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Requires the Lunar Wing from the Strange House (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1043,
+                    "nationalNo": 377,
+                    "slug": "regirock",
+                    "name": "Regirock",
+                    "types": ["rock"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Sturdy",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "After the Hall of Fame (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1044,
+                    "nationalNo": 379,
+                    "slug": "registeel",
+                    "name": "Registeel",
+                    "types": ["steel"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Light Metal",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iron Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2."
+                },
+                {
+                    "no": 1045,
+                    "nationalNo": 378,
+                    "slug": "regice",
+                    "name": "Regice",
+                    "types": ["ice"],
+                    "abilities": ["Clear Body"],
+                    "hiddenAbility": "Ice Body",
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 65,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Underground Ruins",
+                            "how": "Requires the Iceberg Key (only one)"
+                        }
+                    ],
+                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2."
+                },
+                {
+                    "no": 1046,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "black-2",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 68,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Twist Mountain",
+                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -10840,356 +11190,6 @@
                         }
                     ],
                     "note": "It has its Hidden Ability."
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1031,
-                    "nationalNo": 440,
-                    "slug": "happiny",
-                    "name": "Happiny",
-                    "types": ["normal"],
-                    "abilities": ["Natural Cure", "Serene Grace"],
-                    "hiddenAbility": "Friend Guard",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Egg from the Pokémon Breeder at the gate"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1032,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1033,
-                    "nationalNo": 443,
-                    "slug": "gible-shiny",
-                    "name": "Gible",
-                    "types": ["dragon", "ground"],
-                    "abilities": ["Sand Veil"],
-                    "hiddenAbility": "Rough Skin",
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the Black Tower"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1034,
-                    "nationalNo": 147,
-                    "slug": "dratini-shiny",
-                    "name": "Dratini",
-                    "types": ["dragon"],
-                    "abilities": ["Shed Skin"],
-                    "hiddenAbility": "Marvel Scale",
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "gift",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Floccesy Town",
-                            "how": "Gift from Benga, after beating him in the White Treehollow"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1035,
-                    "nationalNo": 612,
-                    "slug": "haxorus-shiny",
-                    "name": "Haxorus",
-                    "types": ["dragon"],
-                    "abilities": ["Rivalry", "Mold Breaker"],
-                    "hiddenAbility": "Unnerve",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nature Preserve",
-                            "how": "After seeing the whole Unova dex, requires the Permit (only one)"
-                        }
-                    ],
-                    "note": "It is always shiny."
-                },
-                {
-                    "no": 1036,
-                    "nationalNo": 381,
-                    "slug": "latios",
-                    "name": "Latios",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["black-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1037,
-                    "nationalNo": 380,
-                    "slug": "latias",
-                    "name": "Latias",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["white-2"],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Dreamyard",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1038,
-                    "nationalNo": 480,
-                    "slug": "uxie",
-                    "name": "Uxie",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Nacrene City",
-                            "how": "Outside the museum, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1039,
-                    "nationalNo": 481,
-                    "slug": "mesprit",
-                    "name": "Mesprit",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Celestial Tower",
-                            "how": "On the roof, after a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1040,
-                    "nationalNo": 482,
-                    "slug": "azelf",
-                    "name": "Azelf",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 23",
-                            "how": "After a visit to the Cave of Being on Route 20 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1041,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "hiddenAbility": "Flame Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Reversal Mountain",
-                            "how": "Requires the Magma Stone from Route 18 (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1042,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Requires the Lunar Wing from the Strange House (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1043,
-                    "nationalNo": 377,
-                    "slug": "regirock",
-                    "name": "Regirock",
-                    "types": ["rock"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Sturdy",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "After the Hall of Fame (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1044,
-                    "nationalNo": 379,
-                    "slug": "registeel",
-                    "name": "Registeel",
-                    "types": ["steel"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Light Metal",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iron Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in Black 2, and Unova Link sends it to White 2."
-                },
-                {
-                    "no": 1045,
-                    "nationalNo": 378,
-                    "slug": "regice",
-                    "name": "Regice",
-                    "types": ["ice"],
-                    "abilities": ["Clear Body"],
-                    "hiddenAbility": "Ice Body",
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 65,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Underground Ruins",
-                            "how": "Requires the Iceberg Key (only one)"
-                        }
-                    ],
-                    "note": "Regirock gives this key in White 2, and Unova Link sends it to Black 2."
-                },
-                {
-                    "no": 1046,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "black-2",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 68,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Twist Mountain",
-                            "how": "Requires Regirock, Regice, and Registeel in the party (only one)"
-                        }
-                    ],
-                    "note": null
                 }
             ]
         },

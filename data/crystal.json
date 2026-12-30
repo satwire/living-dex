@@ -6854,7 +6854,7 @@
             ]
         },
         {
-            "title": "Unown U–Z, trades, and events",
+            "title": "Unown U–Z, events, and trades",
             "pokemon": [
                 {
                     "no": 1029,
@@ -6987,6 +6987,27 @@
                         }
                     ],
                     "note": null
+                },
+                {
+                    "no": 1008,
+                    "nationalNo": 130,
+                    "slug": "gyarados-shiny",
+                    "name": "Gyarados",
+                    "types": ["water", "flying"],
+                    "abilities": [],
+                    "source": "crystal",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake of Rage",
+                            "how": "The red one in the middle of the lake (only one)"
+                        }
+                    ],
+                    "note": "It is always red, so it is a shiny Pokémon."
                 },
                 {
                     "no": 1001,
@@ -7134,27 +7155,6 @@
                         }
                     ],
                     "note": null
-                },
-                {
-                    "no": 1008,
-                    "nationalNo": 130,
-                    "slug": "gyarados-shiny",
-                    "name": "Gyarados",
-                    "types": ["water", "flying"],
-                    "abilities": [],
-                    "source": "crystal",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 30,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lake of Rage",
-                            "how": "The red one in the middle of the lake (only one)"
-                        }
-                    ],
-                    "note": "It is always red, so it is a shiny Pokémon."
                 }
             ]
         }

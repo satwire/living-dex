@@ -6083,6 +6083,95 @@
             ]
         },
         {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1012,
+                    "nationalNo": 175,
+                    "slug": "togepi",
+                    "name": "Togepi",
+                    "types": ["normal"],
+                    "abilities": ["Hustle", "Serene Grace"],
+                    "source": "firered",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Water Labyrinth",
+                            "how": "Egg from the man there, requires a Pokémon at full friendship first in the party"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 243,
+                    "slug": "raikou",
+                    "name": "Raikou",
+                    "types": ["electric"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Squirtle. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 244,
+                    "slug": "entei",
+                    "name": "Entei",
+                    "types": ["fire"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Bulbasaur. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 245,
+                    "slug": "suicune",
+                    "name": "Suicune",
+                    "types": ["water"],
+                    "abilities": ["Pressure"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After giving Celio the Ruby and Sapphire (only one)"
+                        }
+                    ],
+                    "note": "Which beast comes depends on the starter: this one comes with Charmander. Each game has only one."
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -6315,95 +6404,6 @@
                         }
                     ],
                     "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1012,
-                    "nationalNo": 175,
-                    "slug": "togepi",
-                    "name": "Togepi",
-                    "types": ["normal"],
-                    "abilities": ["Hustle", "Serene Grace"],
-                    "source": "firered",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Water Labyrinth",
-                            "how": "Egg from the man there, requires a Pokémon at full friendship first in the party"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1013,
-                    "nationalNo": 243,
-                    "slug": "raikou",
-                    "name": "Raikou",
-                    "types": ["electric"],
-                    "abilities": ["Pressure"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Squirtle. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
-                },
-                {
-                    "no": 1014,
-                    "nationalNo": 244,
-                    "slug": "entei",
-                    "name": "Entei",
-                    "types": ["fire"],
-                    "abilities": ["Pressure"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Bulbasaur. Each game has only one. On the Game Boy Advance it is gone for good if it uses Roar."
-                },
-                {
-                    "no": 1015,
-                    "nationalNo": 245,
-                    "slug": "suicune",
-                    "name": "Suicune",
-                    "types": ["water"],
-                    "abilities": ["Pressure"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After giving Celio the Ruby and Sapphire (only one)"
-                        }
-                    ],
-                    "note": "Which beast comes depends on the starter: this one comes with Charmander. Each game has only one."
                 }
             ]
         },
