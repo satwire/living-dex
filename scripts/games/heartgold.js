@@ -315,6 +315,60 @@ const EXTRA_BOXES = [
     entries: [...cloaks(1169), look(1171, 'hippopotas', 'female', 'Female')],
   },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1011,
+        species: 'gyarados',
+        shiny: true,
+        level: 30,
+        where: 'Lake of Rage',
+        how: 'The red one in the middle of the lake (only one)',
+        note: 'It is always red, so it is a shiny Pokémon.',
+      },
+      { no: 1012, species: 'treecko', ...HOENN },
+      { no: 1013, species: 'torchic', ...HOENN },
+      { no: 1014, species: 'mudkip', ...HOENN },
+      {
+        no: 1015,
+        species: 'latias',
+        only: 'heartgold',
+        level: 35,
+        where: 'Roaming Kanto',
+        how: 'After meeting Steven in Vermilion City (only one)',
+      },
+      {
+        no: 1016,
+        species: 'latios',
+        only: 'soulsilver',
+        level: 35,
+        where: 'Roaming Kanto',
+        how: 'After meeting Steven in Vermilion City (only one)',
+      },
+      {
+        no: 1017,
+        species: 'kyogre',
+        only: 'heartgold',
+        ...EMBEDDED,
+        how: 'Requires the Blue Orb from Mr. Pokémon (only one)',
+      },
+      {
+        no: 1018,
+        species: 'groudon',
+        only: 'soulsilver',
+        ...EMBEDDED,
+        how: 'Requires the Red Orb from Mr. Pokémon (only one)',
+      },
+      {
+        no: 1019,
+        species: 'rayquaza',
+        ...EMBEDDED,
+        how: 'Requires the Jade Orb from Professor Oak (only one)',
+        note: 'He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver.',
+      },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -393,57 +447,8 @@ const EXTRA_BOXES = [
     ],
   },
   {
-    title: 'In-game events',
+    title: 'Pokémon Ranger',
     entries: [
-      {
-        no: 1011,
-        species: 'gyarados',
-        shiny: true,
-        level: 30,
-        where: 'Lake of Rage',
-        how: 'The red one in the middle of the lake (only one)',
-        note: 'It is always red, so it is a shiny Pokémon.',
-      },
-      { no: 1012, species: 'treecko', ...HOENN },
-      { no: 1013, species: 'torchic', ...HOENN },
-      { no: 1014, species: 'mudkip', ...HOENN },
-      {
-        no: 1015,
-        species: 'latias',
-        only: 'heartgold',
-        level: 35,
-        where: 'Roaming Kanto',
-        how: 'After meeting Steven in Vermilion City (only one)',
-      },
-      {
-        no: 1016,
-        species: 'latios',
-        only: 'soulsilver',
-        level: 35,
-        where: 'Roaming Kanto',
-        how: 'After meeting Steven in Vermilion City (only one)',
-      },
-      {
-        no: 1017,
-        species: 'kyogre',
-        only: 'heartgold',
-        ...EMBEDDED,
-        how: 'Requires the Blue Orb from Mr. Pokémon (only one)',
-      },
-      {
-        no: 1018,
-        species: 'groudon',
-        only: 'soulsilver',
-        ...EMBEDDED,
-        how: 'Requires the Red Orb from Mr. Pokémon (only one)',
-      },
-      {
-        no: 1019,
-        species: 'rayquaza',
-        ...EMBEDDED,
-        how: 'Requires the Jade Orb from Professor Oak (only one)',
-        note: 'He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver.',
-      },
       {
         no: 1138,
         species: 'manaphy',
@@ -522,10 +527,11 @@ export default {
       'Swarms',
       'Headbutt and Bug-Catching Contest',
     ],
-    'Other forms, trades, and events': [
+    'Other forms, events, and trades': [
       'Other forms',
-      'In-game trades',
       'In-game events',
+      'In-game trades',
+      'Pokémon Ranger',
     ],
   },
 };

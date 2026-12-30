@@ -488,7 +488,7 @@ test('the special sources are the expected ones', () => {
     'Kabutops',
   ]);
   assert.deepEqual(
-    emerald.extraBoxes[2].pokemon
+    emerald.extraBoxes[1].pokemon
       .filter((p) => p.kind === 'gift' && p.source === 'choice')
       .map((p) => p.name),
     ['Chikorita', 'Cyndaquil', 'Totodile'],
@@ -724,7 +724,9 @@ test('Black 2 and Omega Ruby: have the ones that look different', () => {
 });
 
 test('Crystal: has the Red Gyarados next to the ordinary one', () => {
-  const red = crystal.extraBoxes.at(-1).pokemon.at(-1);
+  const red = crystal.extraBoxes
+    .at(-1)
+    .pokemon.find((p) => p.kind === 'static');
   assert.deepEqual(
     [red.slug, red.level, red.locations[0].where],
     ['gyarados-shiny', 30, 'Lake of Rage'],
@@ -905,7 +907,7 @@ const formsOf = (dex) =>
   dex.extraBoxes
     .filter((b) => FORM_BOXES.includes(b.title.split(',')[0]))
     .flatMap((b) => b.pokemon)
-    // HeartGold has its trades and events in the same box
+    // HeartGold has its events and trades in the same box
     .filter((p) => dex !== heartGold || ['wild', 'change'].includes(p.kind));
 
 test('other forms: the games have the ones from their generation', () => {
@@ -1303,7 +1305,7 @@ test('places of several regions open the page of the right one', async () => {
 });
 
 // Rules for every game
-const BOXES = ['In-game trades', 'In-game events', 'Event-exclusive'];
+const BOXES = ['In-game events', 'In-game trades', 'Event-exclusive'];
 for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     platinum,
@@ -1311,7 +1313,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     [
       ...WILD_BOXES.platinum,
       'Other forms',
-      'In-game trades and events',
+      'In-game events and trades',
       'Event-exclusive',
       'Game Boy Advance slot and Ranch',
     ],
@@ -1330,7 +1332,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     crystal,
     251,
-    ['Unown A–T', 'Unown U–Z, trades, and events'],
+    ['Unown A–T', 'Unown U–Z, events, and trades'],
     7,
     ['Onix', 'Machop', 'Voltorb', 'Dodrio', 'Magneton', 'Aerodactyl', 'Xatu'],
     RED_BLUE_YELLOW,
@@ -1339,7 +1341,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     yellow,
     151,
-    BOXES.slice(0, 1),
+    ['In-game trades'],
     7,
     ['Machamp', 'Mr. Mime', 'Dugtrio', 'Parasect', 'Rhydon', 'Dewgong', 'Muk'],
   ],
@@ -1367,7 +1369,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     256,
     [
       ...WILD_BOXES.heartgold,
-      'Other forms, trades, and events',
+      'Other forms, events, and trades',
       'Event-exclusive',
     ],
     10,
@@ -1401,7 +1403,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
   [
     x,
     457,
-    [...WILD_BOXES.x, 'Vivillon', 'Other forms', ...BOXES.slice(0, 1)],
+    [...WILD_BOXES.x, 'Vivillon', 'Other forms', 'In-game trades'],
     9,
     [
       'Farfetch’d',
@@ -1456,9 +1458,9 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
     [
       ...WILD_BOXES['omega-ruby'],
       'Cosplay Pikachu',
-      'In-game trades',
       'In-game gifts',
       'In-game events',
+      'In-game trades',
     ],
     3,
     ['Makuhita', 'Skitty', 'Corsola'],
@@ -1471,8 +1473,8 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
       'Red and Blue Ultra Wormholes',
       'Green and Yellow Ultra Wormholes',
       'Other forms',
-      'In-game trades',
       'In-game events',
+      'In-game trades',
       'Pikachu in a cap',
     ],
     7,
@@ -1552,7 +1554,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
       for (const p of box.pokemon) {
         const { title } = box;
         if (p.kind === 'trade') assert.match(title, /trades/, p.name);
-        if (title === BOXES[0]) assert.equal(p.kind, 'trade', p.name);
+        if (title === 'In-game trades') assert.equal(p.kind, 'trade', p.name);
         if (!FORM_BOXES.includes(title))
           assert.equal(
             p.source === 'event',

@@ -274,6 +274,19 @@ const EXTRA_BOXES = [
     ],
   },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1008,
+        species: 'magikarp',
+        kind: 'gift',
+        level: 5,
+        where: 'Marvelous Bridge',
+        how: 'Sold by a man there for ₽500',
+      },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -331,19 +344,6 @@ const EXTRA_BOXES = [
         kind: 'trade',
         where: 'Undella Town',
         how: 'Trade a Cinccino for Gorge, in summer',
-      },
-    ],
-  },
-  {
-    title: 'In-game events',
-    entries: [
-      {
-        no: 1008,
-        species: 'magikarp',
-        kind: 'gift',
-        level: 5,
-        where: 'Marvelous Bridge',
-        how: 'Sold by a man there for ₽500',
       },
     ],
   },

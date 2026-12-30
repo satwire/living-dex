@@ -164,6 +164,33 @@ const WILD =
 const EXTRA_BOXES = [
   { title: 'Safari Zone and caves', entries: wild(1012, WILD) },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1005,
+        species: 'sudowoodo',
+        level: 40,
+        where: 'Battle Frontier',
+        how: 'Disguised as a tree, requires the Wailmer Pail',
+      },
+      {
+        ...JOHTO_STARTER,
+        no: 1009,
+        species: 'chikorita',
+      },
+      {
+        ...JOHTO_STARTER,
+        no: 1010,
+        species: 'cyndaquil',
+      },
+      {
+        ...JOHTO_STARTER,
+        no: 1011,
+        species: 'totodile',
+      },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -193,33 +220,6 @@ const EXTRA_BOXES = [
         kind: 'trade',
         where: 'Battle Frontier',
         how: 'Trade a Skitty for Meowow',
-      },
-    ],
-  },
-  {
-    title: 'In-game events',
-    entries: [
-      {
-        no: 1005,
-        species: 'sudowoodo',
-        level: 40,
-        where: 'Battle Frontier',
-        how: 'Disguised as a tree, requires the Wailmer Pail',
-      },
-      {
-        ...JOHTO_STARTER,
-        no: 1009,
-        species: 'chikorita',
-      },
-      {
-        ...JOHTO_STARTER,
-        no: 1010,
-        species: 'cyndaquil',
-      },
-      {
-        ...JOHTO_STARTER,
-        no: 1011,
-        species: 'totodile',
       },
     ],
   },

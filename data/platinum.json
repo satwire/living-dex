@@ -8997,92 +8997,8 @@
             ]
         },
         {
-            "title": "In-game trades and events",
+            "title": "In-game events and trades",
             "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 63,
-                    "slug": "abra",
-                    "name": "Abra",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize", "Inner Focus"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Oreburgh City",
-                            "how": "Trade a Machop for Kazza"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 441,
-                    "slug": "chatot",
-                    "name": "Chatot",
-                    "types": ["normal", "flying"],
-                    "abilities": ["Keen Eye", "Tangled Feet"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna City",
-                            "how": "Trade a Buizel for Charap, in the condominiums"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 93,
-                    "slug": "haunter",
-                    "name": "Haunter",
-                    "types": ["ghost", "poison"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Snowpoint City",
-                            "how": "Trade a Medicham for Gaspar"
-                        }
-                    ],
-                    "note": "It holds an Everstone, so it does not evolve when traded."
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 226",
-                            "how": "Trade a Finneon for Foppa"
-                        }
-                    ],
-                    "note": null
-                },
                 {
                     "no": 1019,
                     "nationalNo": 485,
@@ -9205,6 +9121,90 @@
                         {
                             "where": "Roaming Sinnoh",
                             "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1001,
+                    "nationalNo": 63,
+                    "slug": "abra",
+                    "name": "Abra",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize", "Inner Focus"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Oreburgh City",
+                            "how": "Trade a Machop for Kazza"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Trade a Buizel for Charap, in the condominiums"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 93,
+                    "slug": "haunter",
+                    "name": "Haunter",
+                    "types": ["ghost", "poison"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint City",
+                            "how": "Trade a Medicham for Gaspar"
+                        }
+                    ],
+                    "note": "It holds an Everstone, so it does not evolve when traded."
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "Trade a Finneon for Foppa"
                         }
                     ],
                     "note": null

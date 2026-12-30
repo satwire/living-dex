@@ -273,40 +273,6 @@ const EXTRA_BOXES = [
     ],
   },
   {
-    title: 'In-game trades',
-    entries: [
-      {
-        no: 1001,
-        species: 'abra',
-        kind: 'trade',
-        where: 'Oreburgh City',
-        how: 'Trade a Machop for Kazza',
-      },
-      {
-        no: 1002,
-        species: 'chatot',
-        kind: 'trade',
-        where: 'Eterna City',
-        how: 'Trade a Buizel for Charap, in the condominiums',
-      },
-      {
-        no: 1003,
-        species: 'haunter',
-        kind: 'trade',
-        where: 'Snowpoint City',
-        how: 'Trade a Medicham for Gaspar',
-        note: 'It holds an Everstone, so it does not evolve when traded.',
-      },
-      {
-        no: 1004,
-        species: 'magikarp',
-        kind: 'trade',
-        where: 'Route 226',
-        how: 'Trade a Finneon for Foppa',
-      },
-    ],
-  },
-  {
     title: 'In-game events',
     entries: [
       {
@@ -351,6 +317,40 @@ const EXTRA_BOXES = [
         level: 60,
         where: 'Roaming Sinnoh',
         how: 'After seeing Professor Oak in Eterna City with the National Dex (only one)',
+      },
+    ],
+  },
+  {
+    title: 'In-game trades',
+    entries: [
+      {
+        no: 1001,
+        species: 'abra',
+        kind: 'trade',
+        where: 'Oreburgh City',
+        how: 'Trade a Machop for Kazza',
+      },
+      {
+        no: 1002,
+        species: 'chatot',
+        kind: 'trade',
+        where: 'Eterna City',
+        how: 'Trade a Buizel for Charap, in the condominiums',
+      },
+      {
+        no: 1003,
+        species: 'haunter',
+        kind: 'trade',
+        where: 'Snowpoint City',
+        how: 'Trade a Medicham for Gaspar',
+        note: 'It holds an Everstone, so it does not evolve when traded.',
+      },
+      {
+        no: 1004,
+        species: 'magikarp',
+        kind: 'trade',
+        where: 'Route 226',
+        how: 'Trade a Finneon for Foppa',
       },
     ],
   },
@@ -444,7 +444,7 @@ export default {
   extraBoxes: EXTRA_BOXES,
   // The game only has 18 boxes
   merge: {
-    'In-game trades and events': ['In-game trades', 'In-game events'],
+    'In-game events and trades': ['In-game events', 'In-game trades'],
     'Game Boy Advance slot and Ranch': [
       'Game Boy Advance slot',
       'My Pokémon Ranch',

@@ -265,6 +265,20 @@ const EXTRA_BOXES = [
   { title: 'Unown A–T', entries: UNOWN.slice(0, 20) },
   { title: 'Unown U–Z', entries: UNOWN.slice(20) },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1008,
+        species: 'gyarados',
+        shiny: true,
+        level: 30,
+        where: 'Lake of Rage',
+        how: 'The red one in the middle of the lake (only one)',
+        note: 'It is always red, so it is a shiny Pokémon.',
+      },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -318,20 +332,6 @@ const EXTRA_BOXES = [
       },
     ],
   },
-  {
-    title: 'In-game events',
-    entries: [
-      {
-        no: 1008,
-        species: 'gyarados',
-        shiny: true,
-        level: 30,
-        where: 'Lake of Rage',
-        how: 'The red one in the middle of the lake (only one)',
-        note: 'It is always red, so it is a shiny Pokémon.',
-      },
-    ],
-  },
 ];
 
 export default {
@@ -355,10 +355,10 @@ export default {
   extraBoxes: EXTRA_BOXES,
   // The game only has 14 boxes
   merge: {
-    'Unown U–Z, trades, and events': [
+    'Unown U–Z, events, and trades': [
       'Unown U–Z',
-      'In-game trades',
       'In-game events',
+      'In-game trades',
     ],
   },
 };

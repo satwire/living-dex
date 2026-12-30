@@ -8658,6 +8658,33 @@
             ]
         },
         {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1008,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "black",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Marvelous Bridge",
+                            "how": "Sold by a man there for ₽500"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -8809,33 +8836,6 @@
                         {
                             "where": "Undella Town",
                             "how": "Trade a Cinccino for Gorge, in summer"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1008,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "black",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Marvelous Bridge",
-                            "how": "Sold by a man there for ₽500"
                         }
                     ],
                     "note": null

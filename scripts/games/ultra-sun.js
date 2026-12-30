@@ -295,6 +295,18 @@ const EXTRA_BOXES = [
     ],
   },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1041,
+        species: 'electrode',
+        level: 60,
+        where: "Team Rocket's Castle",
+        how: 'Disguised as an item on the floor, after the Hall of Fame',
+      },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -347,18 +359,6 @@ const EXTRA_BOXES = [
         kind: 'trade',
         where: 'Poni Gauntlet',
         how: 'Trade a Bewear for Professor',
-      },
-    ],
-  },
-  {
-    title: 'In-game events',
-    entries: [
-      {
-        no: 1041,
-        species: 'electrode',
-        level: 60,
-        where: "Team Rocket's Castle",
-        how: 'Disguised as an item on the floor, after the Hall of Fame',
       },
     ],
   },

@@ -5139,95 +5139,6 @@
             ]
         },
         {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 273,
-                    "slug": "seedot",
-                    "name": "Seedot",
-                    "types": ["grass"],
-                    "abilities": ["Chlorophyll", "Early Bird"],
-                    "source": "emerald",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Rustboro City",
-                            "how": "Trade a Ralts for Dots"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 311,
-                    "slug": "plusle",
-                    "name": "Plusle",
-                    "types": ["electric"],
-                    "abilities": ["Plus"],
-                    "source": "emerald",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Fortree City",
-                            "how": "Trade a Volbeat for Pluses"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 116,
-                    "slug": "horsea",
-                    "name": "Horsea",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "source": "emerald",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pacifidlog Town",
-                            "how": "Trade a Bagon for Seasor"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 52,
-                    "slug": "meowth",
-                    "name": "Meowth",
-                    "types": ["normal"],
-                    "abilities": ["Pickup"],
-                    "source": "emerald",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Battle Frontier",
-                            "how": "Trade a Skitty for Meowow"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
             "title": "In-game events",
             "pokemon": [
                 {
@@ -5313,6 +5224,95 @@
                         }
                     ],
                     "note": "Jirachi and Deoxys are not needed for it. Ruby and Sapphire do not have these three, so the other two take another Emerald save."
+                }
+            ]
+        },
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 273,
+                    "slug": "seedot",
+                    "name": "Seedot",
+                    "types": ["grass"],
+                    "abilities": ["Chlorophyll", "Early Bird"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Rustboro City",
+                            "how": "Trade a Ralts for Dots"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 311,
+                    "slug": "plusle",
+                    "name": "Plusle",
+                    "types": ["electric"],
+                    "abilities": ["Plus"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fortree City",
+                            "how": "Trade a Volbeat for Pluses"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 116,
+                    "slug": "horsea",
+                    "name": "Horsea",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pacifidlog Town",
+                            "how": "Trade a Bagon for Seasor"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 52,
+                    "slug": "meowth",
+                    "name": "Meowth",
+                    "types": ["normal"],
+                    "abilities": ["Pickup"],
+                    "source": "emerald",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Battle Frontier",
+                            "how": "Trade a Skitty for Meowow"
+                        }
+                    ],
+                    "note": null
                 }
             ]
         },

@@ -11545,7 +11545,7 @@
             ]
         },
         {
-            "title": "Other forms, trades, and events",
+            "title": "Other forms, events, and trades",
             "pokemon": [
                 {
                     "no": 1169,
@@ -11612,6 +11612,195 @@
                         }
                     ],
                     "note": null
+                },
+                {
+                    "no": 1011,
+                    "nationalNo": 130,
+                    "slug": "gyarados-shiny",
+                    "name": "Gyarados",
+                    "types": ["water", "flying"],
+                    "abilities": ["Intimidate"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 30,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lake of Rage",
+                            "how": "The red one in the middle of the lake (only one)"
+                        }
+                    ],
+                    "note": "It is always red, so it is a shiny Pokémon."
+                },
+                {
+                    "no": 1012,
+                    "nationalNo": 252,
+                    "slug": "treecko",
+                    "name": "Treecko",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1013,
+                    "nationalNo": 255,
+                    "slug": "torchic",
+                    "name": "Torchic",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1014,
+                    "nationalNo": 258,
+                    "slug": "mudkip",
+                    "name": "Mudkip",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "gift",
+                    "level": 5,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Saffron City",
+                            "how": "Gift from Steven in Silph Co., after beating Red"
+                        }
+                    ],
+                    "note": "Each game gives one of the three."
+                },
+                {
+                    "no": 1015,
+                    "nationalNo": 380,
+                    "slug": "latias",
+                    "name": "Latias",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "static",
+                    "level": 35,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After meeting Steven in Vermilion City (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1016,
+                    "nationalNo": 381,
+                    "slug": "latios",
+                    "name": "Latios",
+                    "types": ["dragon", "psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "static",
+                    "level": 35,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Kanto",
+                            "how": "After meeting Steven in Vermilion City (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1017,
+                    "nationalNo": 382,
+                    "slug": "kyogre",
+                    "name": "Kyogre",
+                    "types": ["water"],
+                    "abilities": ["Drizzle"],
+                    "source": "only",
+                    "tradeFrom": ["heartgold"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Blue Orb from Mr. Pokémon (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1018,
+                    "nationalNo": 383,
+                    "slug": "groudon",
+                    "name": "Groudon",
+                    "types": ["ground"],
+                    "abilities": ["Drought"],
+                    "source": "only",
+                    "tradeFrom": ["soulsilver"],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Red Orb from Mr. Pokémon (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1019,
+                    "nationalNo": 384,
+                    "slug": "rayquaza",
+                    "name": "Rayquaza",
+                    "types": ["dragon", "flying"],
+                    "abilities": ["Air Lock"],
+                    "source": "heartgold",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Embedded Tower",
+                            "how": "Requires the Jade Orb from Professor Oak (only one)"
+                        }
+                    ],
+                    "note": "He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver."
                 },
                 {
                     "no": 1001,
@@ -11822,195 +12011,6 @@
                         }
                     ],
                     "note": "She offers it after a second win against her."
-                },
-                {
-                    "no": 1011,
-                    "nationalNo": 130,
-                    "slug": "gyarados-shiny",
-                    "name": "Gyarados",
-                    "types": ["water", "flying"],
-                    "abilities": ["Intimidate"],
-                    "source": "heartgold",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 30,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lake of Rage",
-                            "how": "The red one in the middle of the lake (only one)"
-                        }
-                    ],
-                    "note": "It is always red, so it is a shiny Pokémon."
-                },
-                {
-                    "no": 1012,
-                    "nationalNo": 252,
-                    "slug": "treecko",
-                    "name": "Treecko",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three."
-                },
-                {
-                    "no": 1013,
-                    "nationalNo": 255,
-                    "slug": "torchic",
-                    "name": "Torchic",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three."
-                },
-                {
-                    "no": 1014,
-                    "nationalNo": 258,
-                    "slug": "mudkip",
-                    "name": "Mudkip",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "gift",
-                    "level": 5,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Saffron City",
-                            "how": "Gift from Steven in Silph Co., after beating Red"
-                        }
-                    ],
-                    "note": "Each game gives one of the three."
-                },
-                {
-                    "no": 1015,
-                    "nationalNo": 380,
-                    "slug": "latias",
-                    "name": "Latias",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["heartgold"],
-                    "kind": "static",
-                    "level": 35,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After meeting Steven in Vermilion City (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1016,
-                    "nationalNo": 381,
-                    "slug": "latios",
-                    "name": "Latios",
-                    "types": ["dragon", "psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "only",
-                    "tradeFrom": ["soulsilver"],
-                    "kind": "static",
-                    "level": 35,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Kanto",
-                            "how": "After meeting Steven in Vermilion City (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1017,
-                    "nationalNo": 382,
-                    "slug": "kyogre",
-                    "name": "Kyogre",
-                    "types": ["water"],
-                    "abilities": ["Drizzle"],
-                    "source": "only",
-                    "tradeFrom": ["heartgold"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Blue Orb from Mr. Pokémon (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1018,
-                    "nationalNo": 383,
-                    "slug": "groudon",
-                    "name": "Groudon",
-                    "types": ["ground"],
-                    "abilities": ["Drought"],
-                    "source": "only",
-                    "tradeFrom": ["soulsilver"],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Red Orb from Mr. Pokémon (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1019,
-                    "nationalNo": 384,
-                    "slug": "rayquaza",
-                    "name": "Rayquaza",
-                    "types": ["dragon", "flying"],
-                    "abilities": ["Air Lock"],
-                    "source": "heartgold",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Embedded Tower",
-                            "how": "Requires the Jade Orb from Professor Oak (only one)"
-                        }
-                    ],
-                    "note": "He gives it for showing both Kyogre and Groudon, caught in HeartGold and SoulSilver."
                 },
                 {
                     "no": 1138,

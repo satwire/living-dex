@@ -189,9 +189,9 @@ export function makeBank(dexes, species, looks) {
         part: undefined,
       })).sort((a, b) => a.nationalNo - b.nationalNo),
     },
-    ...boxesOf('In-game trades', /^In-game trades$/),
     ...boxesOf('In-game gifts', /^In-game gifts$/),
-    ...boxesOf('In-game events', /^In-game events$/),
+    ...boxesOf('In-game events', /^(In-game events|Pokémon Ranger)$/),
+    ...boxesOf('In-game trades', /^In-game trades$/),
     ...boxesOf('Event-exclusive', /^Event-exclusive$/),
     {
       title: 'Special Pikachu and Greninja',

@@ -158,6 +158,22 @@ const EXTRA_BOXES = [
     ],
   },
   {
+    title: 'In-game events',
+    entries: [
+      {
+        no: 1012,
+        species: 'togepi',
+        kind: 'gift',
+        level: 5,
+        where: 'Water Labyrinth',
+        how: 'Egg from the man there, requires a Pokémon at full friendship first in the party',
+      },
+      { no: 1013, species: 'raikou', ...beast('Squirtle', true) },
+      { no: 1014, species: 'entei', ...beast('Bulbasaur', true) },
+      { no: 1015, species: 'suicune', ...beast('Charmander') },
+    ],
+  },
+  {
     title: 'In-game trades',
     entries: [
       {
@@ -241,22 +257,6 @@ const EXTRA_BOXES = [
         where: 'Cinnabar Island',
         how: 'Trade a Ponyta for Seelor, in the Pokémon Lab',
       },
-    ],
-  },
-  {
-    title: 'In-game events',
-    entries: [
-      {
-        no: 1012,
-        species: 'togepi',
-        kind: 'gift',
-        level: 5,
-        where: 'Water Labyrinth',
-        how: 'Egg from the man there, requires a Pokémon at full friendship first in the party',
-      },
-      { no: 1013, species: 'raikou', ...beast('Squirtle', true) },
-      { no: 1014, species: 'entei', ...beast('Bulbasaur', true) },
-      { no: 1015, species: 'suicune', ...beast('Charmander') },
     ],
   },
   {

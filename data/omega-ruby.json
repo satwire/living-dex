@@ -8758,77 +8758,6 @@
             ]
         },
         {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 296,
-                    "slug": "makuhita",
-                    "name": "Makuhita",
-                    "types": ["fighting"],
-                    "abilities": ["Thick Fat", "Guts"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Rustboro City",
-                            "how": "Trade a Slakoth for Makit"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 300,
-                    "slug": "skitty",
-                    "name": "Skitty",
-                    "types": ["normal"],
-                    "abilities": ["Cute Charm", "Normalize"],
-                    "hiddenAbility": "Wonder Skin",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Fortree City",
-                            "how": "Trade a Spinda for Skitit"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 222,
-                    "slug": "corsola",
-                    "name": "Corsola",
-                    "types": ["water", "rock"],
-                    "abilities": ["Hustle", "Natural Cure"],
-                    "hiddenAbility": "Regenerator",
-                    "source": "omega-ruby",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Pacifidlog Town",
-                            "how": "Trade a Bellossom for Coroso"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
             "title": "In-game gifts",
             "pokemon": [
                 {
@@ -9569,6 +9498,77 @@
                         {
                             "where": "Gnarled Den",
                             "how": "Requires Reshiram and Zekrom in the party (only one)"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 296,
+                    "slug": "makuhita",
+                    "name": "Makuhita",
+                    "types": ["fighting"],
+                    "abilities": ["Thick Fat", "Guts"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Rustboro City",
+                            "how": "Trade a Slakoth for Makit"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 300,
+                    "slug": "skitty",
+                    "name": "Skitty",
+                    "types": ["normal"],
+                    "abilities": ["Cute Charm", "Normalize"],
+                    "hiddenAbility": "Wonder Skin",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Fortree City",
+                            "how": "Trade a Spinda for Skitit"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 222,
+                    "slug": "corsola",
+                    "name": "Corsola",
+                    "types": ["water", "rock"],
+                    "abilities": ["Hustle", "Natural Cure"],
+                    "hiddenAbility": "Regenerator",
+                    "source": "omega-ruby",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Pacifidlog Town",
+                            "how": "Trade a Bellossom for Coroso"
                         }
                     ],
                     "note": null

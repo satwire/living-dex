@@ -219,32 +219,6 @@ const EXTRA_BOXES = [
     ],
   },
   {
-    title: 'In-game trades',
-    entries: [
-      {
-        no: 1001,
-        species: 'makuhita',
-        kind: 'trade',
-        where: 'Rustboro City',
-        how: 'Trade a Slakoth for Makit',
-      },
-      {
-        no: 1002,
-        species: 'skitty',
-        kind: 'trade',
-        where: 'Fortree City',
-        how: 'Trade a Spinda for Skitit',
-      },
-      {
-        no: 1003,
-        species: 'corsola',
-        kind: 'trade',
-        where: 'Pacifidlog Town',
-        how: 'Trade a Bellossom for Coroso',
-      },
-    ],
-  },
-  {
     title: 'In-game gifts',
     entries: [
       ...birch(
@@ -398,6 +372,32 @@ const EXTRA_BOXES = [
         'Gnarled Den',
         'Requires Reshiram and Zekrom in the party',
       ),
+    ],
+  },
+  {
+    title: 'In-game trades',
+    entries: [
+      {
+        no: 1001,
+        species: 'makuhita',
+        kind: 'trade',
+        where: 'Rustboro City',
+        how: 'Trade a Slakoth for Makit',
+      },
+      {
+        no: 1002,
+        species: 'skitty',
+        kind: 'trade',
+        where: 'Fortree City',
+        how: 'Trade a Spinda for Skitit',
+      },
+      {
+        no: 1003,
+        species: 'corsola',
+        kind: 'trade',
+        where: 'Pacifidlog Town',
+        how: 'Trade a Bellossom for Coroso',
+      },
     ],
   },
 ];

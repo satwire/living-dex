@@ -10787,6 +10787,33 @@
             ]
         },
         {
+            "title": "In-game events",
+            "pokemon": [
+                {
+                    "no": 1041,
+                    "nationalNo": 101,
+                    "slug": "electrode",
+                    "name": "Electrode",
+                    "types": ["electric"],
+                    "abilities": ["Soundproof", "Static"],
+                    "hiddenAbility": "Aftermath",
+                    "source": "ultra-sun",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Team Rocket's Castle",
+                            "how": "Disguised as an item on the floor, after the Hall of Fame"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "In-game trades",
             "pokemon": [
                 {
@@ -10939,33 +10966,6 @@
                         {
                             "where": "Poni Gauntlet",
                             "how": "Trade a Bewear for Professor"
-                        }
-                    ],
-                    "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game events",
-            "pokemon": [
-                {
-                    "no": 1041,
-                    "nationalNo": 101,
-                    "slug": "electrode",
-                    "name": "Electrode",
-                    "types": ["electric"],
-                    "abilities": ["Soundproof", "Static"],
-                    "hiddenAbility": "Aftermath",
-                    "source": "ultra-sun",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Team Rocket's Castle",
-                            "how": "Disguised as an item on the floor, after the Hall of Fame"
                         }
                     ],
                     "note": null
