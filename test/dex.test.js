@@ -826,8 +826,8 @@ const GBA_SLOT =
 
 test('Platinum: has the wild Pokémon outside the Sinnoh dex by how they are found', () => {
   const boxes = platinum.extraBoxes.slice(0, WILD_BOXES.platinum.length);
-  // The last box starts with the ones from My Pokémon Ranch
-  boxes.push({ pokemon: platinum.extraBoxes.at(-1).pokemon.slice(3) });
+  // The last box ends with the ones from My Pokémon Ranch
+  boxes.push({ pokemon: platinum.extraBoxes.at(-1).pokemon.slice(0, -3) });
   assert.deepEqual(
     boxes.map((b) => b.pokemon.length),
     [28, 21, 22, 29, 18, 28, 24],
@@ -1313,7 +1313,7 @@ for (const [dex, last, titles, tradeCount, repeatedTrades, leftOut = []] of [
       'Other forms',
       'In-game trades and events',
       'Event-exclusive',
-      'Ranch and Game Boy Advance slot',
+      'Game Boy Advance slot and Ranch',
     ],
     4,
     ['Abra', 'Chatot', 'Haunter', 'Magikarp'],
@@ -1682,7 +1682,7 @@ test('Bank: each Pokémon is filled by every game of its own generation', () => 
 
 test('Bank: has the special boxes of every game and not the ones for catching', () => {
   const SPECIAL =
-    /^(Unown|Other forms|Vivillon|Cosplay Pikachu|Special Pikachu|Pikachu in a cap|Ranch|Dream Radar|In-game|Event-exclusive|Dream World promotions)/;
+    /^(Unown|Other forms|Vivillon|Cosplay Pikachu|Special Pikachu|Pikachu in a cap|Game Boy Advance slot and Ranch|Dream Radar|In-game|Event-exclusive|Dream World promotions)/;
   const slot2 = (p) => p.locations.some(({ how }) => GBA_SLOT.test(how));
   const filled = new Set(
     bank.extraBoxes

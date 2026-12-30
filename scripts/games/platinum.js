@@ -411,6 +411,7 @@ const EXTRA_BOXES = [
       },
     ],
   },
+  { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
   {
     title: 'My Pokémon Ranch',
     entries: [
@@ -429,7 +430,6 @@ const EXTRA_BOXES = [
       ),
     ],
   },
-  { title: 'Game Boy Advance slot', entries: wild(1152, SLOT_2) },
 ];
 
 export default {
@@ -445,9 +445,9 @@ export default {
   // The game only has 18 boxes
   merge: {
     'In-game trades and events': ['In-game trades', 'In-game events'],
-    'Ranch and Game Boy Advance slot': [
-      'My Pokémon Ranch',
+    'Game Boy Advance slot and Ranch': [
       'Game Boy Advance slot',
+      'My Pokémon Ranch',
     ],
   },
 };
