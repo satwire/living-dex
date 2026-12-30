@@ -8692,6 +8692,221 @@
             ]
         },
         {
+            "title": "In-game events and trades",
+            "pokemon": [
+                {
+                    "no": 1019,
+                    "nationalNo": 485,
+                    "slug": "heatran",
+                    "name": "Heatran",
+                    "types": ["fire", "steel"],
+                    "abilities": ["Flash Fire"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Stark Mountain",
+                            "how": "After the Stark Mountain story with Buck (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1021,
+                    "nationalNo": 486,
+                    "slug": "regigigas",
+                    "name": "Regigigas",
+                    "types": ["normal"],
+                    "abilities": ["Slow Start"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 1,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint Temple",
+                            "how": "Bottom floor (only one)"
+                        }
+                    ],
+                    "note": "Needs Regirock, Regice, and Registeel in your party. Bring them from Ruby, Sapphire, or Emerald with Pal Park."
+                },
+                {
+                    "no": 1023,
+                    "nationalNo": 488,
+                    "slug": "cresselia",
+                    "name": "Cresselia",
+                    "types": ["psychic"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 50,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After meeting it on Fullmoon Island (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1024,
+                    "nationalNo": 144,
+                    "slug": "articuno",
+                    "name": "Articuno",
+                    "types": ["ice", "flying"],
+                    "abilities": ["Pressure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1025,
+                    "nationalNo": 145,
+                    "slug": "zapdos",
+                    "name": "Zapdos",
+                    "types": ["electric", "flying"],
+                    "abilities": ["Pressure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1026,
+                    "nationalNo": 146,
+                    "slug": "moltres",
+                    "name": "Moltres",
+                    "types": ["fire", "flying"],
+                    "abilities": ["Pressure"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "static",
+                    "level": 60,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Roaming Sinnoh",
+                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1001,
+                    "nationalNo": 63,
+                    "slug": "abra",
+                    "name": "Abra",
+                    "types": ["psychic"],
+                    "abilities": ["Synchronize", "Inner Focus"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Oreburgh City",
+                            "how": "Trade a Machop for Kazza"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 441,
+                    "slug": "chatot",
+                    "name": "Chatot",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Tangled Feet"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Eterna City",
+                            "how": "Trade a Buizel for Charap, in the condominiums"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 93,
+                    "slug": "haunter",
+                    "name": "Haunter",
+                    "types": ["ghost", "poison"],
+                    "abilities": ["Levitate"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowpoint City",
+                            "how": "Trade a Medicham for Gaspar"
+                        }
+                    ],
+                    "note": "It holds an Everstone, so it does not evolve when traded."
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "source": "platinum",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Route 226",
+                            "how": "Trade a Finneon for Foppa"
+                        }
+                    ],
+                    "note": null
+                }
+            ]
+        },
+        {
             "title": "Other forms",
             "pokemon": [
                 {
@@ -8993,221 +9208,6 @@
                         }
                     ],
                     "note": "Nintendo gave out the Secret Key in 2008 and 2009. Each form takes another Rotom, so breed the first one with Ditto."
-                }
-            ]
-        },
-        {
-            "title": "In-game events and trades",
-            "pokemon": [
-                {
-                    "no": 1019,
-                    "nationalNo": 485,
-                    "slug": "heatran",
-                    "name": "Heatran",
-                    "types": ["fire", "steel"],
-                    "abilities": ["Flash Fire"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Stark Mountain",
-                            "how": "After the Stark Mountain story with Buck (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1021,
-                    "nationalNo": 486,
-                    "slug": "regigigas",
-                    "name": "Regigigas",
-                    "types": ["normal"],
-                    "abilities": ["Slow Start"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 1,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Snowpoint Temple",
-                            "how": "Bottom floor (only one)"
-                        }
-                    ],
-                    "note": "Needs Regirock, Regice, and Registeel in your party. Bring them from Ruby, Sapphire, or Emerald with Pal Park."
-                },
-                {
-                    "no": 1023,
-                    "nationalNo": 488,
-                    "slug": "cresselia",
-                    "name": "Cresselia",
-                    "types": ["psychic"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 50,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After meeting it on Fullmoon Island (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1024,
-                    "nationalNo": 144,
-                    "slug": "articuno",
-                    "name": "Articuno",
-                    "types": ["ice", "flying"],
-                    "abilities": ["Pressure"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1025,
-                    "nationalNo": 145,
-                    "slug": "zapdos",
-                    "name": "Zapdos",
-                    "types": ["electric", "flying"],
-                    "abilities": ["Pressure"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1026,
-                    "nationalNo": 146,
-                    "slug": "moltres",
-                    "name": "Moltres",
-                    "types": ["fire", "flying"],
-                    "abilities": ["Pressure"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "static",
-                    "level": 60,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Roaming Sinnoh",
-                            "how": "After seeing Professor Oak in Eterna City with the National Dex (only one)"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1001,
-                    "nationalNo": 63,
-                    "slug": "abra",
-                    "name": "Abra",
-                    "types": ["psychic"],
-                    "abilities": ["Synchronize", "Inner Focus"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Oreburgh City",
-                            "how": "Trade a Machop for Kazza"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 441,
-                    "slug": "chatot",
-                    "name": "Chatot",
-                    "types": ["normal", "flying"],
-                    "abilities": ["Keen Eye", "Tangled Feet"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Eterna City",
-                            "how": "Trade a Buizel for Charap, in the condominiums"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 93,
-                    "slug": "haunter",
-                    "name": "Haunter",
-                    "types": ["ghost", "poison"],
-                    "abilities": ["Levitate"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Snowpoint City",
-                            "how": "Trade a Medicham for Gaspar"
-                        }
-                    ],
-                    "note": "It holds an Everstone, so it does not evolve when traded."
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "source": "platinum",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Route 226",
-                            "how": "Trade a Finneon for Foppa"
-                        }
-                    ],
-                    "note": null
                 }
             ]
         },

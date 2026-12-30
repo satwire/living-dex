@@ -11104,6 +11104,209 @@
             ]
         },
         {
+            "title": "In-game trades",
+            "pokemon": [
+                {
+                    "no": 1001,
+                    "nationalNo": 83,
+                    "slug": "farfetchd",
+                    "name": "Farfetch’d",
+                    "types": ["normal", "flying"],
+                    "abilities": ["Keen Eye", "Inner Focus"],
+                    "hiddenAbility": "Defiant",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Santalune City",
+                            "how": "Trade a Bunnelby for Quacklin’"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1002,
+                    "nationalNo": 208,
+                    "slug": "steelix",
+                    "name": "Steelix",
+                    "types": ["steel", "ground"],
+                    "abilities": ["Rock Head", "Sturdy"],
+                    "hiddenAbility": "Sheer Force",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Cyllage City",
+                            "how": "Trade a Luvdisc for Thumper, in the Pokémon Center"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1003,
+                    "nationalNo": 625,
+                    "slug": "bisharp",
+                    "name": "Bisharp",
+                    "types": ["dark", "steel"],
+                    "abilities": ["Defiant", "Inner Focus"],
+                    "hiddenAbility": "Pressure",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Snowbelle City",
+                            "how": "Trade a Jigglypuff for Pierce"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1004,
+                    "nationalNo": 129,
+                    "slug": "magikarp",
+                    "name": "Magikarp",
+                    "types": ["water"],
+                    "abilities": ["Swift Swim"],
+                    "hiddenAbility": "Rattled",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Hotels",
+                            "how": "Trade a Gyarados for Carpe Diem, after a few days of talking"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1005,
+                    "nationalNo": 133,
+                    "slug": "eevee",
+                    "name": "Eevee",
+                    "types": ["normal"],
+                    "abilities": ["Run Away", "Adaptability"],
+                    "hiddenAbility": "Anticipation",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Hotels",
+                            "how": "Trade any Pokémon for Stevie, after a few days of talking"
+                        }
+                    ],
+                    "note": null
+                },
+                {
+                    "no": 1006,
+                    "nationalNo": 280,
+                    "slug": "ralts",
+                    "name": "Ralts",
+                    "types": ["psychic", "fairy"],
+                    "abilities": ["Synchronize", "Trace"],
+                    "hiddenAbility": "Telepathy",
+                    "source": "x",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Lumiose City",
+                            "how": "Trade any Pokémon with Diantha in the café, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "It holds a Gardevoirite."
+                },
+                {
+                    "no": 1007,
+                    "nationalNo": 650,
+                    "slug": "chespin",
+                    "name": "Chespin",
+                    "types": ["grass"],
+                    "abilities": ["Overgrow"],
+                    "hiddenAbility": "Bulletproof",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vaniville Town",
+                            "how": "Trade any Pokémon with Shauna for Chester, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Which of the three Shauna has depends on the starter."
+                },
+                {
+                    "no": 1008,
+                    "nationalNo": 653,
+                    "slug": "fennekin",
+                    "name": "Fennekin",
+                    "types": ["fire"],
+                    "abilities": ["Blaze"],
+                    "hiddenAbility": "Magician",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vaniville Town",
+                            "how": "Trade any Pokémon with Shauna for Kinniekins, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Which of the three Shauna has depends on the starter."
+                },
+                {
+                    "no": 1009,
+                    "nationalNo": 656,
+                    "slug": "froakie",
+                    "name": "Froakie",
+                    "types": ["water"],
+                    "abilities": ["Torrent"],
+                    "hiddenAbility": "Protean",
+                    "source": "choice",
+                    "tradeFrom": [],
+                    "kind": "trade",
+                    "level": null,
+                    "evolution": null,
+                    "tradeEvolution": false,
+                    "locations": [
+                        {
+                            "where": "Vaniville Town",
+                            "how": "Trade any Pokémon with Shauna for Froabble, after the Hall of Fame"
+                        }
+                    ],
+                    "note": "Which of the three Shauna has depends on the starter."
+                }
+            ]
+        },
+        {
             "title": "Vivillon",
             "pokemon": [
                 {
@@ -11869,209 +12072,6 @@
                     "tradeEvolution": false,
                     "locations": [],
                     "note": null
-                }
-            ]
-        },
-        {
-            "title": "In-game trades",
-            "pokemon": [
-                {
-                    "no": 1001,
-                    "nationalNo": 83,
-                    "slug": "farfetchd",
-                    "name": "Farfetch’d",
-                    "types": ["normal", "flying"],
-                    "abilities": ["Keen Eye", "Inner Focus"],
-                    "hiddenAbility": "Defiant",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Santalune City",
-                            "how": "Trade a Bunnelby for Quacklin’"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1002,
-                    "nationalNo": 208,
-                    "slug": "steelix",
-                    "name": "Steelix",
-                    "types": ["steel", "ground"],
-                    "abilities": ["Rock Head", "Sturdy"],
-                    "hiddenAbility": "Sheer Force",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Cyllage City",
-                            "how": "Trade a Luvdisc for Thumper, in the Pokémon Center"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1003,
-                    "nationalNo": 625,
-                    "slug": "bisharp",
-                    "name": "Bisharp",
-                    "types": ["dark", "steel"],
-                    "abilities": ["Defiant", "Inner Focus"],
-                    "hiddenAbility": "Pressure",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Snowbelle City",
-                            "how": "Trade a Jigglypuff for Pierce"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1004,
-                    "nationalNo": 129,
-                    "slug": "magikarp",
-                    "name": "Magikarp",
-                    "types": ["water"],
-                    "abilities": ["Swift Swim"],
-                    "hiddenAbility": "Rattled",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Hotels",
-                            "how": "Trade a Gyarados for Carpe Diem, after a few days of talking"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1005,
-                    "nationalNo": 133,
-                    "slug": "eevee",
-                    "name": "Eevee",
-                    "types": ["normal"],
-                    "abilities": ["Run Away", "Adaptability"],
-                    "hiddenAbility": "Anticipation",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Hotels",
-                            "how": "Trade any Pokémon for Stevie, after a few days of talking"
-                        }
-                    ],
-                    "note": null
-                },
-                {
-                    "no": 1006,
-                    "nationalNo": 280,
-                    "slug": "ralts",
-                    "name": "Ralts",
-                    "types": ["psychic", "fairy"],
-                    "abilities": ["Synchronize", "Trace"],
-                    "hiddenAbility": "Telepathy",
-                    "source": "x",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Lumiose City",
-                            "how": "Trade any Pokémon with Diantha in the café, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "It holds a Gardevoirite."
-                },
-                {
-                    "no": 1007,
-                    "nationalNo": 650,
-                    "slug": "chespin",
-                    "name": "Chespin",
-                    "types": ["grass"],
-                    "abilities": ["Overgrow"],
-                    "hiddenAbility": "Bulletproof",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Vaniville Town",
-                            "how": "Trade any Pokémon with Shauna for Chester, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Which of the three Shauna has depends on the starter."
-                },
-                {
-                    "no": 1008,
-                    "nationalNo": 653,
-                    "slug": "fennekin",
-                    "name": "Fennekin",
-                    "types": ["fire"],
-                    "abilities": ["Blaze"],
-                    "hiddenAbility": "Magician",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Vaniville Town",
-                            "how": "Trade any Pokémon with Shauna for Kinniekins, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Which of the three Shauna has depends on the starter."
-                },
-                {
-                    "no": 1009,
-                    "nationalNo": 656,
-                    "slug": "froakie",
-                    "name": "Froakie",
-                    "types": ["water"],
-                    "abilities": ["Torrent"],
-                    "hiddenAbility": "Protean",
-                    "source": "choice",
-                    "tradeFrom": [],
-                    "kind": "trade",
-                    "level": null,
-                    "evolution": null,
-                    "tradeEvolution": false,
-                    "locations": [
-                        {
-                            "where": "Vaniville Town",
-                            "how": "Trade any Pokémon with Shauna for Froabble, after the Hall of Fame"
-                        }
-                    ],
-                    "note": "Which of the three Shauna has depends on the starter."
                 }
             ]
         }
